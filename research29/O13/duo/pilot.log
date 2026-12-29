@@ -1,0 +1,16 @@
+nice: setpriority: Operation not permitted
+a 13 19968
+  d=0, cut=100, nodes=1 9 3540
+  d=1, cut=100, nodes=17 7 3136
+  d=2, cut=132, nodes=37 3 1320
+o 149 228864
+  d=0, cut=100, nodes=1 38 9442
+  d=1, cut=100, nodes=17 1 96
+  d=2, cut=132, nodes=37 0 0
+e 4 175104
+  d=0, cut=100, nodes=1 4 1225
+  d=1, cut=100, nodes=17 0 0
+l 9 393984
+  d=0, cut=100, nodes=1 6 8549
+  d=1, cut=100, nodes=17 2 1536
+  d=2, cut=132, nodes=37 1 1024

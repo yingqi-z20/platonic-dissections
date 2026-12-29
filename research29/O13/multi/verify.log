@@ -1,0 +1,30 @@
+coset.py 4333 4 0 shifts 310 tables 880 pairs 272800 left 0
+coset.py 4432 4 0 shifts 875 tables 216 pairs 189000 left 0
+coset.py 4333 6 4 shifts 3028 tables 880 pairs 2664640 left 0
+coset.py 4432 6 4 shifts 8565 tables 216 pairs 1850040 left 0
+coset.py 4333 8 6 shifts 15133 tables 880 pairs 13317040 left 0
+coset.py 4432 8 6 shifts 43474 tables 216 pairs 9390384 left 0
+A4 total 27683904 25.43
+orbit.py 0 4333 4 0 shifts 310 tables 56192 pairs 17419520 left 0
+orbit.py 1 4333 4 0 shifts 310 tables 56192 pairs 17419520 left 0
+orbit.py 2 4333 4 0 shifts 310 tables 56192 pairs 17419520 left 0
+orbit.py 0 4432 4 0 shifts 875 tables 186816 pairs 163464000 left 0
+orbit.py 1 4432 4 0 shifts 875 tables 220800 pairs 193200000 left 0
+orbit.py 2 4432 4 0 shifts 875 tables 220800 pairs 193200000 left 0
+orbit.py 0 6322 4 0 shifts 404 tables 118272 pairs 47781888 left 0
+orbit.py 1 6322 4 0 shifts 404 tables 133248 pairs 53832192 left 0
+orbit.py 2 6322 4 0 shifts 404 tables 133248 pairs 53832192 left 0
+orbit.py 0 8221 4 0 shifts 693 tables 0 pairs 0 left 0
+orbit.py 1 8221 4 0 shifts 693 tables 28056 pairs 19442808 left 0
+orbit.py 2 8221 4 0 shifts 693 tables 28056 pairs 19442808 left 0
+orbit.py 0 8311 4 0 shifts 368 tables 672 pairs 247296 left 0
+orbit.py 1 8311 4 0 shifts 368 tables 3552 pairs 1307136 left 0
+orbit.py 2 8311 4 0 shifts 368 tables 3552 pairs 1307136 left 0
+orbit.py 0 6421 4 0 shifts 878 tables 0 pairs 0 left 0
+orbit.py 1 6421 4 0 shifts 878 tables 14400 pairs 12643200 left 0
+orbit.py 2 6421 4 0 shifts 878 tables 14400 pairs 12643200 left 0
+orbit.py 0 6331 4 0 shifts 878 tables 0 pairs 0 left 0
+orbit.py 1 6331 4 0 shifts 878 tables 0 pairs 0 left 0
+orbit.py 2 6331 4 0 shifts 878 tables 0 pairs 0 left 0
+order 24 total 824602416 311.94
+checked 852286320

@@ -101,7 +101,7 @@ def verify(path,verbose=True):
     return (kind,len(maps),n,len(base),volume24)
 
 if __name__=='__main__':
-    files = list(map(Path,sys.argv[1:])) or sorted((HOME/'certificates').glob('*.json'))
+    files = list(map(Path,sys.argv[1:])) or sorted((HOME/'certificates').rglob('*.json'))
     require(files,'no certificates')
     results=[verify(path) for path in files]
     print(f'Checked {len(files)} certificates with {sum(row[1]*row[3] for row in results)} images.')

@@ -1,0 +1,225 @@
+643_0#0#0.1 15 1221 53273 75498 0.18
+True {'restarts': 5, 'conflicts': 254, 'decisions': 8525, 'propagations': 717416}
+front 6 20 (Fraction(2, 3), True) (Fraction(1, 1), 0)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 0 True 0.55
+True {'restarts': 5, 'conflicts': 190, 'decisions': 7566, 'propagations': 303808}
+front 11 15 (Fraction(2, 1), 0) (Fraction(2, 1), True)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 1 True 0.9
+True {'restarts': 13, 'conflicts': 177, 'decisions': 6914, 'propagations': 343805}
+front 11 15 (Fraction(2, 1), 0) (Fraction(2, 1), True)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 2 True 1.24
+True {'restarts': 5, 'conflicts': 145, 'decisions': 8871, 'propagations': 335375}
+front 7 19 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 3 True 1.58
+True {'restarts': 3, 'conflicts': 118, 'decisions': 6133, 'propagations': 191636}
+front 7 19 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 4 True 1.91
+True {'restarts': 3, 'conflicts': 161, 'decisions': 8002, 'propagations': 304574}
+front 7 19 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 5 True 2.24
+True {'restarts': 1, 'conflicts': 181, 'decisions': 5415, 'propagations': 212981}
+front 8 18 (Fraction(1, 1), True) (Fraction(3, 2), False)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 6 True 2.56
+True {'restarts': 10, 'conflicts': 167, 'decisions': 9343, 'propagations': 388567}
+front 11 15 (Fraction(2, 1), 0) (Fraction(2, 1), True)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 7 True 2.89
+True {'restarts': 3, 'conflicts': 124, 'decisions': 6627, 'propagations': 165318}
+front 7 19 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 8 True 3.21
+True {'restarts': 5, 'conflicts': 115, 'decisions': 12248, 'propagations': 352037}
+front 7 19 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 9 True 3.72
+True {'restarts': 7, 'conflicts': 296, 'decisions': 11843, 'propagations': 344628}
+front 11 15 (Fraction(2, 1), 0) (Fraction(2, 1), True)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 10 True 4.06
+True {'restarts': 10, 'conflicts': 138, 'decisions': 12868, 'propagations': 386794}
+front 6 20 (Fraction(2, 3), True) (Fraction(1, 1), 0)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 11 True 4.41
+True {'restarts': 6, 'conflicts': 135, 'decisions': 13170, 'propagations': 344316}
+front 7 19 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 12 True 4.71
+True {'restarts': 4, 'conflicts': 129, 'decisions': 8888, 'propagations': 286901}
+front 7 19 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 13 True 5.05
+True {'restarts': 12, 'conflicts': 149, 'decisions': 32297, 'propagations': 859148}
+front 7 19 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 2), (5, 2), (4, 1), (6, 2), (3, 2), (6, 3), (7, 3), (8, 3), (5, 1), (7, 2)] N<= []
+643_0#0#0.1 14 True 5.44
+643_0#0#0.2 13 1261 52451 71466 5.64
+False {'restarts': 21, 'conflicts': 309, 'decisions': 1562, 'propagations': 889701}
+643_0#0#0.2 0 False 6.03
+True {'restarts': 114, 'conflicts': 2261, 'decisions': 9019, 'propagations': 7933913}
+front 6 8 (Fraction(1, 1), True) (Fraction(3, 2), False)
+N> [(4, 2), (5, 3), (4, 3), (6, 4), (6, 3), (7, 4), (8, 5), (5, 4), (7, 5), (3, 3)] N<= []
+643_0#0#0.2 1 True 7.27
+False {'restarts': 0, 'conflicts': 30, 'decisions': 424, 'propagations': 32935}
+643_0#0#0.2 2 False 7.53
+False {'restarts': 41, 'conflicts': 398, 'decisions': 1561, 'propagations': 898212}
+643_0#0#0.2 3 False 7.9
+True {'restarts': 119, 'conflicts': 585, 'decisions': 9883, 'propagations': 2314700}
+front 6 8 (Fraction(1, 1), True) (Fraction(3, 2), False)
+N> [(4, 2), (5, 3), (4, 3), (6, 4), (6, 3), (7, 4), (8, 5), (5, 4), (7, 5), (3, 3)] N<= []
+643_0#0#0.2 4 True 8.43
+False {'restarts': 77, 'conflicts': 876, 'decisions': 2548, 'propagations': 2578393}
+643_0#0#0.2 5 False 8.97
+False {'restarts': 0, 'conflicts': 19, 'decisions': 38, 'propagations': 82437}
+643_0#0#0.2 6 False 9.24
+True {'restarts': 0, 'conflicts': 111, 'decisions': 4431, 'propagations': 162096}
+front 5 9 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 2), (5, 3), (4, 3), (6, 4), (6, 3), (7, 4), (8, 5), (5, 4), (7, 5), (3, 3)] N<= []
+643_0#0#0.2 7 True 9.52
+True {'restarts': 11, 'conflicts': 162, 'decisions': 6415, 'propagations': 407778}
+front 5 9 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 2), (5, 3), (4, 3), (6, 4), (6, 3), (7, 4), (8, 5), (5, 4), (7, 5), (3, 3)] N<= []
+643_0#0#0.2 8 True 9.85
+True {'restarts': 158, 'conflicts': 1174, 'decisions': 9560, 'propagations': 4420327}
+front 14 0 (Fraction(4, 1), True) None
+N> [(4, 2), (5, 3), (4, 3), (6, 4), (6, 3), (7, 4), (8, 5), (5, 4), (7, 5), (3, 3)] N<= []
+643_0#0#0.2 9 True 10.62
+True {'restarts': 9, 'conflicts': 130, 'decisions': 16524, 'propagations': 630372}
+front 5 9 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 2), (5, 3), (4, 3), (6, 4), (6, 3), (7, 4), (8, 5), (5, 4), (7, 5), (3, 3)] N<= []
+643_0#0#0.2 10 True 10.92
+True {'restarts': 1, 'conflicts': 111, 'decisions': 4523, 'propagations': 424546}
+front 5 9 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 2), (5, 3), (4, 3), (6, 4), (6, 3), (7, 4), (8, 5), (5, 4), (7, 5), (3, 3)] N<= []
+643_0#0#0.2 11 True 11.19
+True {'restarts': 19, 'conflicts': 197, 'decisions': 5398, 'propagations': 524204}
+front 5 9 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 2), (5, 3), (4, 3), (6, 4), (6, 3), (7, 4), (8, 5), (5, 4), (7, 5), (3, 3)] N<= []
+643_0#0#0.2 12 True 11.48
+643_0#2#0.1 14 1261 52451 71466 11.66
+False {'restarts': 0, 'conflicts': 42, 'decisions': 102, 'propagations': 117321}
+643_0#2#0.1 0 False 11.89
+True {'restarts': 113, 'conflicts': 2240, 'decisions': 11463, 'propagations': 6639132}
+front 6 8 (Fraction(1, 1), True) (Fraction(3, 2), False)
+N> [(4, 3), (5, 3), (6, 4), (4, 2), (3, 3), (5, 4), (7, 5), (7, 4), (8, 5), (6, 3)] N<= []
+643_0#2#0.1 1 True 12.9
+True {'restarts': 5, 'conflicts': 150, 'decisions': 3549, 'propagations': 321629}
+front 6 8 (Fraction(1, 1), True) (Fraction(3, 2), False)
+N> [(4, 3), (5, 3), (6, 4), (4, 2), (3, 3), (5, 4), (7, 5), (7, 4), (8, 5), (6, 3)] N<= []
+643_0#2#0.1 2 True 13.18
+True {'restarts': 51, 'conflicts': 630, 'decisions': 7096, 'propagations': 1579439}
+front 6 8 (Fraction(1, 1), True) (Fraction(3, 2), False)
+N> [(4, 3), (5, 3), (6, 4), (4, 2), (3, 3), (5, 4), (7, 5), (7, 4), (8, 5), (6, 3)] N<= []
+643_0#2#0.1 3 True 13.61
+False {'restarts': 46, 'conflicts': 1818, 'decisions': 3506, 'propagations': 5317956}
+643_0#2#0.1 4 False 14.42
+True {'restarts': 47, 'conflicts': 1792, 'decisions': 9968, 'propagations': 5017903}
+front 5 9 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 3), (5, 3), (6, 4), (4, 2), (3, 3), (5, 4), (7, 5), (7, 4), (8, 5), (6, 3)] N<= []
+643_0#2#0.1 5 True 15.42
+False {'restarts': 0, 'conflicts': 34, 'decisions': 627, 'propagations': 63517}
+643_0#2#0.1 6 False 15.66
+True {'restarts': 21, 'conflicts': 613, 'decisions': 6381, 'propagations': 2090164}
+front 6 8 (Fraction(1, 1), True) (Fraction(3, 2), False)
+N> [(4, 3), (5, 3), (6, 4), (4, 2), (3, 3), (5, 4), (7, 5), (7, 4), (8, 5), (6, 3)] N<= []
+643_0#2#0.1 7 True 16.18
+False {'restarts': 0, 'conflicts': 37, 'decisions': 218, 'propagations': 79946}
+643_0#2#0.1 8 False 16.42
+False {'restarts': 60, 'conflicts': 1136, 'decisions': 2553, 'propagations': 3365307}
+643_0#2#0.1 9 False 17.0
+True {'restarts': 30, 'conflicts': 289, 'decisions': 7863, 'propagations': 985156}
+front 5 9 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(4, 3), (5, 3), (6, 4), (4, 2), (3, 3), (5, 4), (7, 5), (7, 4), (8, 5), (6, 3)] N<= []
+643_0#2#0.1 10 True 17.38
+True {'restarts': 38, 'conflicts': 475, 'decisions': 6015, 'propagations': 1761540}
+front 6 8 (Fraction(1, 1), True) (Fraction(3, 2), False)
+N> [(4, 3), (5, 3), (6, 4), (4, 2), (3, 3), (5, 4), (7, 5), (7, 4), (8, 5), (6, 3)] N<= []
+643_0#2#0.1 11 True 17.83
+False {'restarts': 1, 'conflicts': 44, 'decisions': 437, 'propagations': 67668}
+643_0#2#0.1 12 False 18.07
+True {'restarts': 19, 'conflicts': 674, 'decisions': 5596, 'propagations': 1671318}
+front 6 8 (Fraction(1, 1), True) (Fraction(3, 2), False)
+N> [(4, 3), (5, 3), (6, 4), (4, 2), (3, 3), (5, 4), (7, 5), (7, 4), (8, 5), (6, 3)] N<= []
+643_0#2#0.1 13 True 18.5
+643_2#0#0.1 3 1221 53273 75498 18.69
+True {'restarts': 69, 'conflicts': 1922, 'decisions': 66499, 'propagations': 2551293}
+front 7 19 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(6, 2), (5, 2), (4, 1), (4, 2), (8, 3), (7, 3), (7, 2), (5, 1), (3, 2), (6, 3)] N<= []
+643_2#0#0.1 0 True 19.5
+True {'restarts': 79, 'conflicts': 1744, 'decisions': 54193, 'propagations': 2526649}
+front 7 19 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(6, 2), (5, 2), (4, 1), (4, 2), (8, 3), (7, 3), (7, 2), (5, 1), (3, 2), (6, 3)] N<= []
+643_2#0#0.1 1 True 20.17
+True {'restarts': 87, 'conflicts': 1885, 'decisions': 58125, 'propagations': 2626130}
+front 7 19 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(6, 2), (5, 2), (4, 1), (4, 2), (8, 3), (7, 3), (7, 2), (5, 1), (3, 2), (6, 3)] N<= []
+643_2#0#0.1 2 True 20.81
+643_2#0#0.2 4 1261 52451 71466 21.01
+False {'restarts': 130, 'conflicts': 2910, 'decisions': 16873, 'propagations': 2712918}
+643_2#0#0.2 0 False 21.66
+False {'restarts': 57, 'conflicts': 1271, 'decisions': 11478, 'propagations': 1055948}
+643_2#0#0.2 1 False 22.0
+None {'restarts': 851, 'conflicts': 8000, 'decisions': 47226, 'propagations': 9538192}
+643_2#0#0.2 2 None 24.65
+False {'restarts': 57, 'conflicts': 1169, 'decisions': 7560, 'propagations': 855329}
+643_2#0#0.2 3 False 24.96
+643_2#2#0.1 10 1261 52451 71466 25.17
+False {'restarts': 220, 'conflicts': 4094, 'decisions': 19971, 'propagations': 3438140}
+643_2#2#0.1 0 False 25.84
+False {'restarts': 115, 'conflicts': 1351, 'decisions': 6915, 'propagations': 843229}
+643_2#2#0.1 1 False 26.21
+False {'restarts': 94, 'conflicts': 2725, 'decisions': 9709, 'propagations': 1663980}
+643_2#2#0.1 2 False 26.7
+False {'restarts': 96, 'conflicts': 2941, 'decisions': 11888, 'propagations': 2867410}
+643_2#2#0.1 3 False 27.3
+True {'restarts': 477, 'conflicts': 7054, 'decisions': 120703, 'propagations': 6672260}
+front 5 9 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(6, 4), (4, 3), (5, 3), (4, 2), (7, 5), (5, 4), (8, 5), (7, 4), (3, 3), (6, 3)] N<= []
+643_2#2#0.1 4 True 28.95
+False {'restarts': 33, 'conflicts': 518, 'decisions': 3371, 'propagations': 311786}
+643_2#2#0.1 5 False 29.22
+False {'restarts': 111, 'conflicts': 1714, 'decisions': 14417, 'propagations': 1593553}
+643_2#2#0.1 6 False 29.66
+False {'restarts': 72, 'conflicts': 1923, 'decisions': 14006, 'propagations': 1577407}
+643_2#2#0.1 7 False 30.11
+False {'restarts': 57, 'conflicts': 799, 'decisions': 7520, 'propagations': 888991}
+643_2#2#0.1 8 False 30.45
+True {'restarts': 841, 'conflicts': 6856, 'decisions': 181709, 'propagations': 11011597}
+front 5 9 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(6, 4), (4, 3), (5, 3), (4, 2), (7, 5), (5, 4), (8, 5), (7, 4), (3, 3), (6, 3)] N<= []
+643_2#2#0.1 9 True 32.62
+643_2#2#0.2 7 1221 53273 75498 32.82
+True {'restarts': 376, 'conflicts': 7519, 'decisions': 35286, 'propagations': 8372193}
+front 0 26 None (Fraction(1, 3), False)
+N> [(6, 2), (4, 1), (5, 2), (4, 2), (7, 2), (5, 1), (8, 3), (7, 3), (6, 3), (3, 2)] N<= []
+643_2#2#0.2 0 True 35.01
+True {'restarts': 486, 'conflicts': 7972, 'decisions': 32271, 'propagations': 8548764}
+front 0 26 None (Fraction(1, 3), False)
+N> [(6, 2), (4, 1), (5, 2), (4, 2), (7, 2), (5, 1), (8, 3), (7, 3), (6, 3), (3, 2)] N<= []
+643_2#2#0.2 1 True 37.06
+True {'restarts': 616, 'conflicts': 7523, 'decisions': 36101, 'propagations': 9516553}
+front 0 26 None (Fraction(1, 3), False)
+N> [(6, 2), (4, 1), (5, 2), (4, 2), (7, 2), (5, 1), (8, 3), (7, 3), (6, 3), (3, 2)] N<= []
+643_2#2#0.2 2 True 39.41
+True {'restarts': 965, 'conflicts': 7292, 'decisions': 77770, 'propagations': 15507253}
+front 11 15 (Fraction(2, 1), 0) (Fraction(2, 1), True)
+N> [(6, 2), (4, 1), (5, 2), (4, 2), (7, 2), (5, 1), (8, 3), (7, 3), (6, 3), (3, 2)] N<= []
+643_2#2#0.2 3 True 42.45
+True {'restarts': 865, 'conflicts': 7099, 'decisions': 187602, 'propagations': 12677921}
+front 7 19 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(6, 2), (4, 1), (5, 2), (4, 2), (7, 2), (5, 1), (8, 3), (7, 3), (6, 3), (3, 2)] N<= []
+643_2#2#0.2 4 True 45.19
+True {'restarts': 889, 'conflicts': 7449, 'decisions': 100679, 'propagations': 13447160}
+front 7 19 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(6, 2), (4, 1), (5, 2), (4, 2), (7, 2), (5, 1), (8, 3), (7, 3), (6, 3), (3, 2)] N<= []
+643_2#2#0.2 5 True 47.89
+True {'restarts': 1048, 'conflicts': 7097, 'decisions': 188498, 'propagations': 18427111}
+front 7 19 (Fraction(1, 1), 0) (Fraction(1, 1), True)
+N> [(6, 2), (4, 1), (5, 2), (4, 2), (7, 2), (5, 1), (8, 3), (7, 3), (6, 3), (3, 2)] N<= []
+643_2#2#0.2 6 True 50.74

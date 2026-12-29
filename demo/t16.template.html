@@ -2,8 +2,8 @@
 <html lang="zh-CN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="正四面体十六等分的交互截面。用同一个原型的 3,096 个凸块和十六个整份等距计算。">
-<title>正四面体十六等分 · 截面观察</title>
+<meta name="description" content="正四面体__NUM__等分的交互截面。用同一个原型的 __CELLS__ 个凸块和__NUM__个整份等距计算。">
+<title>正四面体__NUM__等分 · 截面观察</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#192f32;--text:#485e60;--accent:#12635d;--line:#d5deda;--wash:#e8f2eb}
@@ -37,11 +37,11 @@ footer{margin:25px 0;border-top:1px solid var(--line);padding-top:18px;font-size
 @media(max-width:815px){body{padding:0 16px}main{grid-template-columns:1fr;margin-top:16px}figure{padding:12px}canvas{max-width:480px;margin:auto}section{padding:20px;gap:12px}h1{margin-top:20px}header{font-size:14px;padding:14px 0}header nav{font-size:14px;gap:13px}#pieces{gap:6px}#pieces button{font-size:14px}figcaption{margin:2px 0 4px}.intro{font-size:15px}}
 @media(max-width:365px){#pieces{grid-template-columns:repeat(4,1fr)}}
 </style>
-<header><a href="https://platonic-dissections.zhangyingqi-150.chatgpt.site/#T16">正多面体的全等分割</a><nav><a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.2.0/connected/T16.md">构造</a><a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.2.0/connected/examples/T16.json">坐标</a><a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.2.0/audit/coordinates.py">核验器</a></nav></header>
-<h1>正四面体的十六等分</h1>
+<header><a href="https://platonic-dissections.zhangyingqi-150.chatgpt.site/#T__K__">正多面体的全等分割</a><nav><a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.3.0/__PROOF__">构造</a><a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.3.0/__COORD__">坐标</a><a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.3.0/audit/coordinates.py">核验器</a></nav></header>
+<h1>正四面体的__TITLE__</h1>
 <p class="intro">每种颜色代表一整份。拖动切面，观察同一份怎样穿过不同高度。点选色块或编号可以单独查看。</p>
 <main>
-<figure><canvas role="img" aria-label="十六个全等部分与当前切面的交集" id="view" width="1400" height="1400"></canvas><figcaption id="caption"></figcaption></figure>
+<figure><canvas role="img" aria-label="__NUM__个全等部分与当前切面的交集" id="view" width="1400" height="1400"></canvas><figcaption id="caption"></figcaption></figure>
 <section>
 <div class="row"><h2>切面法向</h2><div id="axes" aria-label="选择切面法向" role="group"></div></div>
 <div><div class="row"><label for="z">切面位置</label><output id="value" for="z"></output></div>
@@ -54,14 +54,14 @@ footer{margin:25px 0;border-top:1px solid var(--line);padding-top:18px;font-size
 </article>
 <article>
 <div class="row"><h2>各份截面积之和 / 母体截面积</h2><span id="area"></span></div>
-<p class="help">全部 16 份由同一组 3,096 个凸块整体搬动得到。其中 8 个放置保向，8 个反向。即使体积相等，同一切面里的面积也可以不同。</p>
+<p class="help">全部 __K__ 份由同一组 __CELLS__ 个凸块整体搬动得到。__SIGNS__即使体积相等，同一切面里的面积也可以不同。</p>
 </article>
 </section>
 </main>
 <h2>如何理解截面</h2>
-<p>截面是矩形，图中两轴沿矩形的边，默认将长边放大到画布宽度，勾选“固定比例尺”可比较不同切面的实际大小。切面总取在两层相邻顶点坐标之间，避开共面边界。截面上看似分开的区域可以在三维中相连。显示和面积统计使用浮点数，无法单凭面积排除重叠或缺口。<a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.2.0/audit/README.md">独立核验</a>用整数运算检查完整三维覆盖及内部路径连通性。</p>
-<footer><span>T16 · v0.2.0 · AI 辅助研究稿</span><a href="https://platonic-dissections.zhangyingqi-150.chatgpt.site/#T16">在线查询份数</a></footer>
-<script type="application/json" id="coordinates">__T16_JSON__</script>
+<p>截面是矩形，图中两轴沿矩形的边，默认将长边放大到画布宽度，勾选“固定比例尺”可比较不同切面的实际大小。每个方向取 1,152 个高度，避开全部顶点及共面边界。截面上看似分开的区域可以在三维中相连。显示和面积统计使用浮点数，无法单凭面积排除重叠或缺口。<a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.3.0/audit/README.md">独立核验</a>用整数运算检查完整三维覆盖及内部路径连通性。</p>
+<footer><span>T__K__ · v0.3.0 · AI 辅助研究稿</span><a href="https://platonic-dissections.zhangyingqi-150.chatgpt.site/#T__K__">在线查询份数</a></footer>
+<script type="application/json" id="coordinates">__JSON__</script>
 <script>
 "use strict";
 const get=id=>document.getElementById(id);
@@ -69,8 +69,9 @@ const data=JSON.parse(get("coordinates").textContent), d=data.denominator;
 const canvas=get('view'),ctx=canvas.getContext("2d"), slider=get('z');
 const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
 const det=([a,b,c])=>a[0]*(b[1]*c[2]-b[2]*c[1])+a[1]*(b[2]*c[0]-b[0]*c[2])+a[2]*(b[0]*c[1]-b[1]*c[0]);
+const heightAt=j=>Math.floor((j+.5)*(d/144))+.5;
 const signs=data.maps.map(([m])=>det(m));
-const colors=["#115b60","#197345","#194f98","#7554a1","#47618c","#50752b","#10768b","#644a77","#a8541a","#a8346b","#90650d","#c43b37","#6c4534","#8e2e85","#bd4818","#8d343b"];
+const colors=data.k===8?["#115b60","#db8436","#3466b0","#a13473","#75a444","#6b4d9a","#15888e","#c74f34"]:["#115b60","#197345","#194f98","#7554a1","#47618c","#50752b","#10768b","#644a77","#a8541a","#a8346b","#90650d","#c43b37","#6c4534","#8e2e85","#bd4818","#8d343b"];
 let axis=2, selected=-1, parts, scene;
 function prepare(){
   const u=(axis+1)%3,v=(axis+2)%3;
@@ -86,7 +87,8 @@ function prepare(){
 const turn=(p,q,r)=>(q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0]);
 function clip(points,h){
   // Keep projected coordinates homogeneous until the hull is known.
-  // |x|,|y| <= 1152 and 0 < w <= 168, so 6*1152^2*168^3 < 2^53.
+  // Pairwise products for sorting are exact (checked by the generator).
+  // The 3x3 determinant for T8 requires larger integers.
   const section=[];
   for(let i=0;i<points.length;i++)for(let j=0;j<i;j++){
     let a=points[i],b=points[j];
@@ -96,10 +98,15 @@ function clip(points,h){
     section.push([a[0]*u+b[0]*v,a[1]*u+b[1]*v,u+v]);
   }
   section.sort((a,b)=>a[0]*b[2]-b[0]*a[2] || a[1]*b[2]-b[1]*a[2]);
+  if(d>144)for(const p of section)p.exact=p.map(BigInt);
   const chain=points=>{
     const list=[];
     for(const p of points){
-      while(list.length>1 && det([list.at(-2),list.at(-1),p])<=0)list.pop();
+      while(list.length>1){
+        const a=list.at(-2),b=list.at(-1);
+        if(det(d>144?[a.exact,b.exact,p.exact]:[a,b,p])>0)break;
+        list.pop();
+      }
       list.push(p);
     }
     list.pop();
@@ -145,13 +152,13 @@ function paint(){
   get("area").textContent=(100*total/full).toFixed(6)+"%";
   const visible=images.filter(v=>v.count).length;
   get("caption").textContent="切到 "+visible+" 份，共 "+images.reduce((u,v)=>u+v.count,0).toLocaleString("zh-CN")+" 个凸块";
-  get("status").textContent=selected<0?"当前显示全部 16 份。选择一个编号，可查看这份的取向和截面积占比。":
+  get("status").textContent=selected<0?"当前显示全部 __K__ 份。选择一个编号，可查看这份的取向和截面积占比。":
     "第 "+(selected+1)+" 份 · "+(signs[selected]===1?"保向":"反向")+" · "+(images[selected].count?
       "切到 "+images[selected].count+" 个凸块，占母体截面积的 "+(100*images[selected].area/full).toFixed(3)+"%。":"与此切面不相交。");
   for(const [i,el] of [...get("pieces").children].entries())el.setAttribute("aria-pressed",i===selected);
   for(const [i,el] of [...get("axes").children].entries())el.setAttribute("aria-pressed",i===axis);
 }
-function update(){scene=slice(+slider.value+.5);paint()}
+function update(){scene=slice(heightAt(+slider.value));paint()}
 function choose(i){selected=selected===i?-1:i;paint()}
 function button(parent,label,click,color){
   const el=document.createElement("button");el.textContent=label;el.onclick=click;
@@ -159,7 +166,7 @@ function button(parent,label,click,color){
   get(parent).append(el);return el;
 }
 for(let i=0;i<3;i++)button('axes','XYZ'[i],()=>{axis=i;prepare();update()});
-for(let i=0;i<16;i++){
+for(let i=0;i<data.k;i++){
   const b=button('pieces',String(i+1),()=>choose(i),colors[i]);
   b.setAttribute('aria-label','第 '+(i+1)+' 份，'+(signs[i]===1?'保向':'反向'));
 }

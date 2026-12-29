@@ -1,0 +1,7 @@
+PASS T24 n=4, d=[0, 0, 12, 12], proper=24, reverse=0, covered=816
+PASS T28 n=14, d=[0, 0, 4, 24], proper=16, reverse=12, covered=33096
+PASS T36 n=9, d=[0, 12, 12, 12], proper=36, reverse=0, covered=8856
+PASS T48 n=4, d=[0, 0, 24, 24], proper=24, reverse=24, covered=816
+PASS T60 n=5, d=[0, 12, 24, 24], proper=36, reverse=24, covered=1560
+PASS T72 n=9, d=[0, 24, 24, 24], proper=36, reverse=36, covered=8856
+PASS T8 n=8, d=[0, 0, 4, 4], proper=8, reverse=0, covered=6240

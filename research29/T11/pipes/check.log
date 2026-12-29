@@ -1,0 +1,18 @@
+class (3, 2) nodes 11 different cycle vectors 14 index 11 full cone
+class (3, 1) nodes 11 different cycle vectors 14 index 11 full cone
+pipes/p0add5.json D 4 P 5 finite 329 297 rays 59 period slots 825 balance 5 6
+pipes/p0add6.json D 4 P 5 finite 330 299 rays 57 period slots 799 balance 6 5
+pipes/p0sub5.json D 1 P 0 finite 48 45 rays 11 period slots 155 balance -5 -6
+pipes/p0sub6.json D 1 P 0 finite 45 42 rays 11 period slots 153 balance -6 -5
+pipes/p1add5.json D 4 P 5 finite 321 289 rays 59 period slots 965 balance 5 6
+pipes/p1add6.json D 4 P 5 finite 327 296 rays 57 period slots 931 balance 6 5
+pipes/p1sub5.json D 1 P 0 finite 48 45 rays 11 period slots 151 balance -5 -6
+pipes/p1sub6.json D 1 P 0 finite 45 42 rays 11 period slots 157 balance -6 -5
+pipes/p2add5.json D 4 P 5 finite 320 288 rays 59 period slots 919 balance 5 6
+pipes/p2add6.json D 4 P 5 finite 323 292 rays 57 period slots 889 balance 6 5
+pipes/p2sub5.json D 1 P 0 finite 50 47 rays 11 period slots 197 balance -5 -6
+pipes/p2sub6.json D 1 P 0 finite 47 44 rays 11 period slots 199 balance -6 -5
+pipes/p3add5.json D 4 P 5 finite 320 288 rays 59 period slots 827 balance 5 6
+pipes/p3add6.json D 4 P 5 finite 320 289 rays 57 period slots 797 balance 6 5
+pipes/p3sub5.json D 1 P 0 finite 48 45 rays 11 period slots 153 balance -5 -6
+pipes/p3sub6.json D 1 P 0 finite 45 42 rays 11 period slots 155 balance -6 -5

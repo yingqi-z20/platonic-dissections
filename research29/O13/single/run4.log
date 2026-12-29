@@ -1,0 +1,28 @@
+tables 31744 representatives 13184
+dimension four 2682
+sweep 1 120 100 2521 9487062
+sweep 2 117 260 2460 1520244
+gate 2 242 310 remaining 2387 814427
+gate 3 139 610 remaining 1931 223741
+gate 3 218 2300 remaining 837 19505
+branch 3 204 1330 22 38 remaining 761 12645
+branch 4 162 2350 32 65 remaining 464 3626
+deeper 4 233 4200 48 102 remaining 304 1980
+clip 5 169 7800 52 105 remaining 123 418
+clip 6 182 14800 78 155 remaining 54 148
+power 6 193 12600 91 212 remaining 51 136
+around 4 176 3950 80 210 remaining 44 79
+reach 5 190 5850 94 252 remaining 31 58
+reach 6 175 15300 100 262 remaining 19 34
+reach 7 169 31300 123 325 remaining 12 18
+reach 7 188 53800 148 476 remaining 3 4
+reach 8 163 79500 182 651 remaining 2 2
+before subdivision 3068 4 [7825]
+before subdivision 3502 4 [12445]
+weak orders 150
+reach 4 181 1970 50 78 remaining 48 48
+reach 5 196 6100 80 180 remaining 27 27
+pole 6 178 17800 109 264 remaining 10 10
+compact 9 190 58800 207 705 remaining 0 0
+dimension four verified
+seconds 3565.31

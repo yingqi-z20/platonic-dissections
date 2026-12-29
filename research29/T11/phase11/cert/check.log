@@ -1,0 +1,25 @@
+net (11, -11, -11, 11) components/available ([24], 60)
+1 9 15 21
+3 2 4 5
+5 8 12 14
+6 1 7 13
+7 4 10 16
+8 7 13 15
+9 10 16 17
+10 18 19 20
+loops 23 index 22 full cone True extra mod 2 [(1, 0, 1)]
+old walls
+K 52 F [-396, 275, -253, -231, 0, -407] 3M-F mod11 [0, 0, 0, 0, 0, 0] moments /11 [-92, -303, -264]
+new walls before adjustment
+wall 0 85 1982 B 254
+wall 1 85 1978 B 256
+wall 2 85 1978 B 256
+wall 3 85 1982 B 254
+K 105 F [-1457, 380, 871, -1314, 789, -325] 3M-F mod11 [5, 5, 9, 5, 3, 6] moments /11 [-96, -45, -201]
+new walls after adjustment
+wall 0 85 1982 B 254
+wall 1 85 1978 B 256
+wall 2 85 1978 B 256
+wall 3 85 1982 B 254
+changed [0, 6, 9, 2] sum 17
+K 105 F [-1485, 352, 858, -1342, 858, -297] 3M-F mod11 [0, 0, 0, 0, 0, 0] moments /11 [-96, -26, -172]

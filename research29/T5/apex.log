@@ -1,0 +1,19 @@
+6 13 2 0 0 empty
+6 13 6 0 124 empty
+6 13 8 72 2 interior
+6 13 12 72 2 interior
+6 13 14 2 0 empty
+totals 6 13 2280 868 376 552 168 274
+6 16 2 0 4 empty
+6 16 6 4 76 midpoints
+6 16 8 76 2 interior
+6 16 12 76 2 interior
+6 16 14 6 12 midpoints
+totals 6 16 2785 1223 260 196 188 258
+8 13 2 5 0 empty
+8 13 6 5 0 empty
+8 13 8 120 0 empty
+8 13 12 120 0 empty
+8 13 14 25 24 open
+totals 8 13 2505 336 24 586 0 299
+PASS

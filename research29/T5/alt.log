@@ -1,0 +1,11 @@
+chart 0 perm 1 orientation 393 position 12
+chart 0 perm 2 orientation 391 position 12
+chart 1 perm 1 orientation 31915 position 3902681
+chart 1 perm 2 orientation 13875 position 326120
+chart 2 perm 1 orientation 13737 position 1374281
+chart 2 perm 2 orientation 7211 position 99069
+chart 3 perm 1 orientation 2137 position 7348
+chart 3 perm 2 orientation 2865 position 7948
+orientation 72524 depth 33 position 5717471 depth <=48 open 0
+orientation verdict 9241 7304 0 303 0 0 0 0 0 19418
+position cuts 133 30456 0 0 21055 20637 5725 13332 21473 72413 0 14634 163368 415779 0 1132044 16489 793 51039 680352 5221 108821

@@ -1,0 +1,51 @@
+D D inward (17, 21, 24, 31) multisets 10
+./axis_types lists.dat 10 630 111406 7265 39970 29388
+./axis_ring layer.dat 3000 29388 8 29153 227 54091
+./axis_ring layer.dat 3000 235 2 233 0 6362
+second layer survivors 2
+RUP [0, 41, 60, 83, 92] [109, 108] radius 3 lemmas 10
+RUP [0, 16, 37, 82, 103, 113] [85] radius 1 lemmas 30
+axis D remaining lists 0
+D I inward (7, 9, 11) multisets 14
+./axis_types lists.dat 14 882 1971746 21806 153875 91537
+./axis_ring layer.dat 3000 91537 23 89331 2183 134478
+./axis_ring layer.dat 3000 2206 20 2126 60 166672
+second layer survivors 80
+RUP [0, 17, 20, 66, 93, 117] [72] radius 2 lemmas 9
+RUP [0, 20, 99, 119] [103, 72, 51] radius 3 lemmas 5
+RUP [0, 20, 99, 119] [106, 74, 58] radius 3 lemmas 8
+RUP [0, 20, 99, 119] [102, 73, 50] radius 4 lemmas 1
+RUP [0, 20, 99, 119] [107, 75, 59] radius 4 lemmas 15
+RUP [0, 20, 99, 119] [109, 77, 56] radius 4 lemmas 0
+RUP [0, 10, 50, 70, 80, 90] [110] radius 4 lemmas 46199
+RUP [0, 11, 50, 70, 80, 90] [113] radius 3 lemmas 1616
+RUP [0, 11, 50, 70, 81, 90] [117] radius 2 lemmas 39
+RUP [0, 10, 50, 70, 81, 91] [114] radius 4 lemmas 32558
+RUP [0, 11, 50, 70, 81, 91] [117] radius 4 lemmas 3215
+RUP [0, 10, 50, 71, 80, 90] [110] radius 2 lemmas 253
+RUP [0, 11, 51, 70, 80, 90] [113] radius 2 lemmas 92
+RUP [0, 10, 51, 70, 81, 92] [119] radius 2 lemmas 32
+RUP [0, 10, 51, 70, 81, 92] [113] radius 2 lemmas 35
+RUP [0, 13, 59, 73, 86, 95] [118] radius 2 lemmas 53
+RUP [0, 13, 59, 73, 86, 95] [119] radius 2 lemmas 42
+RUP [0, 10, 51, 73, 81, 90] [117] radius 2 lemmas 150
+RUP [0, 10, 52, 79, 85, 96] [119] radius 3 lemmas 25
+RUP [0, 10, 52, 79, 85, 96] [114] radius 3 lemmas 53
+RUP [0, 11, 50, 71, 84, 97] [119] radius 3 lemmas 53
+RUP [0, 11, 50, 71, 84, 97] [117] radius 3 lemmas 39
+RUP [0, 12, 51, 73, 81, 90] [117] radius 3 lemmas 144
+RUP [0, 12, 51, 73, 81, 90] [119] radius 3 lemmas 94
+RUP [0, 11, 50, 78, 84, 97] [117] radius 2 lemmas 24
+RUP [0, 11, 50, 78, 84, 97] [119] radius 2 lemmas 20
+RUP [0, 10, 51, 73, 87, 90] [117] radius 3 lemmas 63
+RUP [0, 11, 50, 78, 84, 91] [117] radius 3 lemmas 41
+RUP [0, 12, 51, 70, 87, 94] [117] radius 2 lemmas 71
+RUP [0, 12, 51, 73, 87, 90] [117] radius 3 lemmas 54
+RUP [0, 12, 51, 73, 87, 90] [119] radius 3 lemmas 75
+RUP [0, 12, 51, 70, 87, 90] [119] radius 3 lemmas 44
+RUP [0, 12, 51, 70, 87, 90] [117] radius 3 lemmas 35
+RUP [0, 10, 51, 74, 88, 90] [113] radius 2 lemmas 40
+RUP [0, 12, 57, 75, 89, 94] [114] radius 2 lemmas 42
+RUP [0, 12, 57, 75, 89, 94] [119] radius 2 lemmas 30
+axis I remaining lists 44
+PASS: threefold excluded, fivefold requires one pole and its opposite ring

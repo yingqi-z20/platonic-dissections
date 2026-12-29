@@ -1,0 +1,7 @@
+kind=7 layouts=101 boxes=74770 tests=1211387
+kind=3 layouts=88 boxes=36846 tests=428469
+kind=5 layouts=54 boxes=24516 tests=264938
+boxes=136132 depth=27 polygon_depth=9
+tests=1904794 leaves=68075
+12737 392948 431928 590 4559
+PASS

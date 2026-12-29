@@ -313,3 +313,4 @@ int identify(const Group&g,First::Four cfg){
 }
 bool excluded(int id){return id==2||id==3||id==5;}
 } // namespace A4
+

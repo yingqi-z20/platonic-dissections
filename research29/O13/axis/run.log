@@ -1,0 +1,8 @@
+5 tables 0 by size {}
+7 tables 0 by size {}
+11 tables 0 by size {}
+13 tables 1 by size {5: 1}
+17 tables 7 by size {6: 4, 7: 3}
+19 tables 43 by size {6: 20, 7: 18, 8: 5}
+possible 19 profile ((2, 0), (2, 0), (2, 0), (1, 2), (1, 2), (1, 2), (1, 1), (1, 1)) labels 72 sample (0, 1, 3, 8, 13, 15, 5, 9)
+prime labels check OK

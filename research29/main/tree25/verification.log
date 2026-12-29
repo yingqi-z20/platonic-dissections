@@ -1,0 +1,6 @@
+Small class sizes by orbit counts: [1, 5, 6, 10]
+D: 10 tetrahedra, two opposite partitions and rank 6 checked.
+(1, 4, 2) U 149 W 5 local 0 end pairs 0 extensions 0 survivors 0
+(2, 2, 4) U 149 W 34 local 2 end pairs 4 extensions 6840 survivors 0
+(2, 3, 0) U 149 W 34 local 0 end pairs 0 extensions 0 survivors 0
+(3, 1, 2) U 149 W 176 local 0 end pairs 0 extensions 0 survivors 0

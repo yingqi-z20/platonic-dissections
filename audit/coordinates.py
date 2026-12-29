@@ -131,7 +131,8 @@ def contacts(triangles, size):
 
 
 def check(name):
-    obj = json.loads((ROOT/'connected'/'examples'/(name+'.json')).read_text())
+    src = ROOT/'research29/main/T8/coordinates.json' if name == 'T8' else ROOT/'connected'/'examples'/(name+'.json')
+    obj = json.loads(src.read_text())
     p, k, n, d = obj['poly'], obj['k'], obj['N'], obj['denominator']
     assert name == p+str(k) and len(obj['maps']) == k and n > 0 and d > 0
     assert type(n) is type(d) is int and p in ('T', 'O')
@@ -175,5 +176,5 @@ def check(name):
 if __name__ == '__main__':
     if not __debug__:
         raise SystemExit("Use Python without -O")
-    for case in ("T16", "T15", "O96"):
+    for case in ("T8", "T16", "T15", "O96"):
         check(case)

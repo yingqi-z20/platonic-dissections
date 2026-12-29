@@ -1,0 +1,5 @@
+PASS T8   N=8   seeds=1   bands=3   flags/seed=1032   graph=2472   convex parts/copy=6192
+Checked 1 connected dissections.
+PASS connected   cells=6192   denominator=14400   6 * volume * copies=1024
+PASS motions and all 3D coordinates
+T8 proper n=4 13 size vectors, no solution

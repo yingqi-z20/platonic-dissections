@@ -15,6 +15,22 @@ const examples = {
       "kind": "整数胞分带"
     }
   ],
+  "T8": [
+    {
+      "topology": 3,
+      "proper": true,
+      "proof": "research29/main/T8/README.md",
+      "data": "research29/main/T8/coordinates.json",
+      "kind": "保向坐标"
+    },
+    {
+      "topology": 0,
+      "proper": true,
+      "proof": "research29/main/vertices/even.md",
+      "data": "research29/main/vertices/examples/T8.json",
+      "kind": "顶点平移"
+    }
+  ],
   "T9": [
     {
       "topology": 3,
@@ -68,6 +84,13 @@ const examples = {
   "T16": [
     {
       "topology": 3,
+      "proper": true,
+      "proof": "research29/main/T16/connected.md",
+      "data": "research29/main/T16/数据.md",
+      "kind": "五套匹配表"
+    },
+    {
+      "topology": 3,
       "proper": false,
       "proof": "connected/T16.md",
       "data": "connected/mixed/T16.json",
@@ -79,6 +102,13 @@ const examples = {
       "proof": "certificates/README.md",
       "data": "certificates/T16.json",
       "kind": "整数胞分带"
+    },
+    {
+      "topology": 0,
+      "proper": false,
+      "proof": "certificates/4454aa/README.md",
+      "data": "certificates/4454aa/T16.json",
+      "kind": "4454aa 的小型证书"
     }
   ],
   "T18": [
@@ -118,6 +148,24 @@ const examples = {
       "proof": "certificates/README.md",
       "data": "certificates/T20.json",
       "kind": "整数胞分带"
+    }
+  ],
+  "T24": [
+    {
+      "topology": 0,
+      "proper": true,
+      "proof": "research29/main/vertices/even.md",
+      "data": "research29/main/vertices/examples/T24.json",
+      "kind": "顶点平移"
+    }
+  ],
+  "T28": [
+    {
+      "topology": 0,
+      "proper": false,
+      "proof": "research29/main/vertices/even.md",
+      "data": "research29/main/vertices/examples/T28.json",
+      "kind": "顶点平移"
     }
   ],
   "T30": [
@@ -162,6 +210,13 @@ const examples = {
     },
     {
       "topology": 0,
+      "proper": true,
+      "proof": "research29/main/vertices/even.md",
+      "data": "research29/main/vertices/examples/T36.json",
+      "kind": "顶点平移"
+    },
+    {
+      "topology": 0,
       "proper": false,
       "proof": "connected/README.md",
       "data": "connected/doubled/T36.json",
@@ -182,6 +237,20 @@ const examples = {
       "proof": "certificates/README.md",
       "data": "certificates/T48.json",
       "kind": "整数胞分带"
+    },
+    {
+      "topology": 0,
+      "proper": false,
+      "proof": "certificates/4454aa/README.md",
+      "data": "certificates/4454aa/T48.json",
+      "kind": "4454aa 的小型证书"
+    },
+    {
+      "topology": 0,
+      "proper": false,
+      "proof": "research29/main/vertices/even.md",
+      "data": "research29/main/vertices/examples/T48.json",
+      "kind": "顶点平移"
     }
   ],
   "T60": [
@@ -198,6 +267,13 @@ const examples = {
       "proof": "connected/README.md",
       "data": "connected/candidates/T60_c0.json",
       "kind": "基础原型"
+    },
+    {
+      "topology": 0,
+      "proper": false,
+      "proof": "research29/main/vertices/even.md",
+      "data": "research29/main/vertices/examples/T60.json",
+      "kind": "顶点平移"
     }
   ],
   "T72": [
@@ -207,6 +283,13 @@ const examples = {
       "proof": "connected/README.md",
       "data": "connected/doubled/T72.json",
       "kind": "翻倍"
+    },
+    {
+      "topology": 0,
+      "proper": false,
+      "proof": "research29/main/vertices/even.md",
+      "data": "research29/main/vertices/examples/T72.json",
+      "kind": "顶点平移"
     }
   ],
   "T96": [
@@ -493,6 +576,13 @@ const examples = {
       "proof": "certificates/README.md",
       "data": "certificates/O32.json",
       "kind": "整数胞分带"
+    },
+    {
+      "topology": 0,
+      "proper": false,
+      "proof": "certificates/4454aa/README.md",
+      "data": "certificates/4454aa/O32.json",
+      "kind": "4454aa 的小型证书"
     }
   ],
   "O36": [
@@ -621,6 +711,13 @@ const examples = {
       "proof": "certificates/README.md",
       "data": "certificates/O96.json",
       "kind": "整数胞分带"
+    },
+    {
+      "topology": 0,
+      "proper": false,
+      "proof": "certificates/4454aa/README.md",
+      "data": "certificates/4454aa/O96.json",
+      "kind": "4454aa 的小型证书"
     }
   ],
   "O120": [
@@ -664,6 +761,24 @@ const examples = {
       "proof": "connected/README.md",
       "data": "connected/doubled/O240.json",
       "kind": "翻倍"
+    }
+  ],
+  "I14": [
+    {
+      "topology": 0,
+      "proper": true,
+      "proof": "research29/D14/ico/README.md",
+      "data": "research29/D14/ico/I14.json.z",
+      "kind": "黄金比坐标"
+    }
+  ],
+  "I28": [
+    {
+      "topology": 0,
+      "proper": false,
+      "proof": "research29/D14/ico/README.md",
+      "data": "research29/D14/ico/I28.json.z",
+      "kind": "黄金比坐标"
     }
   ]
 };

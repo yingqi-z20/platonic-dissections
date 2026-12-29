@@ -1,0 +1,22 @@
+input cones 2448 reduced orientation hash matches
+i 2380 12289688 counts
+j 2359 2246250 counts and sha256
+k 2321 1298680 counts and sha256
+l 2202 703787 counts and sha256
+m 1719 178655 counts and sha256
+n 1653 149324 counts and sha256
+o 1287 53503 counts and sha256
+p 1007 34520 counts and sha256
+s 507 8006 counts and sha256
+t 360 3718 counts and sha256
+u 333 3037 counts and sha256
+v 255 1163 counts and sha256
+w 229 892 counts and sha256
+x 139 460 counts and sha256
+y 89 252 counts and sha256
+z 63 136 counts and sha256
+aa 44 84 counts and sha256
+ab 42 81 counts and sha256
+ac 18 23 counts and sha256
+ad previous local and remote runs: output hashes, input rows and all log columns except time match
+ad high ranks only 9 10 [(527, [7825]), (531, [7825, 11154]), (927, [7825]), (1359, [7825]), (1391, [7825]), (1407, [7825]), (1439, [7825]), (2597, [7825]), (3503, [12445])]

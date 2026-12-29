@@ -52,6 +52,7 @@ def compare(directory, code):
     suffixes = {".cpp", ".hpp", ".inc", ".py"} if code else {".md"}
     corpus = [p for p in ROOT.rglob("*") if p.is_file() and p.suffix in suffixes
               and p.relative_to(ROOT).parts[0] not in {".git", "demo", "docs", "audit"}
+              and not any(q.startswith("tmp") for q in p.relative_to(ROOT).parts[:-1])
               and (p.parent != ROOT or p.name in {"verify.py", "lookup.py", "recheck.py",
                                                  "orientation.md", "问题清单.md"})]
     index = defaultdict(set)

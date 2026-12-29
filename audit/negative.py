@@ -1,7 +1,9 @@
-"""Negative controls for the two 3D checkers. Uses only temporary, modified copies."""
+"""Negative controls for the 3D checkers. Uses only temporary, modified copies."""
 from contextlib import redirect_stdout
 from io import StringIO
 import json
+import zlib
+import ico
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -30,6 +32,21 @@ def test(temp):
     obj["maps"][0][1][2] += 1
     (temp/path).write_text(json.dumps(obj))
     expect_failure(lambda: coordinates.check("T16"), "translation changed in T16")
+    path = Path("research29/main/T8/coordinates.json")
+    (temp/path).parent.mkdir(parents=True)
+    obj = json.loads((ROOT/path).read_text())
+    obj["maps"][0][1][2] += 1
+    (temp/path).write_text(json.dumps(obj))
+    expect_failure(lambda: coordinates.check("T8"), "translation changed in T8")
+    ico.ROOT = temp
+    faces = ico.frames()
+    for k in (14,28):
+        path = Path(f"research29/D14/ico/I{k}.json.z")
+        (temp/path).parent.mkdir(parents=True, exist_ok=True)
+        obj = json.loads(zlib.decompress((ROOT/path).read_bytes()))
+        obj["placements"][0][1][0] += 1
+        (temp/path).write_bytes(zlib.compress(json.dumps(obj).encode()))
+        expect_failure(lambda: ico.verify(k, faces), f"translation changed in I{k}")
     for k in (27,51):
         folder = temp / "octa5"
         folder.mkdir(exist_ok=True)

@@ -1,0 +1,12 @@
+arms/10-27-27-5.txt.gz v 0 N mod11 10 radius 27 cut 27 width 5 finite 16248 tube sites [450, 450, 450] common arcs 1674 verified
+arms/11-28-28-5.txt.gz v 1 N mod11 10 radius 28 cut 28 width 5 finite 17784 tube sites [450, 450, 450] common arcs 1667 verified
+arms/12-28-28-5.txt.gz v 2 N mod11 10 radius 28 cut 28 width 5 finite 17784 tube sites [450, 450, 450] common arcs 1754 verified
+arms/13-28-28-5.txt.gz v 3 N mod11 10 radius 28 cut 28 width 5 finite 17864 tube sites [450, 450, 450] common arcs 1747 verified
+arms/20-27-27-5.txt.gz v 0 N mod11 9 radius 27 cut 27 width 5 finite 16248 tube sites [450, 450, 450] common arcs 1674 verified
+arms/21-28-28-5.txt.gz v 1 N mod11 9 radius 28 cut 28 width 5 finite 17704 tube sites [450, 450, 450] common arcs 1670 verified
+arms/22-28-28-5.txt.gz v 2 N mod11 9 radius 28 cut 28 width 5 finite 17720 tube sites [450, 450, 450] common arcs 1745 verified
+arms/23-30-30-5.txt.gz v 3 N mod11 9 radius 30 cut 30 width 5 finite 20800 tube sites [450, 450, 450] common arcs 1711 verified
+arms/30-28-28-5.txt.gz v 0 N mod11 8 radius 28 cut 28 width 5 finite 17624 tube sites [450, 450, 450] common arcs 1643 verified
+arms/31-30-30-5.txt.gz v 1 N mod11 8 radius 30 cut 30 width 5 finite 20648 tube sites [450, 450, 450] common arcs 1680 verified
+arms/32-30-30-5.txt.gz v 2 N mod11 8 radius 30 cut 30 width 5 finite 20768 tube sites [450, 450, 450] common arcs 1719 verified
+arms/33-28-28-5.txt.gz v 3 N mod11 8 radius 28 cut 28 width 5 finite 17864 tube sites [450, 450, 450] common arcs 1747 verified

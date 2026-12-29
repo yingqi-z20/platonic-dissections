@@ -1,0 +1,27 @@
+bins statistics 7 0 1624
+8 0 1112
+9 0 405
+10 0 101
+11 0 11
+12 0 1
+bins remaining 3254
+refined layer tables 26548
+modp statistics 22786 3334
+modp remaining 3334
+subspace visits, feasible rays 30672 26
+height rays with labels 26
+lift statistics 0 48968
+1 29960
+2 14244
+3 8064
+4 4216
+5 980
+6 64
+502284 11448 996
+lift remaining 12444
+ordinary height periods Counter({0: 14, 13: 12})
+third and higher powers 20 0
+angles modulo three, groups, no lines 40 12
+geometry cases, Farkas leaves, max rows 356 3620 13
+O13 mirror branch excluded for rotation torsion dividing twice an odd prime power
+seconds 30.3

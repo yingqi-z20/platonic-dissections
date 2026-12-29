@@ -1,0 +1,29 @@
+inventory inventory.txt 510 11+1+1 13 1 1 0.174478
+sub face.out 446 1=32 2=205 3=90 4=85 5=0 6=34 
+sub face.out vertex.out 313 1=199 2=74 3=0 4=6 5=0 6=34 
+high 40 40 Counter({(6, 4, 3): 180, (6, 6, 1): 60, (7, 5, 1): 29, (9, 3, 1): 21, (8, 4, 1): 20, (10, 2, 1): 2, (11, 1, 1): 1})
+trial inventory.txt 2 130 40 small.out 2 2 130 40 2/1210 0.140427
+499 3 30 cadical195 False
+499 3 30 glucose4 False
+499 3 30 cadical195 False
+499 3 30 glucose4 False
+trial inventory.txt 1 100 24 edge1.out 8 1 100 24 8/4320 0.251451
+trial inventory.txt 2 145 80 edge2.out 0 2 145 80 0/8 0.006426
+-1 52 1004 Counter({2: 380, 3: 288, 1: 216, 4: 96, 5: 24})
+trial in-1.txt 1 120 20 d-1.1 721 1 120 20 721/1004 0.067853
+trial in-1.txt 2 140 45 d-1.2 0 2 140 45 0/721 0.49101
+2 52 536 Counter({2: 212, 1: 192, 3: 100, 4: 32})
+trial in2.txt 1 120 20 d2.1 118 1 120 20 118/536 0.027835
+trial in2.txt 2 140 45 d2.2 11 2 140 45 11/118 0.025561
+trial in2.txt 3 170 150 d2.3 0 3 170 150 0/11 0.035446
+A4 three shifts, low dimensions and all edge/dual cases OK
+gate 1 115 25 6217 432367
+gate 2 233 180 4027 125125
+gate 3 158 590 1875 16358
+branch 3 240 1500 30 75 550 1528
+branch 4 182 2600 66 140 155 382
+deeper 4 206 3360 65 180 127 313
+deeper 5 228 18000 90 350 9 11
+clip 5 235 24100 105 2400 0 0
+O13 A4 all three-position tables OK
+seconds 447.63

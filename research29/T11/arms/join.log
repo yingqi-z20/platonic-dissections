@@ -1,0 +1,92 @@
+interior: 24 edges, flux [0, 0, 0, 0]
+wall 0: width 36, cut 42+42, matched 822
+wall 1: width 28, cut 42+42, matched 630
+wall 2: width 28, cut 42+42, matched 630
+wall 3: width 36, cut 42+42, matched 822
+edge 01 box 76x68x11: B 15540 of 56848, cut 5855+6251, verified 118069 arcs
+edge 02 box 76x68x11: B 15479 of 56848, cut 6001+5726, verified 118106 arcs
+edge 03 box 99x99x11: B 29426 of 107811, cut 8168+8421, verified 226987 arcs
+edge 12 box 35x35x11: B 3696 of 13475, cut 2786+3017, verified 26551 arcs
+edge 13 box 68x76x11: B 15504 of 56848, cut 5929+5929, verified 118103 arcs
+edge 23 box 68x76x11: B 15541 of 56848, cut 5837+6244, verified 118084 arcs
+interior: 24 edges, flux [0, 0, 0, 0]
+wall 0: width 36, cut 42+42, matched 822
+wall 1: width 28, cut 42+42, matched 630
+wall 2: width 28, cut 42+42, matched 630
+wall 3: width 36, cut 42+42, matched 822
+03 change 1 [[0], [1], [-1], [0]]
+03 change -2 [[0], [-2], [2], [0]]
+23 change -4 [[-4], [4], [0], [0]]
+N = -1 (mod 11), offset 1, edge 03, cycle -2 old residues [0, 9, 2, 0] new B totals [343702, 344034, 344097, 343623]
+N = -2 (mod 11), offset 1, edge 03, cycle 1 old residues [0, 1, 10, 0] new B totals [343702, 344041, 344096, 343600]
+N = -3 (mod 11), offset 7, edge 23, cycle -4 old residues [7, 4, 0, 0] new B totals [343685, 343970, 344161, 343623]
+apex/r38.txt radius 38 inner sites 10660 inner A 7835 inner B 2825 other A 6990 other B 1847 arcs 37376 max source distance 48
+apex/r56.txt.gz radius 56 inner sites 32509 inner A 23802 inner B 8707 other A 13368 other B 3480 arcs 97496 max source distance 66
+arms/10-27-27-5.txt.gz v 0 N mod11 10 radius 27 cut 27 width 5 finite 16248 tube sites [450, 450, 450] common arcs 1674 verified
+arms/11-28-28-5.txt.gz v 1 N mod11 10 radius 28 cut 28 width 5 finite 17784 tube sites [450, 450, 450] common arcs 1667 verified
+arms/12-28-28-5.txt.gz v 2 N mod11 10 radius 28 cut 28 width 5 finite 17784 tube sites [450, 450, 450] common arcs 1754 verified
+arms/13-28-28-5.txt.gz v 3 N mod11 10 radius 28 cut 28 width 5 finite 17864 tube sites [450, 450, 450] common arcs 1747 verified
+arms/20-27-27-5.txt.gz v 0 N mod11 9 radius 27 cut 27 width 5 finite 16248 tube sites [450, 450, 450] common arcs 1674 verified
+arms/21-28-28-5.txt.gz v 1 N mod11 9 radius 28 cut 28 width 5 finite 17704 tube sites [450, 450, 450] common arcs 1670 verified
+arms/22-28-28-5.txt.gz v 2 N mod11 9 radius 28 cut 28 width 5 finite 17720 tube sites [450, 450, 450] common arcs 1745 verified
+arms/23-30-30-5.txt.gz v 3 N mod11 9 radius 30 cut 30 width 5 finite 20800 tube sites [450, 450, 450] common arcs 1711 verified
+arms/30-28-28-5.txt.gz v 0 N mod11 8 radius 28 cut 28 width 5 finite 17624 tube sites [450, 450, 450] common arcs 1643 verified
+arms/31-30-30-5.txt.gz v 1 N mod11 8 radius 30 cut 30 width 5 finite 20648 tube sites [450, 450, 450] common arcs 1680 verified
+arms/32-30-30-5.txt.gz v 2 N mod11 8 radius 30 cut 30 width 5 finite 20768 tube sites [450, 450, 450] common arcs 1719 verified
+arms/33-28-28-5.txt.gz v 3 N mod11 8 radius 28 cut 28 width 5 finite 17864 tube sites [450, 450, 450] common arcs 1747 verified
+layer 1 vertex 0 radius 27 new 179558 fail 0 uncovered 26533639 blank 992376 partial 164279
+layer 1 vertex 1 radius 28 new 179558 fail 0 uncovered 26527160 blank 994154 partial 163654
+layer 1 vertex 2 radius 28 new 179057 fail 0 uncovered 26530911 blank 994308 partial 163657
+layer 1 vertex 3 radius 28 new 179240 fail 0 uncovered 26531648 blank 992395 partial 164258
+layer 2 vertex 0 radius 27 new 179558 fail 0 uncovered 26533639 blank 992376 partial 164279
+layer 2 vertex 1 radius 28 new 179577 fail 0 uncovered 26526027 blank 994058 partial 163778
+layer 2 vertex 2 radius 28 new 179075 fail 0 uncovered 26530966 blank 994287 partial 163713
+layer 2 vertex 3 radius 30 new 179250 fail 0 uncovered 26533067 blank 992505 partial 164122
+layer 3 vertex 0 radius 28 new 179501 fail 0 uncovered 26531670 blank 992409 partial 164058
+layer 3 vertex 1 radius 30 new 179573 fail 0 uncovered 26530647 blank 994107 partial 163912
+layer 3 vertex 2 radius 30 new 179053 fail 0 uncovered 26531967 blank 994370 partial 163763
+layer 3 vertex 3 radius 28 new 179240 fail 0 uncovered 26531648 blank 992395 partial 164258
+layer 1 peak 0 internal 205979 cut 129902+131488 targetB 343702 gap 26533639 partial 164279 min 2 minR 22 verified
+layer 1 peak 1 internal 205951 cut 129523+134761 targetB 344034 gap 26527160 partial 163654 min 2 minR 22 verified
+layer 1 peak 2 internal 205819 cut 129125+135056 targetB 344097 gap 26530911 partial 163657 min 2 minR 22 verified
+layer 1 peak 3 internal 205774 cut 130525+131242 targetB 343623 gap 26531648 partial 164258 min 2 minR 22 verified
+layer 1 uncovered 106123358
+layer 2 peak 0 internal 205979 cut 129902+131488 targetB 343702 gap 26533639 partial 164279 min 2 minR 22 verified
+layer 2 peak 1 internal 206012 cut 129544+134859 targetB 344041 gap 26526027 partial 163778 min 2 minR 22 verified
+layer 2 peak 2 internal 205790 cut 129152+135072 targetB 344096 gap 26530966 partial 163713 min 2 minR 22 verified
+layer 2 peak 3 internal 205835 cut 130404+130868 targetB 343600 gap 26533067 partial 164122 min 2 minR 22 verified
+layer 2 uncovered 106123699
+layer 3 peak 0 internal 205929 cut 130182+131581 targetB 343685 gap 26531670 partial 164058 min 2 minR 22 verified
+layer 3 peak 1 internal 205924 cut 129425+133959 targetB 343970 gap 26530647 partial 163912 min 2 minR 22 verified
+layer 3 peak 2 internal 205797 cut 128859+135494 targetB 344161 gap 26531967 partial 163763 min 2 minR 22 verified
+layer 3 peak 3 internal 205774 cut 130525+131242 targetB 343623 gap 26531648 partial 164258 min 2 minR 22 verified
+layer 3 uncovered 106125932
+uncovered volume fraction 636744086 / (24 n^3)
+1 0 added B <= 143 deficits 2756 12227 gaps 58729
+1 1 added B <= 196 deficits 6695 12316 gaps 90508
+1 2 added B <= 170 deficits 6311 12592 gaps 88264
+1 3 added B <= 204 deficits 2809 12412 gaps 59708
+2 0 added B <= 143 deficits 2756 12227 gaps 58729
+2 1 added B <= 159 deficits 6537 11982 gaps 88242
+2 2 added B <= 180 deficits 6366 12790 gaps 89298
+2 3 added B <= 202 deficits 2890 12537 gaps 60731
+3 0 added B <= 189 deficits 2862 12586 gaps 60654
+3 1 added B <= 160 deficits 6566 12066 gaps 88726
+3 2 added B <= 213 deficits 6204 13112 gaps 88968
+3 3 added B <= 204 deficits 2809 12412 gaps 59708
+layer 1 peak 0 internal 2612789 cut 129902+131488 targetB 343702 gap 58729 partial 10736 min 2 minR 22 verified
+layer 1 peak 1 internal 2609283 cut 129523+134761 targetB 344034 gap 90508 partial 14330 min 2 minR 22 verified
+layer 1 peak 2 internal 2609696 cut 129125+135056 targetB 344097 gap 88264 partial 14134 min 2 minR 22 verified
+layer 1 peak 3 internal 2612314 cut 130525+131242 targetB 343623 gap 59708 partial 10521 min 2 minR 22 verified
+layer 1 uncovered 297209
+layer 2 peak 0 internal 2612789 cut 129902+131488 targetB 343702 gap 58729 partial 10736 min 2 minR 22 verified
+layer 2 peak 1 internal 2609447 cut 129544+134859 targetB 344041 gap 88242 partial 14092 min 2 minR 22 verified
+layer 2 peak 2 internal 2609578 cut 129152+135072 targetB 344096 gap 89298 partial 14369 min 2 minR 22 verified
+layer 2 peak 3 internal 2612411 cut 130404+130868 targetB 343600 gap 60731 partial 10690 min 2 minR 22 verified
+layer 2 uncovered 297000
+layer 3 peak 0 internal 2612385 cut 130182+131581 targetB 343685 gap 60654 partial 10949 min 2 minR 22 verified
+layer 3 peak 1 internal 2609735 cut 129425+133959 targetB 343970 gap 88726 partial 14111 min 2 minR 22 verified
+layer 3 peak 2 internal 2609706 cut 128859+135494 targetB 344161 gap 88968 partial 14283 min 2 minR 22 verified
+layer 3 peak 3 internal 2612314 cut 130525+131242 targetB 343623 gap 59708 partial 10521 min 2 minR 22 verified
+layer 3 uncovered 298056
+uncovered volume fraction 1783265 / (24 n^3)

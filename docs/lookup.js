@@ -1,11 +1,11 @@
 "use strict";
-const base = "https://github.com/yingqi-z20/platonic-dissections/blob/v0.2.0/";
+const base = "https://github.com/yingqi-z20/platonic-dissections/blob/v0.3.0/";
 const solids = {
-  T: ["正四面体",24,[16,5,7,15,32,40,56,64,88]],
+  T: ["正四面体",24,[8,16,5,7,11,24,28,40,56]],
   C: ["正方体",48,[5,7,11,17,23,31]],
   O: ["正八面体",48,[27,5,7,11,13,21,22,51]],
-  D: ["正十二面体",120,[50,14,16,18,32,42,80,160]],
-  I: ["正二十面体",120,[14,16,18,32,42,50,54,80,160]]
+  D: ["正十二面体",120,[14,28,50,100,140,200,320,42]],
+  I: ["正二十面体",120,[28,14,50,100,320,42,80,160]]
 };
 const levels=["未要求连通","闭集路径连通","删去一维豪斯多夫零测集后仍路径连通","内部路径连通"];
 const motions=["允许反向","只需旋转和平移"];
@@ -30,7 +30,16 @@ function matches(s,n) {
   if(s==="D"||s==="I"){
     if(n%15n===0n)family("15 的倍数",0,true,"golden/fifteen.md");
     if(n%12n===0n)family("12 的倍数",0,false,"golden/"+s.toLowerCase()+"12.md");
-    if(n%6n===0n)family("6 的倍数",0,false,"smallgold/"+s+"6.md");
+    if(n%6n===0n)family("6 的倍数",0,true,"families29/proper/README.md");
+    const dyadic=t=>n%t===0n && ((n/t)&(n/t-1n))===0n;
+    if(dyadic(20n))family("20 × 2ʳ，r ≥ 0",0,false,"families29/gold/"+s+"20.md");
+    if(s==="D"&&dyadic(200n))family("100 × 2ʳ，r ≥ 1",0,false,"families29/gold/D五进位.md");
+    if(key==="D14")family("七点图与双层接合",0,true,"research29/D14/README.md");
+    if(key==="D28")family("双旗构造",0,false,"research29/D14/double28.md");
+    if(key==="D100")family("双旗配对",0,false,"research29/main/bars/D100.md");
+    if(key==="D140")family("七点折杆",0,false,"research29/D14/D140.md");
+    if(key==="I50")family("五点路径换基",0,true,"research29/main/I50/README.md");
+    if(key==="I100")family("五点折杆",0,false,"research29/main/bars/I100.md");
     if(key==="D50")family("五点杆与七十点环",0,true,"smallgold/D50.md");
     if(key==="D32")family("三脚星与跨板校正",0,false,"golden/d32.md");
     if(key==="I14")family("七点图与柱形拼接",0,true,"golden/i14.md");
@@ -46,11 +55,14 @@ function matches(s,n) {
     add("仍未解决","若存在，母体的四个顶点须各由一份独占。拉回原型后只有两个不同的顶点原像，两个顶角的法线系必须不同。","orientation.md");
     add("必要条件","相对运动生成的群的闭包须包含全部保向欧氏运动。","arcs/dense.md");
   }
-  if(key==="T7")add("限定结论","本例七个放置无法实现内部连通。保向七等分仍未解决。","tetra7/INDEX.md");
-  if(key==="T11")add("仍未解决","已有半空间铺法及一条棱的局部构造，尚未接成整个正四面体。","unbounded/t11_wall.md");
-  if(key==="T40"||key==="T56")add("尚待加强","本版尚未找到内部路径连通的构造。","问题清单.md");
-  if(key==="D14")add("仍未解决","383 张局部模板已核验，顶端和跨层拼接仍未完成。","golden/small/d14_breakpoint.md");
-  if(key==="I50")add("仍未解决","正十二面体的 50 份构造尚未推广到正二十面体。","问题清单.md");
+  if(key==="T5")add("必要条件","若存在，四顶点各有统一正半径的独占邻域。直径有进一步双侧限制。","research29/T5/README.md");
+  if(key==="T7")add("必要条件","允许镜像时已有构造。若保向七等分存在，相对运动生成的群必须在 SE(3) 中稠密。","research29/main/T7/README.md");
+  if(key==="T11")add("仍未解决","已有全边界装填，缺失体积分数为 441001/(24n³)，其中 n ≥ 440 且为 11 的倍数。另有二重覆盖。","research29/T11/README.md");
+  if(key==="T40"||key==="T56")add("尚待加强","内部路径连通仍未解决。只在指定直杆模型中排除了部分长度。","research29/main/grid/README.md");
+  if(key==="T22")add("仍未解决","顶点平移模型有新的限制。","research29/main/vertices/t22.md");
+  if(key==="O13")add("仍未解决","母体对称模型下，三个中心原像且每组朝向为子群陪集的情形已排除。任意三组仍未解决。","research29/O13/README.md");
+  if((s==="D"||s==="I")&&(n===7n||n===9n))add("仍未解决","局部铺法或受限模型的必要条件，尚无一般结论。","research29/main/DI"+n+"/README.md");
+  if((s==="D"||s==="I")&&n===25n)add("仍未解决","五点树的受限模型。","research29/main/tree25/README.md");
   if(key==="O51")add("限定结论","这组放置无法给出内部连通的原型。其他放置仍待研究。","octa5/正八面体五十一等分.md");
   if(s==="O" && n>=5n && n%2n && ![5n,7n,9n,11n,15n,21n,27n,51n].includes(n))
     add("限定结论","在相对朝向均为母体对称、母体中心恰有两个不同原像的模型内已排除。一般问题本版未决。",n===13n?"octa5/pairs13/README.md":"octa5/两组奇数排除.md");
@@ -90,9 +102,9 @@ function show(){
     div.append(el("b",label,/未|限定|必要|尚待/.test(label)?"note":""),el("span",desc));
     div.append(link(/本版未决|直接构造/.test(label)?"总览":"论证",path));
     if(data)div.append(link("数据",data));
-    if(path==="connected/T16.md"){
+    if(path==="connected/T16.md"||data==="research29/main/T8/coordinates.json"){
       const view=el("a","看截面");
-      view.href="t16.html";
+      view.href=path==="connected/T16.md"?"t16.html":"t8.html";
       div.append(view);
     }
     results.append(div);

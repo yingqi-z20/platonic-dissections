@@ -1,0 +1,16 @@
+all A full B 344308 surplus 606 layer 1 peak 0 internal 2616310 cut 129902+131488 targetB 343702 gap 19998 partial 4218 min 2 minR 22 verified
+all A full B 344855 surplus 821 layer 1 peak 1 internal 2615048 cut 129523+134761 targetB 344034 gap 27093 partial 6063 min 2 minR 22 verified
+all A full B 344929 surplus 832 layer 1 peak 2 internal 2615224 cut 129125+135056 targetB 344097 gap 27456 partial 6312 min 2 minR 22 verified
+all A full B 344226 surplus 603 layer 1 peak 3 internal 2615933 cut 130525+131242 targetB 343623 gap 19899 partial 4602 min 2 minR 22 verified
+layer 1 uncovered 94446
+all A full B 344308 surplus 606 layer 2 peak 0 internal 2616310 cut 129902+131488 targetB 343702 gap 19998 partial 4218 min 2 minR 22 verified
+all A full B 344847 surplus 806 layer 2 peak 1 internal 2615051 cut 129544+134859 targetB 344041 gap 26598 partial 5930 min 2 minR 22 verified
+all A full B 344947 surplus 851 layer 2 peak 2 internal 2615143 cut 129152+135072 targetB 344096 gap 28083 partial 6411 min 2 minR 22 verified
+all A full B 344185 surplus 585 layer 2 peak 3 internal 2616177 cut 130404+130868 targetB 343600 gap 19305 partial 4455 min 2 minR 22 verified
+layer 2 uncovered 93984
+all A full B 344318 surplus 633 layer 3 peak 0 internal 2616000 cut 130182+131581 targetB 343685 gap 20889 partial 4437 min 2 minR 22 verified
+all A full B 344766 surplus 796 layer 3 peak 1 internal 2615413 cut 129425+133959 targetB 343970 gap 26268 partial 5890 min 2 minR 22 verified
+all A full B 345031 surplus 870 layer 3 peak 2 internal 2615184 cut 128859+135494 targetB 344161 gap 28710 partial 6483 min 2 minR 22 verified
+all A full B 344226 surplus 603 layer 3 peak 3 internal 2615933 cut 130525+131242 targetB 343623 gap 19899 partial 4602 min 2 minR 22 verified
+layer 3 uncovered 95766
+uncovered volume fraction 566148 / (24 n^3)

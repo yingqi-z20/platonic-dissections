@@ -1,0 +1,6 @@
+1/2 1 lower (36, 19) upper None sites 13 B vars 37 vars 662 clauses 1552 steps 11 contradiction verified
+1/2 1/2 lower (36, 36) upper None sites 26 B vars 68 vars 1236 clauses 2938 steps 18 contradiction verified
+1/3 1/2 lower (53, 36) upper None sites 80 B vars 207 vars 3766 clauses 9023 steps 79 contradiction verified
+1/3 1/3 lower (55, 55) upper 55 sites 211 B vars 515 vars 9738 clauses 24235 steps 495 contradiction verified
+1/3 1/3 lower (66, 66) upper 66 sites 250 B vars 681 vars 12707 clauses 30835 steps 206 contradiction verified
+1/3 1/3 lower (69, 69) upper None sites 164 B vars 404 vars 7716 clauses 19036 steps 350 contradiction verified

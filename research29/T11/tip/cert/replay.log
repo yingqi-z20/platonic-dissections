@@ -1,0 +1,24 @@
+table base
+vacant 406 1165 surplus 69 layer 1 peak 0 internal 6549524 cut 238905+242839 targetB 849122 gap 6743 partial 1565 min 0 minR 9 verified
+templates 3 terminals 4719 parts [(0, 2989), (1, 1730)] matched orbits 64807 turns [(0, (-9, 18, 2, -11)), (1, (-11, 2, 18, -9))]
+active 1023 parts [(0, 861), (1, 162)] unserved 406 142
+side 0 S 743 available 337 all 4107 deficit 406 changes 249 mass 4201 153 2 0 0 0 0 0 0 0 0
+side 1 S 3780 available 3639 all 6399 deficit 141 changes 34 mass 3840 961 196 41 4 1 0 0 0 0 0
+verified A 743 337 4107 406 249
+verified B 3780 3639 6399 141 34
+table low
+vacant 33 4378 surplus 395 layer 1 peak 0 internal 6548919 cut 238905+242839 targetB 849122 gap 13398 partial 4135 min 0 minR 10 verified
+templates 3 terminals 4719 parts [(0, 2989), (1, 1730)] matched orbits 64807 turns [(0, (-9, 18, 2, -11)), (1, (-11, 2, 18, -9))]
+active 3280 parts [(0, 2136), (1, 1144)] unserved 33 1098
+side 0 S 220 available 187 all 1016 deficit 33 changes 15 mass 916 62 3 0 0 0 0 0 0 0 0
+side 1 S 52881 available 51792 all 78016 deficit 1089 changes 118 mass 9043 5084 3705 3084 2545 1822 1032 482 155 30 1
+verified A 220 187 1016 33 15
+verified B 52881 51792 78016 1089 118
+table watch
+vacant 201 3248 surplus 277 layer 1 peak 0 internal 6549105 cut 238905+242839 targetB 849122 gap 11352 partial 3445 min 0 minR 9 verified
+templates 3 terminals 4719 parts [(0, 2989), (1, 1730)] matched orbits 64807 turns [(0, (-9, 18, 2, -11)), (1, (-11, 2, 18, -9))]
+active 3219 parts [(0, 2181), (1, 1038)] unserved 201 29
+side 0 S 746 available 545 all 3681 deficit 201 changes 87 mass 3255 276 21 3 0 0 0 0 0 0 0
+side 1 S 313 available 284 all 540 deficit 29 changes 15 mass 451 59 0 0 0 0 0 0 0 0 0
+verified A 746 545 3681 201 87
+verified B 313 284 540 29 15

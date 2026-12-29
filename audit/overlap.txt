@@ -1,5 +1,5 @@
-window 30, 289 local files, 3 reference files, 0 pairs
-window 64, 290 local files, 6 reference files, 13 pairs
+window 30, 500 local files, 3 reference files, 0 pairs
+window 64, 1227 local files, 6 reference files, 23 pairs
 64 chars  decidability/check_discrete.py:1-4  brh/scripts/n5_brh_conditional_certificate.py:6-11
 74 chars  fortyfive/check.py:83-88  4454aa/proof/check8.py:98-104
 69 chars  golden/check_d80_join.py:137-142  4454aa/proof/check8.py:98-103
@@ -10,6 +10,16 @@ window 64, 290 local files, 6 reference files, 13 pairs
 77 chars  octa5/pairs13/finish.py:5-7  brh/scripts/n5_brh_conditional_certificate.py:11-13
 73 chars  octa5/solution21.py:2-3  brh/scripts/n5_brh_conditional_certificate.py:11-12
 71 chars  octa5/verify13.py:1-4  4454aa/octagon/verify.py:1-4
+70 chars  research29/D14/check140.py:164-167  4454aa/proof/check8.py:98-103
+74 chars  research29/D14/ico/verify.py:130-133  4454aa/proof/check8.py:98-104
+76 chars  research29/T11/bounds/check.py:2-3  brh/scripts/independent_verifier.py:20-21
+65 chars  research29/T11/cycles/interior.py:2-3  brh/scripts/independent_verifier.py:20-21
+76 chars  research29/T11/cycles/model.py:1-2  brh/scripts/independent_verifier.py:20-21
+76 chars  research29/T11/small/actual.py:2-3  brh/scripts/independent_verifier.py:20-21
+65 chars  research29/T11/three/covertypes.py:1-2  brh/scripts/independent_verifier.py:20-21
+65 chars  research29/T11/three/inspectrows.py:1-2  brh/scripts/independent_verifier.py:20-21
+65 chars  research29/T11/three/packet.py:2-3  brh/scripts/independent_verifier.py:20-21
+76 chars  research29/T11/weight.py:2-3  brh/scripts/independent_verifier.py:20-21
 73 chars  tetra7/backward.py:8-9  brh/scripts/n5_brh_conditional_certificate.py:11-12
 73 chars  unbounded/check_t11_ratio.py:2-3  brh/scripts/n5_brh_conditional_certificate.py:11-12
 73 chars  unbounded/check_t21_coupled.py:9-10  brh/scripts/n5_brh_conditional_certificate.py:11-12

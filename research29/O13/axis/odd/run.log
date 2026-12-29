@@ -1,0 +1,13 @@
+bins 3254 12 0 1
+refinements 26548
+prime 23262 37 6 6 0 0 0 0 0
+couple 8900 17 23262 8900 wide 0
+2000 Counter({1: 13}) 33614
+4000 Counter({1: 185, 2: 86}) 78414
+6000 Counter({1: 416, 2: 200}) 122961
+8000 Counter({1: 465, 2: 200}) 157537
+all systems Counter({1: 513, 2: 203}) 174470
+463 Counter({'possible': 752, 'period': 398, 'many': 203, 'end': 97})
+angles 0 463 0 4665229 0 89.9022
+checked: least odd prime below 17
+seconds 280.3

@@ -1,0 +1,8 @@
+I50: 30 + 20 rotations, 210 packet types, 42 + 42 lattice templates, 3 external pairs. Labels, coordinates and 7-color separation verified.
+I50: 13,920 layer templates, 38 strip, rectangle and box covers, 1,082,374 individual packets verified.
+L=3: 13,321 nonempty cells, 10,391 candidate sites.
+L=5: 24,795 nonempty cells, 17,135 candidate sites.
+I50: length 3, 13321 cases, 22084444 packets, 119394 outgoing sites.
+I50: length 5, 24795 cases, 67409533 packets, 371840 outgoing sites.
+I50 cap totals: 89493977 packets, 491234 outgoing sites, 447961119 sites.
+I50: finite checks passed.

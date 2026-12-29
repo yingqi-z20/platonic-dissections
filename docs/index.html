@@ -4,15 +4,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="按立体与份数查询正多面体的全等分割，查看构造证书、连通性、证明与在先工作。">
 <title>正多面体的全等分割 · 研究索引</title>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <header>
   <strong><svg viewBox="0 0 34 36" width="28" height="30" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M17 1 33 15 17 35 1 15Z M1 15 14 21 33 15 M14 21 17 1 M14 21 17 35"/></svg>离散几何研究札记</strong>
-  <nav><a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.2.0/PRIOR-ART.md">在先工作</a><a href="https://github.com/yingqi-z20/platonic-dissections">GitHub</a></nav>
+  <nav><a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.3.0/PRIOR-ART.md">在先工作</a><a href="https://github.com/yingqi-z20/platonic-dissections">GitHub</a></nav>
 </header>
 <main>
   <div class="lead">
     <div>
-      <p class="overline">PLATONIC SOLIDS  ·  v0.2.0</p>
+      <p class="overline">PLATONIC SOLIDS  ·  v0.3.0</p>
       <h1>正多面体的全等分割</h1>
       <p>一个实心正多面体可以分成多少份全等的形状？<br>每份可以由多个凸块组成，所有凸块必须随整份一起移动。</p>
     </div>
@@ -33,11 +33,11 @@
   <section aria-label="查询等分">
     <div id="solids" role="group" aria-label="选择正多面体"></div>
     <div class="query">
-      <label>份数 <input id="count" type="text" inputmode="numeric" maxlength="40" value="7" autocomplete="off"></label>
+      <label>份数 <input id="count" type="text" inputmode="numeric" maxlength="40" value="8" autocomplete="off"></label>
       <div id="presets" role="group" aria-label="示例份数"></div>
     </div>
     <div id="results" aria-live="polite"></div>
-    <noscript>请启用 JavaScript 或直接查看 <a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.2.0/CATALOG.md">43 种等分的证书表</a>。</noscript>
+    <noscript>请启用 JavaScript 或直接查看 <a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.3.0/CATALOG.md">48 种等分的证书表</a>。</noscript>
   </section>
   <details id="range">
     <summary><span>查看 1 至 120 份</span><span id="subtotal"></span></summary>
@@ -51,11 +51,11 @@
   <aside>
     <h2>如何读结果</h2>
     <p>“内部路径连通”要求路径全程位于内部。“闭集路径连通”允许经过公共边或顶点。允许反向的构造可以使用镜像，其他构造仍可能只用旋转和平移。</p>
-    <p>五种立体各查 1 至 120 份，共有 296 个组合收录了构造。这包括基础构造、有限证书和依赖一般证明的构造稿。未收录不代表无解。有限核验只覆盖程序检查的步骤。</p>
-    <p class="links"><a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.2.0/CATALOG.md">43 种完整实例</a> <a href="t16.html">正四面体十六等分截面</a> <a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.2.0/份数表.csv">600 项总表</a> <a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.2.0/问题清单.md">未决问题</a> <a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.2.0/decidability/README.md">判定性</a> <a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.2.0/REPRODUCE.md">复核指南</a> <a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.2.0/ENGLISH.md">English summary</a></p>
+    <p>五种立体各查 1 至 120 份，共有 302 个组合收录了构造。这包括基础构造、有限证书和依赖一般证明的构造稿。98 条有限构造记录中含 <a href="https://github.com/yingqi-z20/platonic-dissections/pull/1">4454aa 提供的四张表</a>。未收录不代表无解。有限核验只覆盖程序检查的步骤。</p>
+    <p class="links"><a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.3.0/CATALOG.md">48 种完整实例</a> <a href="t8.html">保向八等分截面</a> <a href="t16.html">十六等分截面（含镜像）</a> <a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.3.0/audit/v3.md">本版核查</a> <a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.3.0/份数表.csv">600 项总表</a> <a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.3.0/问题清单.md">未决问题</a> <a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.3.0/decidability/README.md">判定性</a> <a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.3.0/REPRODUCE.md">复核指南</a> <a href="https://github.com/yingqi-z20/platonic-dissections/blob/v0.3.0/ENGLISH.md">English summary</a></p>
   </aside>
 </main>
-<footer>v0.2.0 &nbsp; · &nbsp; 2026-12-27 &nbsp; · &nbsp; AI 辅助研究稿 &nbsp; · &nbsp; 未经同行评议 &nbsp; · &nbsp; 不主张首创</footer>
-<script src="examples.js?v=2"></script>
-<script src="lookup.js?v=2"></script>
+<footer>v0.3.0 &nbsp; · &nbsp; 2026-12-30 &nbsp; · &nbsp; AI 辅助研究稿 &nbsp; · &nbsp; 未经同行评议 &nbsp; · &nbsp; 不主张首创</footer>
+<script src="examples.js?v=3"></script>
+<script src="lookup.js?v=3"></script>
 </html>

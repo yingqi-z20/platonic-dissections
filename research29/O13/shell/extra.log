@@ -1,0 +1,5 @@
+k 17 m 6 sizes 164 stars 10377 nodes 4366251 candidates 800 pass 0 distinct 0 1.54
+k 17 m 5 sizes 302 stars 32482 nodes 190329236 candidates 40371436 pass 12288 distinct 3072 7.764
+second perturbation all empty [71, 91]
+k 17 m 4 sizes 252 stars 36091 nodes 16069318 candidates 1763770 pass 3072 distinct 768 1.756
+second perturbation all empty [185, 193, 201]

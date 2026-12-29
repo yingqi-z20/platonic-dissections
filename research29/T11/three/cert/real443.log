@@ -1,0 +1,3 @@
+group v w 2 3 2 tested 279125 after first 7362 after second 3757 sat 76 undecided 3681 sec 7.52685
+first stage 3757 verified 3725 {'row': 27004, 'custom': 2545, 'step': 1083, 'sparse': 97} remaining 32
+second stage 32 cones 272 largest set 162 RUP steps 38490 verified

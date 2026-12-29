@@ -1,0 +1,5 @@
+center (0, 0, 0) / 3, active 18 patches 1538 derivative >= 216 / 24 image OK
+center (1, 1, -1) / 3, active 18 patches 1538 derivative >= 216 / 24 image OK
+center (-1, -1, 1) / 3, active 18 patches 1538 derivative >= 216 / 24 image OK
+count {'local': 34, 'outside': 244, 'separated': 556, 'split': 119}
+boxes 953 open 0

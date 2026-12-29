@@ -1,0 +1,63 @@
+slab 1083 shapes 0 reused
+0 22 0 7007 0.59
+100 2222 0 467893 3.12
+200 4422 0 687672 4.47
+300 6622 0 930951 6.32
+400 8822 0 1237561 8.67
+500 11022 0 1520464 11.43
+600 13222 0 1908394 14.77
+700 15422 0 2310759 19.18
+800 17622 0 2695541 22.33
+900 19822 0 3081830 25.21
+1000 22022 0 3590064 28.48
+slab 23826 missed 0 [] 4089888 32.24
+arms 343 shapes 0 reused
+0 22 0 590 0.03
+100 2222 0 242217 2.67
+200 4422 0 519515 5.11
+300 6622 0 892720 7.61
+arms 7546 missed 0 [] 1080217 9.02
+start 136 shapes 0 reused
+0 20 0 6711 0.05
+100 2020 0 460598 2.91
+start 2720 missed 0 [] 691163 5.17
+center 558 shapes 0 reused
+0 1 0 218 0.14
+100 101 0 15741 0.34
+200 201 0 31590 0.46
+300 301 0 58144 0.67
+400 401 0 78158 0.92
+500 500 1 104721 1.25
+center 556 missed 2 [(485, 154, '+'), (522, 161, '+')] 137360 1.54
+cap 255 shapes 0 reused
+0 1 0 154 0.11
+100 95 6 677248 3.46
+200 193 8 1911764 10.26
+cap 241 missed 14 [(41, 122, '+'), (44, 123, '+'), (53, 127, '+'), (58, 128, '+'), (62, 129, '+'), (74, 135, '+'), (189, 182, '+'), (190, 182, '+'), (205, 187, '+'), (209, 188, '+'), (219, 191, '+'), (220, 191, '+'), (223, 192, '+'), (224, 192, '+')] 3327186 17.07
+center 558 shapes 556 reused
+0 556 0 0 0.09
+100 556 0 0 0.12
+200 556 0 0 0.15
+300 556 0 0 0.18
+400 556 0 0 0.21
+500 557 0 8173 0.27
+center 558 missed 0 [] 39655 0.47
+cap 255 shapes 241 reused
+0 241 0 0 0.07
+100 246 1 560923 1.83
+200 248 1 595074 2.09
+cap 253 missed 2 [(62, 129, '+'), (205, 187, '+')] 2424013 13.98
+try 62 +
+ok 62 + 1 +457 9 81899 0.36
+try 205 +
+ok 205 + 0 -8A 0 82927 0.39
+Proper group, 12+2 placements, cone and integral directions passed.
+Seven-site library: 600 A, 214 E. Directly checked all 341880 group labels.
+pillar: 65 templates, 408 seven-site tiles, 2856 points.
+D14 finite experiments only: 383 templates, 2564 tiles, 17948 points.
+cap     252 shapes x  1 inputs,   255 records,   5644 tiles,   39508 sites
+start   136 shapes x 20 inputs,  2720 records,  33148 tiles,  232036 sites
+slab   1083 shapes x 22 inputs, 23826 records, 561249 tiles, 3928743 sites
+center  558 shapes x  1 inputs,   558 records,   9902 tiles,   69314 sites
+arms    343 shapes x 22 inputs,  7546 records,  73336 tiles,  513352 sites
+New certificates verified: 34905 records, 683279 tiles, 4782953 sites.

@@ -1,0 +1,29 @@
+vacant 674 2456 surplus 162 layer 1 peak 0 internal 2616968 cut 129902+131488 targetB 343702 gap 12760 partial 2514 min 5 minR 43 verified
+vacant 828 4722 surplus 354 layer 1 peak 1 internal 2615621 cut 129523+134761 targetB 344034 gap 20790 partial 4405 min 5 minR 35 verified
+vacant 856 4937 surplus 371 layer 1 peak 2 internal 2615751 cut 129125+135056 targetB 344097 gap 21659 partial 4665 min 5 minR 39 verified
+vacant 603 3595 surplus 272 layer 1 peak 3 internal 2616323 cut 130525+131242 targetB 343623 gap 15609 partial 3333 min 5 minR 31 verified
+layer 1 uncovered 70818
+vacant 674 2456 surplus 162 layer 2 peak 0 internal 2616968 cut 129902+131488 targetB 343702 gap 12760 partial 2514 min 5 minR 43 verified
+vacant 900 5146 surplus 386 layer 2 peak 1 internal 2615411 cut 129544+134859 targetB 344041 gap 22638 partial 4778 min 5 minR 43 verified
+vacant 918 5197 surplus 389 layer 2 peak 2 internal 2615611 cut 129152+135072 targetB 344096 gap 22935 partial 4976 min 5 minR 43 verified
+vacant 639 3609 surplus 270 layer 2 peak 3 internal 2616483 cut 130404+130868 targetB 343600 gap 15939 partial 3399 min 5 minR 39 verified
+layer 2 uncovered 74272
+vacant 702 3265 surplus 233 layer 3 peak 0 internal 2616498 cut 130182+131581 targetB 343685 gap 15411 partial 3106 min 5 minR 35 verified
+vacant 766 4451 surplus 335 layer 3 peak 1 internal 2616030 cut 129425+133959 targetB 343970 gap 19481 partial 4271 min 5 minR 31 verified
+vacant 908 5110 surplus 382 layer 3 peak 2 internal 2615740 cut 128859+135494 targetB 344161 gap 22594 partial 4819 min 5 minR 39 verified
+vacant 603 3595 surplus 272 layer 3 peak 3 internal 2616323 cut 130525+131242 targetB 343623 gap 15609 partial 3333 min 5 minR 31 verified
+layer 3 uncovered 73095
+uncovered volume fraction 441001 / (24 n^3)
+10 isolated A/B slots 359 333 disjoint A/B stars 292 260
+11 isolated A/B slots 424 510 disjoint A/B stars 343 372
+12 isolated A/B slots 463 481 disjoint A/B stars 362 366
+13 isolated A/B slots 312 482 disjoint A/B stars 239 329
+20 isolated A/B slots 359 333 disjoint A/B stars 292 260
+21 isolated A/B slots 446 462 disjoint A/B stars 347 342
+22 isolated A/B slots 475 483 disjoint A/B stars 371 368
+23 isolated A/B slots 319 440 disjoint A/B stars 242 303
+30 isolated A/B slots 360 426 disjoint A/B stars 283 314
+31 isolated A/B slots 396 511 disjoint A/B stars 298 384
+32 isolated A/B slots 465 508 disjoint A/B stars 349 389
+33 isolated A/B slots 312 482 disjoint A/B stars 239 329
+mandatory A to B 3657 B to A 4016 total 7673

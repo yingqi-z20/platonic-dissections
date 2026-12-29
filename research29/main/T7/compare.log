@@ -1,0 +1,4 @@
+gcc.log 40 shards, 610596 leaves, 13 max depth, zero open
+apple.log 40 shards, 610596 leaves, 13 max depth, zero open
+gnu.log 40 shards, 610596 leaves, 13 max depth, zero open
+OK: matching discrete cases across all builds, 13 samples, 18 prior programs

@@ -1,0 +1,11 @@
+interior: 24 edges, flux [0, 0, 0, 0]
+wall 0: width 36, cut 42+42, matched 822
+wall 1: width 28, cut 42+42, matched 630
+wall 2: width 28, cut 42+42, matched 630
+wall 3: width 36, cut 42+42, matched 822
+03 change 1 [[0], [1], [-1], [0]]
+03 change -2 [[0], [-2], [2], [0]]
+23 change -4 [[-4], [4], [0], [0]]
+N = -1 (mod 11), offset 1, edge 03, cycle -2 old residues [0, 9, 2, 0] new B totals [343702, 344034, 344097, 343623]
+N = -2 (mod 11), offset 1, edge 03, cycle 1 old residues [0, 1, 10, 0] new B totals [343702, 344041, 344096, 343600]
+N = -3 (mod 11), offset 7, edge 23, cycle -4 old residues [7, 4, 0, 0] new B totals [343685, 343970, 344161, 343623]

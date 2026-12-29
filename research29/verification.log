@@ -1,0 +1,183 @@
+
+>>> index research29/index.py --check
+正四面体 48 → 48
+正方体 120 → 120
+正八面体 54 → 54
+正十二面体 37 → 40 D14 D28 D100
+正二十面体 37 → 40 I28 I50 I100
+合计 296 → 302 / 600
+
+>>> T8 research29/main/T8/verify.py
+PASS T8   N=8   seeds=1   bands=3   flags/seed=1032   graph=2472   convex parts/copy=6192
+Checked 1 connected dissections.
+PASS connected   cells=6192   denominator=14400   6 * volume * copies=1024
+PASS motions and all 3D coordinates
+
+>>> T16 research29/main/T16/verify.py
+6370001 sites 2718000 stars 679500 cycles 4
+6370023 sites 2717840 stars 679460 cycles 12
+6380002 sites 2730720 stars 682680 cycles 4
+6380011 sites 2730720 stars 682680 cycles 6
+6380123 sites 2730560 stars 682640 cycles 6
+6390003 sites 2743600 stars 685900 cycles 4
+6390012 sites 2743440 stars 685860 cycles 12
+PASS. Representatives 19114880 sites. Full layers 131072320 sites, 32768080 stars, 3145735680 ordered cells.
+
+>>> T16 research29/main/T16/check_connected.py
+6370001 table 0 eligible 5722853 cumulative bases 6178297
+6370001 table 1 eligible 5778839 cumulative bases 8934694
+6370001 table 2 eligible 5784701 cumulative bases 9542463
+6370001 table 3 eligible 5781421 cumulative bases 9984264
+6370001 table 4 eligible 5779030 cumulative bases 10414785
+6370023 table 0 eligible 5730108 cumulative bases 20944986
+6370023 table 1 eligible 5834574 cumulative bases 27757990
+6370023 table 2 eligible 5835080 cumulative bases 30505855
+6370023 table 3 eligible 5839350 cumulative bases 35998691
+6370023 table 4 eligible 5836325 cumulative bases 39347565
+6380002 table 0 eligible 5740393 cumulative bases 45337555
+6380002 table 1 eligible 5819684 cumulative bases 48477567
+6380002 table 2 eligible 5818007 cumulative bases 48935649
+6380002 table 3 eligible 5814755 cumulative bases 49462266
+6380002 table 4 eligible 5818993 cumulative bases 49904636
+6380011 table 0 eligible 5769030 cumulative bases 56945483
+6380011 table 1 eligible 5829330 cumulative bases 60498131
+6380011 table 2 eligible 5826476 cumulative bases 61784157
+6380011 table 3 eligible 5830628 cumulative bases 65223463
+6380011 table 4 eligible 5832270 cumulative bases 65642362
+6380123 table 0 eligible 5794366 cumulative bases 72720322
+6380123 table 1 eligible 5830071 cumulative bases 78549874
+6380123 table 2 eligible 5829591 cumulative bases 79308250
+6380123 table 3 eligible 5829383 cumulative bases 79599996
+6380123 table 4 eligible 5828671 cumulative bases 79793242
+6390003 table 0 eligible 5807382 cumulative bases 86155392
+6390003 table 1 eligible 5841167 cumulative bases 89147219
+6390003 table 2 eligible 5837123 cumulative bases 89473185
+6390003 table 3 eligible 5842809 cumulative bases 90285880
+6390003 table 4 eligible 5842517 cumulative bases 90314923
+6390012 table 0 eligible 5818261 cumulative bases 99882446
+6390012 table 1 eligible 5885831 cumulative bases 108415179
+6390012 table 2 eligible 5884325 cumulative bases 111903674
+6390012 table 3 eligible 5880164 cumulative bases 116426828
+6390012 table 4 eligible 5881575 cumulative bases 119354077
+PASS. Checked 95574400 sites. Connected bases 119354077. Max additional edges per phase 1010978.
+
+>>> D14 research29/D14/verify_all.py
+
+>>> check_d14.py
+Proper group, 12+2 placements, cone and integral directions passed.
+Seven-site library: 600 A, 214 E. Directly checked all 341880 group labels.
+pillar: 65 templates, 408 seven-site tiles, 2856 points.
+D14 finite experiments only: 383 templates, 2564 tiles, 17948 points.
+cap     252 shapes x  1 inputs,   255 records,   5644 tiles,   39508 sites
+start   136 shapes x 20 inputs,  2720 records,  33148 tiles,  232036 sites
+slab   1083 shapes x 22 inputs, 23826 records, 561249 tiles, 3928743 sites
+center  558 shapes x  1 inputs,   558 records,   9902 tiles,   69314 sites
+arms    343 shapes x 22 inputs,  7546 records,  73336 tiles,  513352 sites
+New certificates verified: 34905 records, 683279 tiles, 4782953 sites.
+
+>>> check_phases.py
+All 56 ordered E-corner differences, offsets and 5-bin separation passed.
+D (0, 1, 2) : 25 septuples, 150 paths, 25 different net displacements, maximum length 128575080
+D (0, 2, 1) : 25 septuples, 150 paths, 25 different net displacements, maximum length 128575080
+I (0, 1, 2) : 25 septuples, 150 paths, 1 different net displacements, maximum length 0
+
+>>> check28.py
+F: 120 labels, all 6 axis permutations, 24+4 placements, both signs for all 60 arrow choices.
+D28 and I28: all distinct sorting pairs differ on two or three axes; phase bins and hole bounds passed.
+
+>>> ../../golden/fourteen/check.py
+Proper group, 12+2 placements, cone and integral directions passed.
+Seven-site library: 600 A, 214 E. Directly checked all 341880 group labels.
+pillar: 65 templates, 408 seven-site tiles, 2856 points.
+ico: 7 templates, 157 seven-site tiles, 1099 points.
+
+>>> ico/verify.py
+I14: 5910 convex hulls, 15905 distinct generating points, 14 proper + 0 reversing, 82740 cells matched exactly.
+I28: 5910 convex hulls, 14706 distinct generating points, 14 proper + 14 reversing, 165480 cells matched exactly.
+
+>>> check140.py
+F / C3: 20 + 3*40 isometries. All 190 straight and bent rods passed, 159600 labels.
+Determinant 8, external unimodular basis, distinct boards and signed identity for 7 passed.
+Flag, auxiliary direction, release slopes and corner bounds passed.
+Release examples: 98600
+Discard and next-width residues (increments 4/5): [(0, 4, 5), (1, 4, 5), (2, 4, 5), (3, 4, 5), (1, 0, 1), (2, 0, 1), (3, 0, 1)]
+Corner examples: 9
+
+>>> multiples/check_local.py
+56: 192 forms, 161280 labels passed.
+70: 336 forms, 282240 labels passed.
+56 strip: 2 layers of width 7 , 2 marked cores passed.
+56 strip: 3 layers of width 70 , 30 marked cores passed.
+56: exactly eight congruent two-sheet supports (cube minus any one point).
+56: blocked 2x2 pillar with 2 sheets, reachable frontier sizes [16, 0]
+56: blocked 2x2 pillar with 3 sheets, reachable frontier sizes [32, 48, 28, 80, 24, 24, 0]
+70: 2 by 4 by 7 pillar and seven consecutive levels passed.
+70: apex obstruction for the specified masks and face cone passed.
+
+>>> replay_boards.py 32
+Seven-site library: 600 A, 214 E. Directly checked all 341880 group labels.
+0 20 [703, 578, 179] 33967 3 33964
+1 24 [951, 301, 292] 53862 4 53858
+2 32 [24, 15, 87] 119274 8 119266
+3 34 [930, 770, 443] 132872 12 132860
+4 20 [131, 43, 683] 34834 2 34832
+5 24 [170, 526, 351] 54819 2 54817
+6 32 [473, 805, 418] 114232 13 114219
+7 34 [650, 421, 600] 134548 8 134540
+8 20 [176, 759, 190] 34422 3 34419
+9 24 [66, 998, 326] 54138 0 54138
+10 32 [577, 130, 112] 117026 7 117019
+11 34 [686, 136, 849] 134525 13 134512
+12 20 [414, 232, 867] 33868 2 33866
+13 24 [137, 186, 148] 55944 0 55944
+14 32 [953, 99, 646] 114226 7 114219
+15 34 [25, 894, 339] 135983 8 135975
+16 20 [787, 903, 277] 33249 6 33243
+17 24 [771, 775, 428] 53040 1 53039
+18 32 [391, 1000, 772] 112747 12 112735
+19 34 [838, 961, 677] 131727 8 131719
+20 20 [235, 367, 46] 35131 5 35126
+21 24 [549, 72, 944] 53817 1 53816
+22 32 [524, 510, 420] 115014 11 115003
+23 34 [111, 1002, 456] 134874 12 134862
+24 20 [691, 740, 785] 32912 5 32907
+25 24 [964, 346, 580] 53184 5 53179
+26 32 [338, 896, 690] 113509 11 113498
+27 34 [654, 663, 991] 132271 13 132258
+28 20 [170, 751, 319] 34267 2 34265
+29 24 [369, 875, 268] 53913 6 53907
+30 32 [981, 383, 916] 112384 13 112371
+31 34 [893, 987, 812] 130994 10 130984
+{'boards': 32, 'cap0': 2409, 'cap1': 10216, 'cap4': 10325, 'holes': 213, 'in +': 192, 'in +0123': 2, 'in +018A': 3, 'in +168': 2, 'in +38A': 165, 'in +457': 2, 'in +467': 3, 'in +46B': 12, 'in +49': 4, 'in +8A': 190, 'in +B': 184, 'in -0': 1, 'in -2': 1, 'in -38A': 197, 'in -8A': 160, 'in -A': 202, 'layers': 1320, 'long': 1179, 'middle': 10296, 'sites': 2691360, 'slab': 127, 'start': 14, 'top_axis0': 10, 'top_axis1': 13, 'top_axis2': 9}
+
+All finite checks passed. The general assembly arguments are in the manuscripts.
+
+>>> I50 research29/main/I50/verify_all.py
+I50: 30 + 20 rotations, 210 packet types, 42 + 42 lattice templates, 3 external pairs. Labels, coordinates and 7-color separation verified.
+I50: 13,920 layer templates, 38 strip, rectangle and box covers, 1,082,374 individual packets verified.
+L=3: 13,321 nonempty cells, 10,391 candidate sites.
+L=5: 24,795 nonempty cells, 17,135 candidate sites.
+I50: length 3, 13321 cases, 22084444 packets, 119394 outgoing sites.
+I50: length 5, 24795 cases, 67409533 packets, 371840 outgoing sites.
+I50 cap totals: 89493977 packets, 491234 outgoing sites, 447961119 sites.
+I50: finite checks passed.
+
+>>> D100 smallgold/check50.py
+D50: all rotation factorizations verified.
+D50: full coverage and Z-line separation of both 70-point rings verified.
+D50: remaining projective characters after bars and both rings: [454, 6, 0]
+D50: chamber, auxiliary direction, opening and corner constants verified.
+D50: 30600 exact opening formula examples passed.
+
+>>> D100 research29/main/bars/check_D100.py
+D50: all rotation factorizations verified.
+D100: 50 proper and 50 reversing placements. 60 rod labelings and two 70-point rings: 52800 labels passed.
+
+>>> I100 research29/main/bars/check_I100.py
+100 placements on 190 direction pairs, 114000 labels.
+Integer rod identities sampled for 50 odd sizes, barycentric counts OK.
+Flag basis, fourth direction, six-dimensional lattice, all margin checks OK.
+497205 integer release cases OK.
+Five greedy states, two transitions and 15 corner simulations OK.
+
+PASS 9 programs. Review the geometric arguments separately.

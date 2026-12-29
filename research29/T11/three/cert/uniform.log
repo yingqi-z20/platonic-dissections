@@ -1,0 +1,3 @@
+input 10035 classes [('a', 390), ('cube', 619), ('descent', 1382), ('other', 7376), ('q', 60), ('threshold', 208)]
+retained W uniform [(('0012', 'a'), 134), (('0012', 'q'), 60), (('0112', 'a'), 48), (('0123', 'a'), 208)]
+remaining 7826 dimensions [(1, 242), (2, 4204), (3, 3380)]

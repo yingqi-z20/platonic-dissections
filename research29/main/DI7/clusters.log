@@ -1,0 +1,39 @@
+D steps: 693 possible seven-element sets, no hits on any of 15 triple orbits
+shapes 7 I 0 nodes 2 survivors 0
+shapes 7 I 1 nodes 187 survivors 0
+shapes 7 I 2 nodes 45 survivors 0
+shapes 7 I 3 nodes 12 survivors 0
+shapes 7 I 4 nodes 12 survivors 0
+shapes 7 I 5 nodes 52 survivors 0
+shapes 7 I 6 nodes 17 survivors 0
+shapes 7 I 7 nodes 89 survivors 0
+shapes 7 I 8 nodes 90 survivors 0
+shapes 7 I 9 nodes 188 survivors 0
+shapes 7 I 10 nodes 17 survivors 0
+shapes 7 I 11 nodes 57 survivors 0
+shapes 7 D -1 nodes 672 survivors 0
+shapes 7 R -1 nodes 8008 survivors 0
+shapes 14 I 0 nodes 1519 survivors 0
+shapes 14 I 1 nodes 459718 survivors 0
+shapes 14 I 2 nodes 40655 survivors 0
+shapes 14 I 3 nodes 1201 survivors 0
+shapes 14 I 4 nodes 1174 survivors 0
+shapes 14 I 5 nodes 4573 survivors 0
+shapes 14 I 6 nodes 240 survivors 0
+shapes 14 I 7 nodes 119962 survivors 780
+shapes 14 I 8 nodes 121245 survivors 780
+shapes 14 I 9 nodes 241248 survivors 0
+shapes 14 I 10 nodes 230 survivors 0
+shapes 14 I 11 nodes 6604 survivors 0
+shapes 14 D -1 nodes 107309 survivors 20
+shapes 14 R -1 nodes 554261 survivors 0
+D steps: no common hitting set on any of the 20 shapes
+I steps: ((0, 1, 2), (0, 1, 8)) shapes 780 up to isometry 11
+I steps: multiset (0, 0, 1, 2, 9, 10, 11) local lists by |J| {1: 74, 2: 48, 3: 256}
+I steps: multiset (0, 1, 2, 3, 8, 10, 11) local lists by |J| {1: 32}
+I steps: ruled out 45100 orientations and shapes in 388850 cover nodes
+I steps: ((0, 1, 4), (0, 2, 3)) shapes 780 up to isometry 11
+I steps: multiset (0, 0, 1, 4, 7, 10, 11) local lists by |J| {1: 74, 2: 48, 3: 256}
+I steps: multiset (0, 1, 2, 3, 8, 9, 10) local lists by |J| {1: 32}
+I steps: ruled out 45100 orientations and shapes in 397804 cover nodes
+PASS: no independent graph with seven or fourteen sites

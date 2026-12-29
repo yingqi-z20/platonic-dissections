@@ -1,0 +1,89 @@
+
+>>> check_d14.py
+Proper group, 12+2 placements, cone and integral directions passed.
+Seven-site library: 600 A, 214 E. Directly checked all 341880 group labels.
+pillar: 65 templates, 408 seven-site tiles, 2856 points.
+D14 finite experiments only: 383 templates, 2564 tiles, 17948 points.
+cap     252 shapes x  1 inputs,   255 records,   5644 tiles,   39508 sites
+start   136 shapes x 20 inputs,  2720 records,  33148 tiles,  232036 sites
+slab   1083 shapes x 22 inputs, 23826 records, 561249 tiles, 3928743 sites
+center  558 shapes x  1 inputs,   558 records,   9902 tiles,   69314 sites
+arms    343 shapes x 22 inputs,  7546 records,  73336 tiles,  513352 sites
+New certificates verified: 34905 records, 683279 tiles, 4782953 sites.
+
+>>> check_phases.py
+All 56 ordered E-corner differences, offsets and 5-bin separation passed.
+D (0, 1, 2) : 25 septuples, 150 paths, 25 different net displacements, maximum length 128575080
+D (0, 2, 1) : 25 septuples, 150 paths, 25 different net displacements, maximum length 128575080
+I (0, 1, 2) : 25 septuples, 150 paths, 1 different net displacements, maximum length 0
+
+>>> check28.py
+F: 120 labels, all 6 axis permutations, 24+4 placements, both signs for all 60 arrow choices.
+D28 and I28: all distinct sorting pairs differ on two or three axes; phase bins and hole bounds passed.
+
+>>> ../../golden/fourteen/check.py
+Proper group, 12+2 placements, cone and integral directions passed.
+Seven-site library: 600 A, 214 E. Directly checked all 341880 group labels.
+pillar: 65 templates, 408 seven-site tiles, 2856 points.
+ico: 7 templates, 157 seven-site tiles, 1099 points.
+
+>>> ico/verify.py
+I14: 5910 convex hulls, 15905 distinct generating points, 14 proper + 0 reversing, 82740 cells matched exactly.
+I28: 5910 convex hulls, 14706 distinct generating points, 14 proper + 14 reversing, 165480 cells matched exactly.
+
+>>> check140.py
+F / C3: 20 + 3*40 isometries. All 190 straight and bent rods passed, 159600 labels.
+Determinant 8, external unimodular basis, distinct boards and signed identity for 7 passed.
+Flag, auxiliary direction, release slopes and corner bounds passed.
+Release examples: 98600
+Discard and next-width residues (increments 4/5): [(0, 4, 5), (1, 4, 5), (2, 4, 5), (3, 4, 5), (1, 0, 1), (2, 0, 1), (3, 0, 1)]
+Corner examples: 9
+
+>>> multiples/check_local.py
+56: 192 forms, 161280 labels passed.
+70: 336 forms, 282240 labels passed.
+56 strip: 2 layers of width 7 , 2 marked cores passed.
+56 strip: 3 layers of width 70 , 30 marked cores passed.
+56: exactly eight congruent two-sheet supports (cube minus any one point).
+56: blocked 2x2 pillar with 2 sheets, reachable frontier sizes [16, 0]
+56: blocked 2x2 pillar with 3 sheets, reachable frontier sizes [32, 48, 28, 80, 24, 24, 0]
+70: 2 by 4 by 7 pillar and seven consecutive levels passed.
+70: apex obstruction for the specified masks and face cone passed.
+
+>>> replay_boards.py 32
+Seven-site library: 600 A, 214 E. Directly checked all 341880 group labels.
+0 20 [703, 578, 179] 33967 3 33964
+1 24 [951, 301, 292] 53862 4 53858
+2 32 [24, 15, 87] 119274 8 119266
+3 34 [930, 770, 443] 132872 12 132860
+4 20 [131, 43, 683] 34834 2 34832
+5 24 [170, 526, 351] 54819 2 54817
+6 32 [473, 805, 418] 114232 13 114219
+7 34 [650, 421, 600] 134548 8 134540
+8 20 [176, 759, 190] 34422 3 34419
+9 24 [66, 998, 326] 54138 0 54138
+10 32 [577, 130, 112] 117026 7 117019
+11 34 [686, 136, 849] 134525 13 134512
+12 20 [414, 232, 867] 33868 2 33866
+13 24 [137, 186, 148] 55944 0 55944
+14 32 [953, 99, 646] 114226 7 114219
+15 34 [25, 894, 339] 135983 8 135975
+16 20 [787, 903, 277] 33249 6 33243
+17 24 [771, 775, 428] 53040 1 53039
+18 32 [391, 1000, 772] 112747 12 112735
+19 34 [838, 961, 677] 131727 8 131719
+20 20 [235, 367, 46] 35131 5 35126
+21 24 [549, 72, 944] 53817 1 53816
+22 32 [524, 510, 420] 115014 11 115003
+23 34 [111, 1002, 456] 134874 12 134862
+24 20 [691, 740, 785] 32912 5 32907
+25 24 [964, 346, 580] 53184 5 53179
+26 32 [338, 896, 690] 113509 11 113498
+27 34 [654, 663, 991] 132271 13 132258
+28 20 [170, 751, 319] 34267 2 34265
+29 24 [369, 875, 268] 53913 6 53907
+30 32 [981, 383, 916] 112384 13 112371
+31 34 [893, 987, 812] 130994 10 130984
+{'boards': 32, 'cap0': 2409, 'cap1': 10216, 'cap4': 10325, 'holes': 213, 'in +': 192, 'in +0123': 2, 'in +018A': 3, 'in +168': 2, 'in +38A': 165, 'in +457': 2, 'in +467': 3, 'in +46B': 12, 'in +49': 4, 'in +8A': 190, 'in +B': 184, 'in -0': 1, 'in -2': 1, 'in -38A': 197, 'in -8A': 160, 'in -A': 202, 'layers': 1320, 'long': 1179, 'middle': 10296, 'sites': 2691360, 'slab': 127, 'start': 14, 'top_axis0': 10, 'top_axis1': 13, 'top_axis2': 9}
+
+All finite checks passed. The general assembly arguments are in the manuscripts.

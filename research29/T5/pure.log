@@ -1,0 +1,13 @@
+M=4 rows=336 charts=432 depth=3
+M=6 rows=1144 charts=576 depth=3
+M=8 rows=2720 charts=720 depth=3
+M=10 rows=5320 charts=864 depth=3
+M=12 rows=9200 charts=1008 depth=3
+M=14 rows=14616 charts=1152 depth=3
+M=16 rows=21824 charts=1296 depth=3
+M=18 rows=31080 charts=1440 depth=3
+M=20 rows=42640 charts=1584 depth=3
+M=22 rows=56760 charts=1728 depth=3
+M=24 rows=73696 charts=1872 depth=3
+M=26 rows=93704 charts=2016 depth=3
+open intervals 102 configurations 14688 margin 1/500 PASS

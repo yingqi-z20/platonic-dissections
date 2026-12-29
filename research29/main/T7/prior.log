@@ -1,0 +1,445 @@
+checking twogroups
+k=0 D=(1, 1) a=(0, 1) points=30 reps=1764 left=0
+k=0 D=(1, 0) a=(1, 1) points=49 reps=1764 left=0
+k=2 D=(1, 0) a=(0, 1) points=4 reps=9 left=0
+k=3 D=(1, 3) a=(0, 1) points=14 reps=117 left=0
+k=3 D=(3, 0) a=(1, 0) points=13 reps=117 left=0
+k=3 D=(3, 1) a=(1, 1) points=11 reps=117 left=0
+k=3 D=(1, 0) a=(1, 0) points=21 reps=117 left=0
+k=3 D=(1, 0) a=(1, 1) points=28 reps=117 left=0
+k=4 D=(0, 0) a=(1, 0) points=5 reps=567 left=3
+PASS
+exit 0 twogroups
+checking icosa
+A5 order=60, Klein groups=5, non-tetrahedral rotations=48
+R=0 w=0: [(289, 11), (410, 8)]
+R=0 w=1: [(255, 16), (1110, 13)]
+R=0 w=2: [(251, 14), (1158, 14)]
+R=0 w=3: [(227, 13), (774, 13)]
+R=1 w=0: [(261, 13), (3402, 18)]
+R=1 w=1: [(351, 14), (2102, 16)]
+R=1 w=2: [(339, 13), (386, 8)]
+R=1 w=3: [(357, 14), (3222, 19)]
+PASS
+exit 0 icosa
+checking icosa_vertices
+facet coefficients 101945/244608 75835/998816 9349075/87895808
+volume fraction 665110735/4746373632
+upper bound 54768552457547302312405/388826698498570228664768
+PASS
+exit 0 icosa_vertices
+checking icosa_pair
+10243 shared edge configurations [162, 6]
+10243 3+1 edge configurations [1620, 30]
+      aligned labels, full directions, singular, compatible [15, 120, 6, 3]
+10243 2+2 edge configurations [1620, 26]
+      aligned labels, full directions, singular, compatible [2, 16, 0, 0]
+41320 shared edge configurations [162, 18]
+41320 3+1 edge configurations [1620, 45]
+      aligned labels, full directions, singular, compatible [0, 0, 0, 0]
+41320 2+2 edge configurations [1620, 42]
+      aligned labels, full directions, singular, compatible [0, 0, 0, 0]
+PASS
+exit 0 icosa_pair
+checking anchors
+total=40552128 singular=461898 canonical=111493
+n=6 R=1 probe=0   111493 -> 2171
+n=6 R=2 probe=0   2171 -> 232
+n=6 R=2 probe=1   232 -> 109
+n=6 R=3 probe=1   109 -> 6
+m=7
+n=4 R=4 probe=1   6 -> 4
+n=5 R=5 probe=1   4 -> 0
+m>=14
+n=13 R=7 probe=1   6 -> 4
+n=13 R=9 probe=1   4 -> 2
+ 0.0123 1.1203 2.2013 3.0123 3.1032 3.2310 3.3201
+ 0.0123 1.1203 2.2013 3.0132 3.1023 3.2301 3.3210
+PASS
+exit 0 anchors
+checking midpoints
+642 312874848 40759836 3849172 559334 
+17439 179551944 23465946 1894185 317224 
+75736 10905984 1419132 86106 33483 
+301692 43443648 5756826 663806 65999 
+n=6 R=1 depth=-1   976040 -> 330100
+n=6 R=2 depth=-1   330100 -> 8919
+n=6 R=3 depth=-1   8919 -> 476
+N=7
+n=4 R=4 depth=0   476 -> 144
+n=5 R=5 depth=0   144 -> 0
+n=6 R=6 depth=0   0 -> 0
+N>=14
+n=13 R=5 depth=0   476 -> 196
+n=13 R=8 depth=0   196 -> 6
+n=13 R=10 depth=0   6 -> 6
+N=14
+n=13 R=13 depth=0   6 -> 0
+n=12 R=12 depth=0   0 -> 0
+n=11 R=11 depth=0   0 -> 0
+N>=21
+n=20 R=7 depth=10   6 -> 4
+n=20 R=17 depth=10   4 -> 0
+PASS
+exit 0 midpoints
+checking coarsest
+d=3 shift types=92 coverable=92 nodes 92 2208 48000 652800 4874259 493535 2808 survivors=0
+d=4 shift types=407 coverable=388 nodes 388 9312 94296 474000 1703379 95921 96 survivors=0
+d=5 shift types=1450 coverable=3 nodes 3 72 336 936 3744 0 0 survivors=0
+d=6 shift types=4639 coverable=0 nodes 0 0 0 0 0 0 0 survivors=0
+PASS
+exit 0 coarsest
+checking nextgrid
+d=3 shifts=89 coverable=89 aggregate=6 labelled=0
+d=4 shifts=404 coverable=404 aggregate=0 labelled=0
+d=5 shifts=1447 coverable=1447 aggregate=0 labelled=0
+d=6 shifts=4636 coverable=4517 aggregate=0 labelled=0
+d=7 shifts=12950 coverable=303 aggregate=0 labelled=0
+d=8 shifts=33007 coverable=0 aggregate=0 labelled=0
+d=9 shifts=76936 coverable=0 aggregate=0 labelled=0
+PASS
+exit 0 nextgrid
+checking oriented
+multiplicities 1113
+support 1797 237204 22231 2796 1477 522 262 262 262
+refinement 262 89 89 0 0 0 0 262 89 0 0 0 0 0 0
+multiplicities 1122
+support 5205 687060 63756 9344 6764 2014 901 901 901
+refinement 901 114 114 0 0 0 0 902 114 0 0 0 0 0 0
+multiplicities 1112
+support 795 6978510 624558 90111 61672 24781 11871 11871 11871
+refinement 11871 2660 2765 2 10 6 6 16492 2781 666 227 150 0 0 2
+multiplicities 1111
+support 76 29798384 2546588 452356 299114 207910 145359 145359 145359
+refinement 145359 28772 61336 181 660 296 3433 886124 61996 44333 9863 7939 744 0 0
+PASS
+exit 0 oriented
+checking axis_prime
+p 7 groups 35 parity 0 residues 0 spread 0 single 0 nodes 0 candidates 0
+p 11 groups 401 parity 0 residues 0 spread 0 single 0 nodes 0 candidates 0
+p 13 groups 1222 parity 4 residues 0 spread 0 single 0 nodes 0 candidates 0
+p 17 groups 9939 parity 10 residues 5 spread 0 single 5 nodes 2318 candidates 0
+candidate p 19 r 3 n 8   0:3,-1 1:3,-1 3:3,-1 9:2,0 15:2,0 2:2,2 13:2,2 18:2,2 
+candidate p 19 r 3 n 8   0:3,-1 1:3,-1 7:3,-1 15:2,0 17:2,0 3:2,2 13:2,2 14:2,2 
+candidate p 19 r 3 n 8   0:3,-1 1:3,-1 9:3,-1 4:2,0 7:2,0 6:2,2 10:2,2 18:2,2 
+candidate p 19 r 3 n 8   0:3,-1 1:3,-1 11:3,-1 13:2,0 16:2,0 2:2,2 10:2,2 14:2,2 
+candidate p 19 r 3 n 8   0:3,-1 1:3,-1 13:3,-1 3:2,0 5:2,0 6:2,2 7:2,2 17:2,2 
+candidate p 19 r 3 n 8   0:3,-1 1:3,-1 17:3,-1 5:2,0 11:2,0 2:2,2 7:2,2 18:2,2 
+p 19 groups 26835 parity 60 residues 20 spread 0 single 20 nodes 20477 candidates 6
+candidate p 23 r 1 n 9   0:3,1 1:3,1 4:5,-1 3:2,0 5:2,0 7:2,0 8:2,0 11:2,0 14:2,0 
+candidate p 23 r 1 n 9   0:3,1 1:3,1 20:5,-1 10:2,0 13:2,0 16:2,0 17:2,0 19:2,0 21:2,0 
+candidate p 23 r 3 n 9   0:3,3 1:3,3 4:5,-3 3:2,0 5:2,0 7:2,0 8:2,0 11:2,0 14:2,0 
+candidate p 23 r 3 n 9   0:3,3 1:3,3 20:5,-3 10:2,0 13:2,0 16:2,0 17:2,0 19:2,0 21:2,0 
+p 23 groups 179550 parity 393 residues 130 spread 0 single 129 nodes 1970897 candidates 4
+exit 0 axis_prime
+checking icosa_one
+01234 10324 20134 30214  total 37456 singular 6738 tested 5172 expanded 67
+01234 10324 20134 31024  total 37456 singular 6516 tested 4948 expanded 12
+01234 10324 20134 32104  total 37456 singular 5892 tested 4263 expanded 0
+01234 10324 21304 32104  total 37456 singular 5892 tested 4263 expanded 3
+01234 10324 23014 32104  total 37456 singular 7408 tested 5776 expanded 60
+nodes 947527 exact conflicts 5491060 full-basis retries 0
+PASS
+exit 0 icosa_one
+checking twist_one
+tested 2480 expanded 40 nodes 195712 exact conflicts 870573 full-basis retries 0
+PASS
+exit 0 twist_one
+checking twist_pair
+mask 2 cumulative 28120 rank filter 5388 queried 2208 nodes 25944 exact conflicts 150296
+mask 4 cumulative 56240 rank filter 10776 queried 4416 nodes 54430 exact conflicts 314200
+mask 8 cumulative 84360 rank filter 16164 queried 6624 nodes 81546 exact conflicts 471448
+mask 6 cumulative 112480 rank filter 21560 queried 8788 nodes 121552 exact conflicts 684948
+mask 10 cumulative 140600 rank filter 26956 queried 10952 nodes 160738 exact conflicts 894384
+mask 12 cumulative 168720 rank filter 31420 queried 12952 nodes 181032 exact conflicts 1003648
+full-basis retries 0
+PASS
+exit 0 twist_pair
+checking finite_three
+group 24 mode 0 u 0 configurations 76 failed 0 intervals 328 depth 8 linear_certificates 178
+group 24 mode 1 u 0 configurations 96 failed 0 intervals 387 depth 8 linear_certificates 185
+group 24 mode 2 u 0 configurations 147 failed 0 intervals 506 depth 8 linear_certificates 203
+group 24 mode 2 u 1 configurations 295 failed 0 intervals 1292 depth 8 linear_certificates 604
+group 24 mode 2 u 2 configurations 733 failed 0 intervals 2874 depth 10 linear_certificates 1361
+group 60 mode 0 u 0 configurations 252 failed 0 intervals 1076 depth 14 linear_certificates 508
+group 60 mode 2 u 0 configurations 93 failed 0 intervals 321 depth 7 linear_certificates 111
+group 60 mode 2 u 1 configurations 557 failed 0 intervals 2988 depth 9 linear_certificates 1538
+group 60 mode 2 u 2 configurations 2801 failed 0 intervals 10425 depth 11 linear_certificates 3106
+TOTAL 5050 bad 0
+exit 0 finite_three
+checking extra_minor
+24 0 2 3 order 24 minors 5 terms 160 nodes 19 lines 0 planes 2 height 1
+24 0 3 4 order 12 minors 2 terms 24 nodes 9 lines 0 planes 1 height 1
+24 0 3 10 order 24 minors 6 terms 196 nodes 21 lines 0 planes 2 height 1
+24 1 2 3 order 24 minors 6 terms 196 nodes 45 lines 0 planes 2 height 2
+24 1 3 4 order 24 minors 3 terms 144 nodes 30 lines 0 planes 1 height 2
+24 1 3 8 order 24 minors 4 terms 130 nodes 23 lines 0 planes 1 height 2
+24 1 3 15 order 24 minors 3 terms 179 nodes 37 lines 0 planes 1 height 1
+24 1 8 12 order 6 minors 2 terms 12 nodes 7 lines 0 planes 1 height 2
+24 1 8 18 order 24 minors 3 terms 183 nodes 26 lines 0 planes 2 height 3
+60 0 1 2 order 6 minors 2 terms 12 nodes 9 lines 0 planes 1 height 2
+60 0 1 21 order 60 minors 8 terms 2488 nodes 332 lines 1 planes 0 height 3
+60 0 1 32 order 60 minors 3 terms 36071 nodes 354 lines 0 planes 1 height 3
+60 0 1 44 order 60 minors 3 terms 36184 nodes 386 lines 0 planes 1 height 3
+60 0 3 52 order 60 minors 9 terms 2612 nodes 43 lines 0 planes 2 height 2
+60 0 4 6 order 12 minors 2 terms 24 nodes 8 lines 0 planes 1 height 1
+60 0 4 20 order 60 minors 6 terms 2024 nodes 244 lines 1 planes 0 height 2
+60 0 4 57 order 60 minors 7 terms 2518 nodes 77 lines 1 planes 0 height 4
+60 0 5 9 order 60 minors 4 terms 12288 nodes 2660 lines 0 planes 1 height 2
+60 0 5 35 order 60 minors 7 terms 1984 nodes 21 lines 0 planes 1 height 2
+60 0 7 10 order 60 minors 3 terms 9216 nodes 2674 lines 0 planes 1 height 2
+60 0 7 33 order 60 minors 8 terms 2330 nodes 28 lines 0 planes 2 height 3
+60 0 7 46 order 60 minors 7 terms 2008 nodes 28 lines 0 planes 1 height 3
+60 0 16 38 order 60 minors 3 terms 37564 nodes 95 lines 1 planes 0 height 2
+60 0 17 50 order 60 minors 3 terms 36819 nodes 127 lines 1 planes 0 height 3
+exit 0 extra_minor
+checking finite_pair
+24 0 packets 112 types 2688 groups 0 tests 4992 leaves 34760 depth 11 cheap 373573 minors 12120 unresolved 0
+24 1 packets 112 types 2676 groups 0 tests 3828 leaves 38340 depth 10 cheap 293208 minors 5556 unresolved 0
+60 0 packets 940 types 56292 groups 2400 tests 61092 leaves 458131 depth 13 cheap 2945138 minors 63795 unresolved 0
+1142 groups 1320 tests 34000 leaves 261984 depth 12 cheap 1722649 minors 36374 unresolved 0
+60 0 packets 551 types 32940 groups 1320 tests 36000 leaves 278004 depth 12 cheap 1855045 minors 40502 unresolved 0
+60 0 packets 579 types 34640 groups 1440 tests 38000 leaves 293991 depth 12 cheap 1976052 minors 43456 unresolved 0
+60 0 packets 611 types 36520 groups 1560 tests 40000 leaves 309807 depth 12 cheap 2067560 minors 45240 unresolved 0
+60 0 packets 643 types 38460 groups 1680 tests 42000 leaves 324571 depth 12 cheap 2154456 minors 46363 unresolved 0
+60 0 packets 674 types 40340 groups 1800 tests 44000 leaves 339413 depth 12 cheap 2253028 minors 47462 unresolved 0
+60 0 packets 705 types 42160 groups 1920 tests 46000 leaves 356087 depth 12 cheap 2361484 minors 49702 unresolved 0
+60 0 packets 736 types 44040 groups 2040 tests 48000 leaves 370220 depth 13 cheap 2456737 minors 52127 unresolved 0
+60 0 packets 767 types 45860 groups 2100 tests 50000 leaves 384495 depth 13 cheap 2535051 minors 53520 unresolved 0
+60 0 packets 797 types 47680 groups 2160 tests 52000 leaves 399692 depth 13 cheap 2635999 minors 59145 unresolved 0
+60 0 packets 828 types 49560 groups 2280 tests 54000 leaves 412897 depth 13 cheap 2703294 minors 59980 unresolved 0
+60 0 packets 859 types 51380 groups 2340 tests 56000 leaves 426197 depth 13 cheap 2773342 minors 60627 unresolved 0
+60 0 packets 889 types 53200 groups 2400 tests 58000 leaves 438834 depth 13 cheap 2834316 minors 61529 unresolved 0
+60 0 packets 922 types 55200 groups 2400 tests 60000 leaves 452633 depth 13 cheap 2920284 minors 63670 unresolved 0
+exit 0 finite_pair
+checking first_order
+24 0 1 1 count 24 group 24 defect 5 codim 1
+24 0 1 6 count 72 group 24 defect 2 codim 1
+24 0 1 7 count 72 group 24 defect 3 codim 1 1
+24 0 1 17 count 144 group 24 defect 2 codim 2
+24 0 2 2 count 18 group 6 defect 2 codim 1
+24 0 2 10 count 144 group 24 defect 2 codim 2
+24 0 2 23 count 72 group 24 defect 3 codim 1 1
+24 0 7 7 count 24 group 12 defect 3 codim 1
+24 0 9 9 count 48 group 24 defect 2 codim 2
+24 0 9 18 count 72 group 24 defect 2 codim 2
+24 1 2 3 count 48 group 24 defect 8 codim 0
+24 1 2 4 count 96 group 24 defect 5 codim 0
+24 1 2 8 count 192 group 24 defect 2 codim 2
+24 1 2 10 count 192 group 24 defect 3 codim 3 2
+24 1 2 11 count 192 group 24 defect 2 codim 2
+24 1 2 12 count 192 group 24 defect 2 codim 2
+24 1 2 15 count 96 group 24 defect 2 codim 2
+24 1 2 19 count 192 group 24 defect 2 codim 2
+24 1 2 20 count 192 group 24 defect 2 codim 2
+24 1 2 22 count 192 group 24 defect 3 codim 3 2
+24 1 4 8 count 192 group 24 defect 3 codim 3 2
+24 1 4 9 count 192 group 24 defect 2 codim 2
+24 1 4 18 count 96 group 24 defect 2 codim 2
+24 1 6 7 count 24 group 24 defect 11 codim 0
+24 1 6 9 count 192 group 24 defect 3 codim 3 2
+24 1 6 16 count 192 group 24 defect 2 codim 1
+24 1 8 9 count 48 group 24 defect 5 codim 0
+24 1 8 10 count 96 group 24 defect 5 codim 0
+24 1 8 13 count 96 group 24 defect 2 codim 2
+24 1 8 18 count 192 group 24 defect 2 codim 2
+24 1 10 11 count 96 group 24 defect 5 codim 0
+24 1 10 19 count 96 group 24 defect 2 codim 2
+24 1 16 17 count 96 group 24 defect 8 codim 0
+24 1 16 22 count 48 group 24 defect 8 codim 0
+24 1 16 23 count 96 group 24 defect 6 codim 0
+24 2 6 8 count 36 group 6 defect 2 codim 1 1
+24 2 6 10 count 192 group 24 defect 3 codim 3 2
+24 2 6 15 count 192 group 24 defect 2 codim 2
+24 2 7 13 count 48 group 24 defect 8 codim 0
+24 2 7 16 count 96 group 24 defect 3 codim 2 2
+24 2 9 15 count 96 group 24 defect 8 codim 0
+24 2 9 19 count 192 group 24 defect 2 codim 2
+24 2 9 20 count 192 group 24 defect 2 codim 2
+24 2 18 20 count 48 group 24 defect 5 codim 0
+24 3 7 11 count 96 group 12 defect 3 codim 0
+24 3 7 12 count 48 group 12 defect 3 codim 0
+24 3 7 17 count 192 group 24 defect 3 codim 3 2
+24 3 10 17 count 96 group 24 defect 5 codim 0
+24 3 10 18 count 96 group 24 defect 5 codim 0
+24 3 10 23 count 192 group 24 defect 3 codim 3 2
+24 3 11 23 count 48 group 12 defect 3 codim 0
+24 7 16 23 count 8 group 12 defect 6 codim 0
+24 7 17 22 count 24 group 24 defect 11 codim 0
+24 triples 2600 singular 742 configurations 5918 classes 53 restricted 4662 branches 7538 max 2 height 11
+60 0 3 3 count 54 group 6 defect 2 codim 1
+60 0 3 8 count 180 group 60 defect 5 codim 1
+60 0 3 11 count 180 group 60 defect 5 codim 1
+60 0 3 43 count 360 group 60 defect 4 codim 2
+60 0 8 8 count 60 group 60 defect 11 codim 1
+60 0 8 11 count 180 group 60 defect 6 codim 1 1
+60 0 11 11 count 60 group 60 defect 11 codim 1
+60 0 13 13 count 96 group 12 defect 3 codim 1
+60 0 13 14 count 180 group 60 defect 4 codim 2
+60 1 3 5 count 240 group 60 defect 20 codim 0
+60 1 3 6 count 240 group 60 defect 11 codim 0
+60 1 3 10 count 240 group 60 defect 5 codim 3 3
+60 1 3 27 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 3 42 count 480 group 60 defect 4 codim 4
+60 1 3 56 count 480 group 60 defect 4 codim 4
+60 1 4 13 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 4 28 count 240 group 60 defect 10 codim 0
+60 1 4 31 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 4 33 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 5 8 count 240 group 60 defect 5 codim 3 3
+60 1 5 11 count 240 group 60 defect 11 codim 0
+60 1 5 43 count 480 group 60 defect 4 codim 4
+60 1 5 55 count 480 group 60 defect 4 codim 4
+60 1 6 8 count 240 group 60 defect 11 codim 0
+60 1 6 11 count 240 group 60 defect 6 codim 2 2 1
+60 1 6 39 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 7 15 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 7 23 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 7 24 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 7 32 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 7 40 count 160 group 60 defect 10 codim 0
+60 1 7 52 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 8 10 count 120 group 60 defect 11 codim 0
+60 1 10 11 count 240 group 60 defect 11 codim 0
+60 1 12 13 count 240 group 60 defect 15 codim 0
+60 1 12 14 count 120 group 60 defect 20 codim 0
+60 1 12 45 count 480 group 60 defect 5 codim 3 3
+60 1 12 58 count 480 group 60 defect 5 codim 3 3
+60 1 15 19 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 15 38 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 16 23 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 16 48 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 19 44 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 19 48 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 20 21 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 21 37 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 23 54 count 480 group 60 defect 5 codim 4 5 5 4
+60 1 30 31 count 480 group 60 defect 15 codim 0
+60 1 30 35 count 240 group 60 defect 4 codim 4
+60 1 30 45 count 240 group 60 defect 11 codim 0
+60 1 31 33 count 480 group 60 defect 4 codim 4
+60 1 31 42 count 480 group 60 defect 10 codim 0
+60 1 31 55 count 120 group 60 defect 15 codim 0
+60 1 33 35 count 480 group 60 defect 15 codim 0
+60 1 33 42 count 120 group 60 defect 15 codim 0
+60 1 35 59 count 240 group 60 defect 11 codim 0
+60 1 45 47 count 240 group 60 defect 11 codim 0
+60 1 45 59 count 480 group 60 defect 6 codim 2 2 1
+60 1 58 59 count 240 group 60 defect 11 codim 0
+60 3 8 11 count 60 group 60 defect 26 codim 0
+60 3 8 20 count 480 group 60 defect 6 codim 2 2 1
+60 3 8 38 count 480 group 60 defect 4 codim 4
+60 3 12 15 count 108 group 6 defect 2 codim 0
+60 3 12 18 count 480 group 60 defect 4 codim 4
+60 3 12 21 count 480 group 60 defect 4 codim 4
+60 3 12 38 count 480 group 60 defect 5 codim 3 3
+60 3 12 50 count 480 group 60 defect 5 codim 3 3
+60 3 13 18 count 240 group 60 defect 15 codim 0
+60 3 13 26 count 120 group 60 defect 20 codim 0
+60 3 13 30 count 480 group 60 defect 4 codim 4
+60 3 13 35 count 480 group 60 defect 4 codim 4
+60 3 13 36 count 480 group 60 defect 5 codim 3
+60 3 13 49 count 480 group 60 defect 5 codim 3 3
+60 3 14 21 count 240 group 60 defect 15 codim 0
+60 3 14 25 count 120 group 60 defect 20 codim 0
+60 3 14 32 count 480 group 60 defect 4 codim 4
+60 3 14 37 count 480 group 60 defect 5 codim 3 3
+60 3 14 48 count 480 group 60 defect 5 codim 3
+60 3 16 19 count 240 group 60 defect 11 codim 0
+60 3 16 28 count 480 group 60 defect 4 codim 4
+60 3 16 29 count 240 group 60 defect 20 codim 0
+60 3 16 46 count 480 group 60 defect 5 codim 3 3
+60 3 16 59 count 480 group 60 defect 5 codim 3
+60 3 17 22 count 240 group 60 defect 11 codim 0
+60 3 17 28 count 240 group 60 defect 20 codim 0
+60 3 17 47 count 480 group 60 defect 5 codim 3
+60 3 17 58 count 480 group 60 defect 5 codim 3 3
+60 3 20 23 count 120 group 60 defect 11 codim 0
+60 3 20 35 count 240 group 60 defect 20 codim 0
+60 3 36 39 count 240 group 60 defect 11 codim 0
+60 3 36 47 count 480 group 60 defect 4 codim 4
+60 3 37 42 count 240 group 60 defect 11 codim 0
+60 3 37 46 count 480 group 60 defect 4 codim 4
+60 3 38 45 count 240 group 60 defect 15 codim 0
+60 3 41 46 count 240 group 60 defect 11 codim 0
+60 3 41 56 count 120 group 60 defect 20 codim 0
+60 3 44 47 count 240 group 60 defect 11 codim 0
+60 3 44 53 count 120 group 60 defect 20 codim 0
+60 4 9 11 count 120 group 60 defect 15 codim 0
+60 4 9 38 count 480 group 60 defect 4 codim 4
+60 4 11 36 count 480 group 60 defect 4 codim 4
+60 4 13 19 count 384 group 12 defect 3 codim 0
+60 4 13 23 count 240 group 60 defect 4 codim 4
+60 4 13 24 count 192 group 12 defect 3 codim 0
+60 4 13 31 count 480 group 60 defect 4 codim 4
+60 4 13 34 count 480 group 60 defect 4 codim 4
+60 4 14 19 count 480 group 60 defect 4 codim 4
+60 4 15 35 count 480 group 60 defect 5 codim 4 5 5 4
+60 4 15 47 count 480 group 60 defect 5 codim 4 5 5 4
+60 4 15 50 count 480 group 60 defect 5 codim 4 5 5 4
+60 4 15 57 count 480 group 60 defect 5 codim 4 5 5 4
+60 4 18 56 count 480 group 60 defect 5 codim 4 5 5 4
+60 4 19 43 count 192 group 12 defect 3 codim 0
+60 4 19 48 count 480 group 60 defect 4 codim 4
+60 4 20 24 count 480 group 60 defect 4 codim 4
+60 4 20 31 count 480 group 60 defect 9 codim 0
+60 4 20 34 count 480 group 60 defect 4 codim 4
+60 4 20 57 count 240 group 60 defect 5 codim 4 5 5 4
+60 4 21 24 count 480 group 60 defect 4 codim 4
+60 4 21 31 count 480 group 60 defect 4 codim 4
+60 4 21 34 count 480 group 60 defect 9 codim 0
+60 4 21 43 count 480 group 60 defect 4 codim 4
+60 4 21 48 count 240 group 60 defect 4 codim 4
+60 4 23 47 count 240 group 60 defect 11 codim 0
+60 4 24 33 count 240 group 60 defect 4 codim 4
+60 4 25 30 count 480 group 60 defect 4 codim 4
+60 4 31 58 count 240 group 60 defect 5 codim 4 5 5 4
+60 4 32 51 count 480 group 60 defect 5 codim 4 5 5 4
+60 4 33 45 count 240 group 60 defect 11 codim 0
+60 4 34 48 count 240 group 60 defect 4 codim 4
+60 4 36 57 count 480 group 60 defect 4 codim 4
+60 4 38 58 count 480 group 60 defect 4 codim 4
+60 4 41 45 count 240 group 60 defect 11 codim 0
+60 4 41 59 count 480 group 60 defect 6 codim 2 2 1
+60 4 42 47 count 240 group 60 defect 11 codim 0
+60 4 42 59 count 480 group 60 defect 6 codim 2 2 1
+60 4 45 53 count 480 group 60 defect 6 codim 2 2 1
+60 4 47 55 count 480 group 60 defect 6 codim 2 2 1
+60 4 53 55 count 240 group 60 defect 15 codim 0
+60 4 53 59 count 240 group 60 defect 11 codim 0
+60 4 55 59 count 240 group 60 defect 11 codim 0
+60 4 57 58 count 480 group 60 defect 9 codim 0
+60 8 13 36 count 240 group 60 defect 11 codim 0
+60 8 15 20 count 120 group 60 defect 11 codim 0
+60 8 15 57 count 480 group 60 defect 6 codim 2 2 1
+60 8 16 21 count 240 group 60 defect 11 codim 0
+60 8 16 46 count 240 group 60 defect 11 codim 0
+60 8 38 43 count 240 group 60 defect 15 codim 0
+60 8 38 55 count 240 group 60 defect 4 codim 4
+60 8 42 46 count 240 group 60 defect 15 codim 0
+60 8 42 48 count 240 group 60 defect 4 codim 4
+60 11 14 48 count 240 group 60 defect 11 codim 0
+60 11 15 23 count 120 group 60 defect 11 codim 0
+60 11 17 58 count 240 group 60 defect 11 codim 0
+60 11 36 44 count 240 group 60 defect 15 codim 0
+60 11 36 54 count 240 group 60 defect 4 codim 4
+60 11 43 45 count 240 group 60 defect 15 codim 0
+60 11 43 50 count 240 group 60 defect 4 codim 4
+60 13 30 43 count 32 group 12 defect 6 codim 0
+60 13 30 55 count 480 group 60 defect 4 codim 4
+60 13 31 42 count 480 group 60 defect 15 codim 0
+60 13 31 54 count 480 group 60 defect 4 codim 4
+60 13 32 54 count 480 group 60 defect 4 codim 4
+60 13 34 54 count 120 group 60 defect 19 codim 0
+60 15 25 46 count 480 group 60 defect 4 codim 4
+60 15 25 58 count 480 group 60 defect 4 codim 4
+60 triples 37820 singular 2866 configurations 57078 classes 166 restricted 41670 branches 106218 max 4 height 6630
+exit 0 first_order
+checking four_a4
+class 2 minors 6 terms 2376 initial 3 nodes 1144 spaces 4 dimension 2..4
+class 3 minors 12 terms 5568 initial 3 nodes 1184 spaces 5 dimension 2..4
+class 5 minors 3 terms 1323 initial 2 nodes 9053 spaces 6 dimension 3..3
+24 configurations 5918 outside 5694 classes 24 96 48 48 8
+60 configurations 57078 outside 56182 classes 96 384 192 192 32
+exit 0 four_a4
+OK 18 prior programs

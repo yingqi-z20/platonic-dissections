@@ -1,0 +1,220 @@
+
+-- families.py --check
+OK: family membership and comparison with the 2026-12-27 D/I table
+
+-- gold/check_d.py
+D: exact flag, 20 board projections, square and two pairs of auxiliary steps
+I: exact inner and outer charts, 20 board projections, square and two pairs of auxiliary steps
+digit root and label check (1, 6, 36) 8 72
+digit root and label check (1, 8, 64, 512) 16 1024
+digit root and label check (1, 10, 80, 640, 5120) 32 10240
+
+-- gold/check_start.py
+[1, 6, 36] [0, 2, 12] 16 moves, full rods
+[1, 8, 48] [0, 2, 16] 20 moves, full rods
+[1, 6, 36, 216] [0, 2, 12, 72] 64 moves, origin state
+[1, 8, 64, 512, 4096] [0, 2, 16, 128, 1024] 625 moves, origin state
+
+-- gold/check_edge.py
+binary prefix, extra slots, inverse phase [1] [0]
+binary prefix, extra slots, inverse phase [1, 6] [0, 2]
+binary prefix, extra slots, inverse phase [1, 6, 36] [0, 2, 12]
+binary prefix, extra slots, inverse phase [1, 8, 48] [0, 2, 16]
+binary prefix, extra slots, inverse phase [1, 10, 100] [0, 4, 40]
+binary prefix, extra slots, inverse phase [1, 6, 36, 216] [0, 2, 12, 72]
+binary prefix, extra slots, inverse phase [1, 8, 64, 512] [0, 2, 16, 128]
+binary prefix, extra slots, inverse phase [1, 12, 144, 1152] [0, 4, 24, 288]
+binary prefix, extra slots, inverse phase [1, 10, 100, 1000] [0, 4, 40, 400]
+moving the flat opening [1, 6] 16 different boundary masks
+moving the flat opening [1, 6, 36] 384 different boundary masks
+moving the flat opening [1, 8, 48] 608 different boundary masks
+
+-- gold/check_five.py
+five-column moves both ways, range -28 32
+five+binary [1, 26] [0, 6] first-point 42 columns, 66 side tiles
+five+binary [1, 26] [0, 6] inverse 42 columns, 264 side tiles
+five+binary [1, 60] [0, 14] first-point 50 columns, 170 side tiles
+five+binary [1, 60] [0, 14] inverse 50 columns, 680 side tiles
+five+binary [1, 6, 204] [0, 2, 48] first-point 198 columns, 834 side tiles
+five+binary [1, 6, 204] [0, 2, 48] inverse 198 columns, 3346 side tiles
+five+binary [1, 8, 208] [0, 2, 48] first-point 166 columns, 662 side tiles
+five+binary [1, 8, 208] [0, 2, 48] inverse 166 columns, 2658 side tiles
+
+-- gold/check_corner.py
+windows=11128 corner rows tested in 1536 cases, noncontiguous slot remainders=1040
+
+-- gold/check_golden_steps.py
+D 3 bits(P) 70 exact rounding intervals 22
+D 4 bits(P) 233 exact rounding intervals 86
+D 5 bits(P) 601 exact rounding intervals 342
+D 6 bits(P) 1468 exact rounding intervals 1366
+D 10 bits(P) 42656 all offset intervals bounded
+I 3 bits(P) 76 exact rounding intervals 22
+I 4 bits(P) 226 exact rounding intervals 86
+I 5 bits(P) 593 exact rounding intervals 342
+I 6 bits(P) 1459 exact rounding intervals 1366
+I 10 bits(P) 42114 all offset intervals bounded
+D5 1 bits(P) 27 exact rounding intervals 170
+D5 2 bits(P) 93 exact rounding intervals 678
+D5 3 bits(P) 254 exact rounding intervals 2710
+D5 4 bits(P) 653 exact rounding intervals 10838
+D5 10 bits(P) 96882 all offset intervals bounded
+
+-- proper/verify.py
+OK: 12 rotations, 254 signed odd profiles, 27 even profiles, all six axes, all three cyclic images
+rank count 457 [(1, 1), (2, 48), (3, 411), (4, 251), (5, 671), (6, 4806), (7, 359586)]
+large (numerators, denominator 1000000000000000000) small-rank 73532354428273270 other 70651354846253264 tail 545
+parameters for direct test 336 max 2349
+OK: all 336 direct residue checks matched, including the witnesses
+
+-- ../golden/check_all.py
+
+[verify.py]
+D: 20 vertices, 12 facets. Incidences, nonempty subsets, directional tests = (60, 140, 720)
+I: 12 vertices, 20 facets. Incidences, nonempty subsets, directional tests = (60, 372, 2880)
+All golden-coordinate checks passed.
+
+[check_paths.py]
+O initial cap: 19
+O pair: 63
+O punctured pair: 2268
+O row tip: 21
+O small: 243
+O terminal: 1701
+R initial cap: 79
+R pair: 27
+R punctured pair: 972
+R row tip: 31
+R small: 1365
+R terminal: 891
+All 7680 path checks passed.
+
+[check_bars.py]
+Six-dimensional determinants (D,I): -16 -16
+462 segment moves and 10 interface checks passed.
+
+[check_star80.py]
+Geometry and all star certificates passed.
+{'left': 1, 'middle': 1, 'right': 4, 'cap': 12, 'slab': 64, 'box': 144, 'punctured': 128} Total: 354 cases, 58009 stars.
+
+[check_star160.py]
+Groups, geometry and all additional star certificates passed.
+{'middle': 1, 'left': 4, 'right': 16, 'cap': 81, 'recipient': 53, 'donor': 19, 'slab': 256, 'punctured': 512} Total: 942 cases, 230170 ordinary stars.
+
+[check_d80.py]
+D80 groups, geometry and certificates passed.
+{'upper': 110, 'lower': 4, 'zcap': 347, 'top': 396, 'relay': 16, 'bottom': 128, 'turn': 1024, 'puncture': 816} Total: 2841 cases, 260761 ordinary stars.
+
+[check_proper.py]
+2-leaf stars: 66 direction sets, 90 proper copies.
+3-leaf stars: 220 direction sets, 80 proper copies.
+Odd arms: 22 external steps, 104 directed pairs. Connected, spanning.
+Even loop: labels, closure, sum step and 4 infinite-ray arrangements passed.
+Odd arms: 24 external steps, 120 directed pairs. Connected, spanning.
+Even loop: labels, closure, sum step and 4 infinite-ray arrangements passed.
+
+[check15.py]
+All labels for the square and straight bars passed.
+D projected roots: [[0, -1, 0], [0, 0, 1], [-1, 0, 0]] determinant: 1
+I projected roots: [[0, -1, 1], [0, 1, 0], [-1, 0, 0]] determinant: 1
+
+[check_d12.py]
+Wedge, vertices and volume passed.
+core M (8, 48, (4, 5, 10, 11), 8)
+core N (8, 48, (4, 5, 10, 11), 8)
+middle (8, 52, (0, 1, 2, 3), 8)
+upper (8, 52, (0, 1, 2, 3), 8)
+wing M (9, 62, (0, 2, 5, 11), 8)
+wing N (9, 62, (0, 1, 8, 9), 8)
+wing side (9, 66, (4, 5, 10, 11), 16)
+All even-cycle and straight-arm labels passed.
+
+[check_i12.py]
+30 tetrahedra, 435 separated pairs, sixfold octant volume Z(a=8640, b=8640)
+1 ([4, 5, 6, 7, 8, 9, 10, 11], 24, None, (4, 6))
+2 ([0, 1, 2, 3, 4, 5, 6, 7], 24, None, (0, 1))
+3 ([0, 1, 2, 3, 4, 5, 6, 7], 24, None, (0, 1))
+4 ([0, 1, 2, 3, 4, 5, 6, 7], 24, None, (0, 1))
+5 ([4, 5, 6, 7, 8, 9, 10, 11], 24, None, (4, 6))
+6 ([4, 5, 6, 7, 8, 9, 10, 11], 24, None, (4, 6))
+7 ([0, 1, 3, 4, 6, 7, 9, 11], 26, 5, (0, 1))
+8 ([1, 3, 4, 6, 7, 9, 10, 11], 26, 5, (4, 6))
+9 ([0, 1, 3, 4, 7, 9, 10, 11], 26, 2, (0, 1))
+10 ([0, 1, 3, 4, 7, 9, 10, 11], 26, 2, (0, 1))
+All charts, labels, lattices and auxiliary steps passed.
+
+[check_i32.py]
+Positive triples, signed direction sets, F labels and dual coordinates: 10 80
+117 finite templates, 13948 tripods, 55792 sites passed.
+
+[d32/check.py]
+signed slides: 4 templates, 96 tripods
+base: 113 templates, 4216 tripods, 0 signed ports
+upper: 448 templates, 83884 tripods, 3658 signed ports
+lower: 448 templates, 129978 tripods, 3536 signed ports
+transition: 1091 templates, 303086 tripods, 13873 signed ports
+double6: 138 templates, 50639 tripods, 1120 signed ports
+tricore: 593 templates, 304223 tripods, 19548 signed ports
+triarm4: 574 templates, 431196 tripods, 12221 signed ports
+minor: 62 templates, 7748 tripods, 196 signed ports
+arms: 626 templates, 312761 tripods, 5370 signed ports
+central interval pairs: 8139
+refit: 368 templates, 232272 tripods, 7014 signed ports
+elbow: 5095 templates, 2671817 tripods, 85301 signed ports
+gate: 25 templates, 4069 tripods, 351 signed ports
+low: 2323 templates, 2148120 tripods, 157752 signed ports
+pure: 3294 templates, 324624 tripods, 9231 signed ports
+end: 426 templates, 39072 tripods, 4935 signed ports
+all checks passed: 15628 templates, 7047801 tripods, 324106 signed ports
+
+[fourteen/check.py]
+Proper group, 12+2 placements, cone and integral directions passed.
+Seven-site library: 600 A, 214 E. Directly checked all 341880 group labels.
+pillar: 65 templates, 408 seven-site tiles, 2856 points.
+ico: 7 templates, 157 seven-site tiles, 1099 points.
+All 13 finite checking scripts passed.
+
+-- ../smallgold/check_all.py
+--- check6.py ---
+D6: 3 local tables and lattice identities verified.
+Cross, numbers of position-label pairs verified for k=1,...,7:
+[288, 960, 2016, 3456, 5280, 7488, 10080]
+--- check18.py ---
+rod         3 sites,  10 atoms,   180 images
+corner     63 sites, 210 atoms,  3780 images
+strip15    45 sites, 150 atoms,  2700 images
+strip16    48 sites, 160 atoms,  2880 images
+strip17    51 sites, 170 atoms,  3060 images
+cap+1     195 sites, 650 atoms, 11700 images
+cap-1     195 sites, 650 atoms, 11700 images
+D18 finite checks passed.
+--- check_i18.py ---
+rod         3 sites,  10 atoms,   180 images
+corner     63 sites, 210 atoms,  3780 images
+strip15    45 sites, 150 atoms,  2700 images
+strip16    48 sites, 160 atoms,  2880 images
+strip17    51 sites, 170 atoms,  3060 images
+cap+1     117 sites, 390 atoms,  7020 images
+cap-1     117 sites, 390 atoms,  7020 images
+I18 finite checks passed.
+--- check42.py ---
+I42 rod, elbow and cross checked: 168, 168, 2016 position-label pairs.
+I42 sweep states and prefix transfer congruences verified.
+I42 field constants and slopes verified.
+I42 central chart domains and auxiliary step verified.
+I42 outer faces, angle changes and neighboring sector verified.
+--- check_i6.py ---
+I(6n) multiplication and labels verified for n = 3, 5, 7, 9, 11, 15, 19.
+I(6n) central coordinates, inequalities and auxiliary direction verified.
+I(6n) outer half-spaces, sign choice, kink order and slopes verified.
+I(6n) apex shifts, apertures and passage windows verified.
+I(6n) prefix packing and outgoing intervals verified in 186 finite examples.
+--- check50.py ---
+D50: all rotation factorizations verified.
+D50: full coverage and Z-line separation of both 70-point rings verified.
+D50: remaining projective characters after bars and both rings: [454, 6, 0]
+D50: chamber, auxiliary direction, opening and corner constants verified.
+D50: 30600 exact opening formula examples passed.
+All listed finite checks passed.
+
+OK: the selected finite checks passed. The geometric proofs require review.

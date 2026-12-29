@@ -7,7 +7,10 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 GROUPS = {
-    "audit": ("audit/coordinates.py", "audit/oct_inverse.py", "audit/negative.py",
+    "new": ("research29/verify.py", "families29/verify.py --with-base",
+            "research29/main/vertices/check_examples.py", "research29/main/T7/compare.py",
+            "research29/index.py --check", "audit/external.py certificates/4454aa"),
+    "audit": ("audit/coordinates.py", "audit/ico.py", "audit/oct_inverse.py", "audit/negative.py",
               "audit/inverse_i14.py", "audit/golden.py", "audit/grid_norm.py",
               "audit/grid_labels.py"),
     "seven": ("audit/seven.py",),

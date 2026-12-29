@@ -1,0 +1,7 @@
+1 32 CacheInfo(hits=619, misses=763, maxsize=None, currsize=763)
+2 48 CacheInfo(hits=769, misses=1069, maxsize=None, currsize=1069)
+3 28 CacheInfo(hits=959, misses=1375, maxsize=None, currsize=1375)
+4 80 CacheInfo(hits=1060, misses=2064, maxsize=None, currsize=2064)
+5 24 CacheInfo(hits=1258, misses=2582, maxsize=None, currsize=2582)
+6 24 CacheInfo(hits=1288, misses=2732, maxsize=None, currsize=2732)
+7 0 CacheInfo(hits=1426, misses=3562, maxsize=None, currsize=3562)

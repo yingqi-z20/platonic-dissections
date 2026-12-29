@@ -1,0 +1,22 @@
+bins 3254 12 0 1
+refinements 26548
+prime 109630 37 6 6 0 0 0 0 0
+Traceback (most recent call last):
+  File "<work> line 90, in <module>
+    check(Path(path))
+    ~~~~~^^^^^^^^^^^^
+  File "<work> line 51, in check
+    execute("couple", "initial", "reduce", "modp.in", p)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work> line 20, in execute
+    q = run(
+        [str(tmp / exe), *map(str, args)],
+    ...<5 lines>...
+        stdin=open(tmp / src) if src else None,
+    )
+  File "<work> line 557, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work> line 1211, in communicate
+    stderr = self.stderr.read()
+KeyboardInterrupt

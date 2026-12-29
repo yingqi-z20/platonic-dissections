@@ -1,0 +1,50 @@
+7/5 283/200 326 194 520
+intervals 733 slack x10^6 floor 2734
+open intervals 102 configurations 14688 margin 1/500 PASS
+boxes 5511 open 0
+boxes 953 open 0
+totals basic=451676 count=466560 extra_layers=1752 last=172 skip=12960 PASS
+PASS
+PASS
+PASS 32
+PASS [39, 66, 2, 29] [40, 72, 4, 36]
+PASS
+PASS
+PASS
+PASS
+order boxes 59107 depth 43 open 0 rules 2328 92 18647 44 8443
+triad boxes 94091 depth 49 open 0 rules 3575 19 22906 68 4493 15967 18
+thirdray boxes 55117 depth 34 open 0 rules 1844 19 10980 86 325 14305
+forced boxes 145063 depth 46 open 0 rules 2561 20 40474 66 4608 150 10944 13709
+chart 0 boxes 2203
+chart 1 boxes 48981
+chart 2 boxes 23439
+chart 3 boxes 21857
+boxes 96480 depth 31 leaves 16948 18264 10279 2751 open 0
+chart 0 boxes 1905
+chart 1 boxes 49225
+chart 2 boxes 63311
+chart 3 boxes 22237
+boxes 136678 depth 26 leaves 23818 0 9595 25401 9527 open 0
+chart 0 boxes 917
+chart 1 boxes 24387
+chart 2 boxes 30835
+chart 3 boxes 11675
+boxes 67814 depth 38 leaves 17156 0 2952 13801 open 0
+chart 0 perm 1 orientation 367 position 9
+chart 0 perm 2 orientation 367 position 9
+chart 1 perm 1 orientation 20503 position 2245448
+chart 1 perm 2 orientation 9383 position 207774
+chart 2 perm 1 orientation 7601 position 586310
+chart 2 perm 2 orientation 3911 position 44601
+chart 3 perm 1 orientation 1353 position 3195
+chart 3 perm 2 orientation 1871 position 3408
+orientation 45356 depth 32 position 3090754 depth <=48 open 0
+orientation verdict 6378 4451 0 166 0 0 0 0 0 11687
+position cuts 40 17459 0 0 12128 12952 5219 6733 11027 28601 0 9822 101655 248290 0 618675 8851 380 25893 345830 2195 41421
+chart 0 boxes 6365
+chart 1 boxes 823
+chart 2 boxes 2707
+chart 3 boxes 2707
+boxes 12602 depth 28 cuts 2888 2595 820 open 0
+nodes 88770 dep31 cuts 35095 2993 6299

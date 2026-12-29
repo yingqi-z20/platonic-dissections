@@ -1,0 +1,7 @@
+2 5 0 0 Counter()
+3 11 0 0 Counter()
+4 94 12 3 Counter({(8, 4, 0): 3})
+6 427 48 12 Counter({(4, 2, 2): 8, (8, 0, 0): 4})
+8 5277 702 230 Counter({(2, 2, 2): 210, (4, 2, 0): 19, (3, 2, 1): 1})
+all residual incidence matrices have rank three and require all three sources
+seconds 1.58

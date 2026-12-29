@@ -1,0 +1,19 @@
+Tue Dec 29 14:44:03 UTC 2026
+22:44  2 users, load averages: 19.35 19.57 16.18
+3 files reformatted
+0 <work> A 18900 eig 39580 kept 9895 triple 0 0 0 0 cpu 0.053075
+0 <work> A 4224 eig 5760 kept 5760 triple 0 1440 0 0 cpu 0.065567
+0 <work> A 4224 eig 12306 kept 12306 triple 3400 0 1440 1232 cpu 0.079703
+<work> hop 10 keys 2558 tests 3813876 2362752 to 61 6342 cpu 0.561566
+<work> hop 5 keys 11028 tests 14749440 43263360 to 0 0 cpu 2.65188
+1 <work> A 49440 eig 129344 kept 32336 triple 0 0 0 0 cpu 0.106634
+1 <work> A 11904 eig 19984 kept 19984 triple 0 2752 0 0 cpu 0.135383
+1 <work> A 11904 eig 41854 kept 41854 triple 8888 0 2752 8880 cpu 0.168407
+<work> hop 6 keys 1448 tests 10375402 8035968 to 141 74664 cpu 1.96446
+<work> hop 5 keys 8394 tests 33898046 150099824 to 55 2681 cpu 9.13312
+2 <work> A 45396 eig 73928 kept 18482 triple 0 0 0 0 cpu 0.09977
+2 <work> A 11904 eig 0 kept 0 triple 0 0 0 0 cpu 0.118997
+2 <work> A 11904 eig 36964 kept 36964 triple 18482 0 0 0 cpu 0.159161
+<work> hop 6 keys 1326 tests 8560864 7097088 to 22 719 cpu 1.99655
+<work> hop 0 keys 0 tests 0 0 to 0 0 cpu 0.292776
+Tue Dec 29 14:44:42 UTC 2026

@@ -1,0 +1,9 @@
+transitive order 4: 4 order 3: 4
+half covers 56 all single parity
+input 12300 excluded ties 2038 remaining 10262
+four-groups [(('C4', 'C4'), 5236), (('C4', 'V4'), 288), (('V4', 'C4'), 448), (('V4', 'V4'), 4290)] dimensions [(1, 1302), (2, 5580), (3, 3380)]
+input 2195 excluded 773 intervals and endpoints 1977 max depth 2 max sites 17 RUP steps 2003 remaining 1422
+transitive order 4: 4 order 3: 4
+half covers 56 all single parity
+input 1422 excluded ties 347 remaining 1075
+four-groups [(('C4', 'C4'), 579), (('C4', 'V4'), 12), (('V4', 'C4'), 12), (('V4', 'V4'), 472)] dimensions [(1, 1075)]

@@ -1,0 +1,32 @@
+running double
+packs=216 contact-pairs=29 systems=356
+boxes=848062 depth=29 quick=221293 orbit=202854
+PASS
+running high
+packs=216 contacts=276 boxes=401196 depth=33
+20234 12060 34459 92381 41468 
+PASS
+running half
+boxes=104258 depth=31
+0 14225 22269 4351 11288 
+PASS
+5 -1 3 2933826 41
+boxes=2933826 depth=41
+46581 50519 443073 651657 275103 
+PASS
+running near
+boxes=136132 depth=27 polygon_depth=9
+tests=1904794 leaves=68075
+12737 392948 431928 590 4559
+PASS
+running wide
+boxes=412964 depth=40 leaves=206494
+tests=4939705 starts=1517163 splits=2151742
+1249702 740358 433346
+PASS
+running annulus
+boxes=890070 depth=20 leaves=445089
+tests=20681075 splits=9769244 inside=22 thin=816
+8378531 131250 1489707 18036 134923 5241 267619
+PASS
+PASS

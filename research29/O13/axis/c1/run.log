@@ -1,0 +1,12 @@
+positive gap cones 971 Counter({(7, 1): 367, (8, 1): 251, (9, 1): 135, (6, 1): 93, (6, 2): 79, (7, 2): 23, (5, 1): 14, (5, 2): 7, (4, 1): 2})
+possible digit labels Counter({(8, 1): 251, (9, 1): 135, (7, 2): 60, (5, 3): 8}) last digit Counter({(7, 2): 24, (5, 3): 8})
+coarse autocorrelation shapes 7
+geometry and residue pairs 66979
+weights before/after endpoint signs 1148 613
+special residue zero 9 patterns 8
+root order checks 604 Counter({'tested': 2366, 'divides': 567}) after angles Counter({(12, 13): 80, (12, 26): 80, (12, 39): 80, (12, 52): 80, (14, 78): 16, (12, 65): 16, (11, 39): 3}) patterns 17
+direction minors (patterns, supports, linear systems)
+8 480 22
+17 984 16
+O13 c=1, all heights with a singleton excluded
+seconds 45.3

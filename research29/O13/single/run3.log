@@ -1,0 +1,40 @@
+tables 31744 representatives 13184
+rank 3 Counter({3: 1749, 4: 26})
+sweep 1 120 100 1645 4359638
+sweep 2 117 260 1574 631685
+gate 2 242 310 remaining 1449 273397
+gate 3 139 610 remaining 648 42914
+branch 3 226 2200 32 45 remaining 85 3654
+branch 4 182 2700 66 126 remaining 41 832
+branch 3 207 1250 40 70 remaining 87 485
+branch 4 232 3000 48 110 remaining 34 118
+3122 cadical195 grid 3 21 21
+3122 cadical195 grid 4 21 0
+3122 glucose4 grid 3 21 21
+3122 glucose4 grid 4 21 0
+3124 cadical195 grid 3 10 10
+3124 cadical195 grid 4 10 0
+3124 glucose4 grid 3 10 10
+3124 glucose4 grid 4 10 0
+3152 cadical195 grid 3 1 0
+3152 glucose4 grid 3 1 0
+4448 cadical195 grid 3 7 0
+4448 glucose4 grid 3 7 0
+7352 cadical195 grid 3 4 0
+7352 glucose4 grid 3 4 0
+branch 5 174 10700 66 200 remaining 5 24
+4448 cadical195 grid 3 7 0
+4448 glucose4 grid 3 7 0
+4448 cadical195 grid 3 7 0
+4448 glucose4 grid 3 7 0
+branch 5 238 6200 32 100 remaining 2 9
+7363 cadical195 grid 3 8 2
+7363 cadical195 grid 4 8 0
+7363 glucose4 grid 3 8 2
+7363 glucose4 grid 4 8 0
+branch 6 254 13500 36 100 remaining 1 1
+branch 6 254 13500 36 100 remaining 0 0
+side 415 17692 cadical195 False
+side 415 17692 glucose4 False
+O13 6+4+3 single-source rank-three cones OK
+seconds 611.95

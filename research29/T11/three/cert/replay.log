@@ -1,0 +1,30 @@
+orders 443 h 2 shapes 71
+shape 71 sec 0.116746 counts 35784 19938 19452 14604 1097 10 0 0
+tmp/three/443_2.list configurations 0 RUP steps 0 verified
+orders 632 h 2 shapes 112
+shape 112 sec 0.049834 counts 56448 9228 3342 654 244 31 29 29
+tmp/three/632_2.list configurations 29 RUP steps 265 verified
+orders 443 h 3 shapes 71
+shape 71 sec 0.500052 counts 184032 88112 86816 70484 17754 1266 68 40 8
+tmp/three/443_3.list configurations 8 RUP steps 24 verified
+orders 632 h 3 shapes 112
+shape 112 sec 0.248208 counts 290304 24608 8912 1836 1167 567 111 89 85
+tmp/three/632_3.list configurations 85 RUP steps 746 verified
+orders 443 h 4 shapes 71
+shape 71 sec 2.2027 counts 544428 238979 236954 207842 91579 18909 2535 198 181 155
+tmp/three/443_4.list configurations 155 RUP steps 1006 verified
+orders 632 h 4 shapes 112
+shape 112 sec 0.627448 counts 858816 38450 13927 2938 2087 1626 816 173 157 147
+tmp/three/632_4.list configurations 147 RUP steps 1030 verified
+orders 443 h 5 shapes 71
+shape 71 sec 8.04354 counts 1436472 616988 612776 552020 336721 103126 27402 4333 249 166 164
+tmp/three/443_5.list configurations 164 RUP steps 810 verified
+orders 632 h 5 shapes 112
+shape 112 sec 2.80103 counts 2265984 79976 28964 6120 5025 3898 2896 1670 400 365 324
+tmp/three/632_5.list configurations 324 RUP steps 2600 verified
+orders 443 h 6 shapes 71
+shape 71 sec 14.9637 counts 2838864 1175870 1171172 1080344 747251 350890 92375 5927 502 357 127
+tmp/three/443_6.list configurations 127 RUP steps 889 verified
+orders 632 h 6 shapes 112
+shape 112 sec 4.65995 counts 4478208 89204 32306 7014 5649 4939 4072 1554 486 452 407
+tmp/three/632_6.list configurations 407 RUP steps 3447 verified

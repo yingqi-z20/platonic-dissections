@@ -1,0 +1,28 @@
+d 3 central 1 counts 597924 597920 25841 24240 24213 0 0 0 0 0 0 0
+step 1000 keep 2 budget 2
+step 2000 keep 12 budget 12
+step 3000 keep 22 budget 22
+step 4000 keep 42 budget 42
+step 5000 keep 51 budget 51
+step 6000 keep 63 budget 63
+step 7000 keep 63 budget 63
+step 8000 keep 68 budget 67
+step 9000 keep 78 budget 76
+step 10000 keep 113 budget 111
+step 11000 keep 170 budget 166
+step 12000 keep 173 budget 169
+step 13000 keep 178 budget 174
+step 14000 keep 198 budget 194
+step 15000 keep 204 budget 200
+step 16000 keep 218 budget 214
+step 17000 keep 235 budget 231
+step 18000 keep 236 budget 232
+step 19000 keep 236 budget 232
+step 20000 keep 236 budget 232
+step 21000 keep 237 budget 233
+step 22000 keep 242 budget 238
+step 23000 keep 245 budget 241
+step 24000 keep 261 budget 257
+24213 tested 263 kept 259 budget full 2392286 rank 4 nodes 24213 570460 3359296 13387435 24547274 18671495 4590627 781111 200202 110260 2392601 0
+263 tested 0 kept 0 budget full 0 rank 0 nodes 263 6147 86739 824144 4463428 10056709 12630467 5099772 861762 91164 21181 0
+d=3 verified

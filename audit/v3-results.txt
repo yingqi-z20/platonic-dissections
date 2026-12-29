@@ -1,0 +1,191 @@
+v0.3.0 · Selected lines from verification runs. Scope and commands: v3.md and ../REPRODUCE.md.
+
+[pubverify]
+>>> index research29/index.py --check
+>>> T8 research29/main/T8/verify.py
+PASS T8   N=8   seeds=1   bands=3   flags/seed=1032   graph=2472   convex parts/copy=6192
+PASS connected   cells=6192   denominator=14400   6 * volume * copies=1024
+PASS motions and all 3D coordinates
+>>> T16 research29/main/T16/verify.py
+PASS. Representatives 19114880 sites. Full layers 131072320 sites, 32768080 stars, 3145735680 ordered cells.
+>>> T16 research29/main/T16/check_connected.py
+PASS. Checked 95574400 sites. Connected bases 119354077. Max additional edges per phase 1010978.
+>>> D14 research29/D14/verify_all.py
+>>> check_d14.py
+New certificates verified: 34905 records, 683279 tiles, 4782953 sites.
+>>> check_phases.py
+>>> check28.py
+>>> ../../golden/fourteen/check.py
+>>> ico/verify.py
+I14: 5910 convex hulls, 15905 distinct generating points, 14 proper + 0 reversing, 82740 cells matched exactly.
+I28: 5910 convex hulls, 14706 distinct generating points, 14 proper + 14 reversing, 165480 cells matched exactly.
+>>> check140.py
+>>> multiples/check_local.py
+>>> replay_boards.py 32
+>>> I50 research29/main/I50/verify_all.py
+I50: 30 + 20 rotations, 210 packet types, 42 + 42 lattice templates, 3 external pairs. Labels, coordinates and 7-color separation verified.
+I50: 13,920 layer templates, 38 strip, rectangle and box covers, 1,082,374 individual packets verified.
+I50: length 3, 13321 cases, 22084444 packets, 119394 outgoing sites.
+I50: length 5, 24795 cases, 67409533 packets, 371840 outgoing sites.
+I50: finite checks passed.
+>>> D100 smallgold/check50.py
+>>> D100 research29/main/bars/check_D100.py
+D100: 50 proper and 50 reversing placements. 60 rod labelings and two 70-point rings: 52800 labels passed.
+>>> I100 research29/main/bars/check_I100.py
+PASS 9 programs. Review the geometric arguments separately.
+OK: family membership and comparison with the 2026-12-27 D/I table
+OK: 12 rotations, 254 signed odd profiles, 27 even profiles, all six axes, all three cyclic images
+rank count 457 [(1, 1), (2, 48), (3, 411), (4, 251), (5, 671), (6, 4806), (7, 359586)]
+parameters for direct test 336 max 2349
+OK: all 336 direct residue checks matched, including the witnesses
+All listed finite checks passed.
+OK: the selected finite checks passed. The geometric proofs require review.
+
+[coord]
+PASS T8: 8/8 proper, 6192 cells, 6191 positive-area joins, 396288 oriented triangles, zero boundary difference.
+PASS T16: 8/16 proper, 3096 cells, 3095 positive-area joins, 396288 oriented triangles, zero boundary difference.
+PASS T15: 15/15 proper, 816 cells, 815 positive-area joins, 97920 oriented triangles, zero boundary difference.
+PASS O96: 96/96 proper, 420 cells, 419 positive-area joins, 322560 oriented triangles, zero boundary difference.
+
+[ico]
+PASS 120 flags, 20 dual vertices, 3 proper + 3 reversing maps to each vertex
+PASS I14: 15905 points, 14/14 proper, 82740 unique preimages
+PASS I28: 14706 points, 14/28 proper, 165480 unique preimages
+
+[neg]
+REJECTED translation changed in T16
+REJECTED translation changed in T8
+PASS 120 flags, 20 dual vertices, 3 proper + 3 reversing maps to each vertex
+REJECTED translation changed in I14
+REJECTED translation changed in I28
+REJECTED one changed ternary digit in O27
+REJECTED one changed ternary digit in O51
+
+[sections]
+PASS 3456 T8 plane sections, maximum relative error 2.886579864025407e-15
+PASS 3456 T16 plane sections, maximum relative error 2.4424906541753444e-15
+
+[mil]
+PASS k <= 120 {'T': 48, 'C': 120, 'O': 54, 'D': 40, 'I': 40} 302
+PASS D through 1000000: 25 dyadic + [14, 28, 100, 140] = 29
+PASS I through 1000000: 12 dyadic + [28, 50, 100] = 15
+
+[external]
+PASS T16   N=4       62 x 16 =     992 atoms    layers 30/26/6
+T16 rows 62 flags 66 face components 14 proper 8 reversing 8
+PASS T48   N=4       17 x 48 =     816 atoms    layers 10/5/2
+T48 rows 17 flags 22 face components 8 proper 24 reversing 24
+PASS O32   N=2       15 x 32 =     480 atoms    layers 0/9/6
+O32 rows 15 flags 15 face components 7 proper 16 reversing 16
+PASS O96   N=2        5 x 96 =     480 atoms    layers 0/3/2
+O96 rows 5 flags 5 face components 4 proper 48 reversing 48
+
+[extras]
+PASS T24 n=4, d=[0, 0, 12, 12], proper=24, reverse=0, covered=816
+PASS T28 n=14, d=[0, 0, 4, 24], proper=16, reverse=12, covered=33096
+PASS T36 n=9, d=[0, 12, 12, 12], proper=36, reverse=0, covered=8856
+PASS T48 n=4, d=[0, 0, 24, 24], proper=24, reverse=24, covered=816
+PASS T60 n=5, d=[0, 12, 24, 24], proper=36, reverse=24, covered=1560
+PASS T72 n=9, d=[0, 24, 24, 24], proper=36, reverse=36, covered=8856
+PASS T8 n=8, d=[0, 0, 4, 4], proper=8, reverse=0, covered=6240
+total 5 20964 {2: 11230, 4: 5392, 8: 2424, 16: 1158, 32: 612, 64: 148}
+total 7 41098 {2: 21082, 4: 11314, 8: 5622, 16: 1896, 32: 748, 64: 436}
+OK through length 512
+PASS: no independent graph with seven or fourteen sites
+PASS: threefold excluded, fivefold requires one pole and its opposite ring
+PASS: full rectangular boxes and one optional transfer per face
+PASS: seven consecutive horizontal planes activated for all intervals
+
+[t7]
+total 24 configurations 5918 pairs 66 axial 36 A4 152 branches 7248 leaves 62319 depth 13 cheap 1426004 minors 54222 unresolved 0
+total 60 configurations 57078 pairs 270 axial 108 A4 608 branches 105232 leaves 548277 depth 13 cheap 5575639 minors 121067 unresolved 0
+OK 3+1: 62996 configurations, 40 shards
+
+[t5]
+coarse constants OK
+SHA-256 OK, 136 remote, 8 additional, 5 local matches
+records/replay.log records 13 matched [0, 108, 112, 114, 115, 116, 117, 120, 122, 133, 135, 138, 140]
+half: configurations 144 boxes 31498256 LP 29323161 depth 10 open 0
+PASS
+
+[tb]
+layer 1 vertex 0 radius 27 new 179558 fail 0 uncovered 26533639 blank 992376 partial 164279
+layer 1 vertex 1 radius 28 new 179558 fail 0 uncovered 26527160 blank 994154 partial 163654
+layer 1 vertex 2 radius 28 new 179057 fail 0 uncovered 26530911 blank 994308 partial 163657
+layer 1 vertex 3 radius 28 new 179240 fail 0 uncovered 26531648 blank 992395 partial 164258
+layer 2 vertex 0 radius 27 new 179558 fail 0 uncovered 26533639 blank 992376 partial 164279
+layer 2 vertex 1 radius 28 new 179577 fail 0 uncovered 26526027 blank 994058 partial 163778
+layer 2 vertex 2 radius 28 new 179075 fail 0 uncovered 26530966 blank 994287 partial 163713
+layer 2 vertex 3 radius 30 new 179250 fail 0 uncovered 26533067 blank 992505 partial 164122
+layer 3 vertex 0 radius 28 new 179501 fail 0 uncovered 26531670 blank 992409 partial 164058
+layer 3 vertex 1 radius 30 new 179573 fail 0 uncovered 26530647 blank 994107 partial 163912
+layer 3 vertex 2 radius 30 new 179053 fail 0 uncovered 26531967 blank 994370 partial 163763
+layer 3 vertex 3 radius 28 new 179240 fail 0 uncovered 26531648 blank 992395 partial 164258
+layer 1 uncovered 106123358
+layer 2 uncovered 106123699
+layer 3 uncovered 106125932
+uncovered volume fraction 636744086 / (24 n^3)
+layer 1 uncovered 297209
+layer 2 uncovered 297000
+layer 3 uncovered 298056
+uncovered volume fraction 1783265 / (24 n^3)
+layer 1 uncovered 70818
+layer 2 uncovered 74272
+layer 3 uncovered 73095
+uncovered volume fraction 441001 / (24 n^3)
+layer 41 cover 2 bound 1 targets 317856 source weight 57792 multiplicity [(1, 57792)]
+components 8 largest 57708 odd cycle [19444, 14239, 5, 0, 11077, 16874, 25158]
+layer 41 cover 3 bound 2 targets 317856 source weight 86688 multiplicity [(1, 64440), (2, 11124)]
+layer 42 cover 2 bound 1 targets 340560 source weight 61920 multiplicity [(1, 61920)]
+components 5 largest 61872 odd cycle [3, 2, 11598, 0, 11599, 17733, 11745]
+layer 42 cover 3 bound 2 targets 340560 source weight 92880 multiplicity [(1, 69622), (2, 11629)]
+layer 43 cover 2 bound 1 targets 364320 source weight 66240 multiplicity [(1, 66240)]
+components 7 largest 66168 odd cycle [15603, 5, 0, 12134, 21282]
+layer 43 cover 3 bound 2 targets 364320 source weight 99360 multiplicity [(1, 75246), (2, 12057)]
+
+[o13a]
+z3 5.5.0
+UNSAT 1359 0 0 97 0.66
+UNSAT 1391 0 1 417 3.89
+UNSAT 1359 0 2 166 4.94
+UNSAT 1391 0 3 75 5.53
+UNSAT 1391 0 4 333 8.14
+UNSAT 1407 0 5 172 8.91
+UNSAT 1359 0 6 46 9.21
+UNSAT 527 0 7 342 12.06
+UNSAT 1359 0 8 69 12.34
+UNSAT 1359 0 9 289 14.46
+UNSAT 1359 0 10 102 14.98
+UNSAT 1359 0 11 421 18.42
+UNSAT 1359 0 12 110 19.32
+UNSAT 527 1 0 699 36.83
+complete targets 3338
+
+[o13b]
+z3 5.5.0
+UNSAT 1359 0 0 97 4.61
+UNSAT 1391 0 1 417 23.62
+UNSAT 1359 0 2 166 34.59
+UNSAT 1391 0 3 75 39.49
+UNSAT 1391 0 4 333 61.1
+UNSAT 1407 0 5 172 72.03
+UNSAT 1359 0 6 46 74.63
+UNSAT 527 0 7 342 101.25
+UNSAT 1359 0 8 69 106.19
+UNSAT 1359 0 9 289 128.81
+UNSAT 1359 0 10 102 137.73
+UNSAT 1359 0 11 421 173.41
+UNSAT 1359 0 12 110 181.81
+UNSAT 527 1 0 699 288.58
+complete slots 3338
+
+[cert13]
+line2-2_0 55 cadical195 160 UNSAT
+line2-2_0 55 glucose4 160 UNSAT
+line2-2_1 244 cadical195 256 UNSAT
+line2-2_1 244 glucose4 256 UNSAT
+line2-2_2 151 cadical195 64 UNSAT
+line2-2_2 151 glucose4 64 UNSAT
+O13 8+3+2 cosets OK
+O13 total, exact walk, square 20933584 36842 0
+all post-translation checks passed

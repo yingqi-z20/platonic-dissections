@@ -1,0 +1,42 @@
+# Preserve raw archived witnesses and files identified by a SHA-256 in the replay logs.
+*.z binary
+*.gz binary
+tetra7/first_order.hpp -text whitespace=-blank-at-eof
+tetra7/four_a4.hpp -text whitespace=-blank-at-eof
+tetra7/pair_lp.hpp -text whitespace=-blank-at-eof
+research29/D14/multiples/search/axes_sign.ks -text whitespace=-blank-at-eol
+research29/D14/multiples/search/root.ks -text whitespace=-blank-at-eol
+research29/D14/multiples/search/twisted.ks -text whitespace=-blank-at-eol
+research29/O13/a4/all.log -text whitespace=-blank-at-eol
+research29/O13/a4/face.log -text whitespace=-blank-at-eol
+research29/O13/a4/run.log -text whitespace=-blank-at-eol
+research29/O13/a4/tr4.log -text whitespace=-blank-at-eol
+research29/O13/a4/vertex.log -text whitespace=-blank-at-eol
+research29/O13/axis/c2/check.log -text whitespace=-blank-at-eol
+research29/O13/axis/ideal.log -text whitespace=-blank-at-eol
+research29/O13/mixed48/stat.log -text whitespace=-blank-at-eol
+research29/O13/single/deep.log -text whitespace=-blank-at-eol
+research29/O13/single/light.log -text whitespace=-blank-at-eol
+research29/O13/single/sniff.log -text whitespace=-blank-at-eol
+research29/O13/single/t4.log -text whitespace=-blank-at-eol
+research29/O13/single/top.log -text whitespace=-blank-at-eol
+research29/O13/single/watch.log -text whitespace=-blank-at-eol
+research29/O13/subsets/verify48.log -text whitespace=-blank-at-eol
+research29/T11/center/cert/negUnit3_69.dat -text whitespace=-blank-at-eol
+research29/T11/phase11/cert/e34_12_180.sol -text whitespace=-blank-at-eof
+research29/T11/small/cert/cover-case.txt -text whitespace=-blank-at-eol
+research29/T11/three/cert/h3.list -text whitespace=-blank-at-eol
+research29/T11/three/cert/h4.list -text whitespace=-blank-at-eol
+research29/T11/three/cert/h5.list -text whitespace=-blank-at-eol
+research29/T5/records/fraction-replay.log -text whitespace=-blank-at-eol
+research29/T5/records/fraction/edge-large.log -text whitespace=-blank-at-eol
+research29/T5/records/fraction/half.log -text whitespace=-blank-at-eol
+research29/T5/records/fraction/high.log -text whitespace=-blank-at-eol
+research29/T5/rotbox.hpp -text whitespace=-blank-at-eof
+research29/main/T7/compare.py -text whitespace=-blank-at-eof
+research29/main/T7/launch.py -text whitespace=-blank-at-eof
+research29/main/T7/prepare.py -text whitespace=-blank-at-eof
+research29/main/T7/prior.log -text whitespace=-blank-at-eol
+research29/main/T7/prior.py -text whitespace=-blank-at-eof
+research29/main/T7/shard.cpp -text whitespace=-blank-at-eof
+research29/main/T7/verify.py -text whitespace=-blank-at-eof

@@ -1,0 +1,11 @@
+interior: 24 edges, flux [0, 0, 0, 0]
+wall 0: width 36, cut 42+42, matched 822
+wall 1: width 28, cut 42+42, matched 630
+wall 2: width 28, cut 42+42, matched 630
+wall 3: width 36, cut 42+42, matched 822
+edge 01 box 76x68x11: B 15540 of 56848, cut 5855+6251, verified 118069 arcs
+edge 02 box 76x68x11: B 15479 of 56848, cut 6001+5726, verified 118106 arcs
+edge 03 box 99x99x11: B 29426 of 107811, cut 8168+8421, verified 226987 arcs
+edge 12 box 35x35x11: B 3696 of 13475, cut 2786+3017, verified 26551 arcs
+edge 13 box 68x76x11: B 15504 of 56848, cut 5929+5929, verified 118103 arcs
+edge 23 box 68x76x11: B 15541 of 56848, cut 5837+6244, verified 118084 arcs

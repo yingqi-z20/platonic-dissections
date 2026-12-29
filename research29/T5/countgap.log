@@ -1,0 +1,10 @@
+r=2 representatives=1992 cyclic=[]
+r=2 max-height=30 later=0 maxsteps=0
+checked=1992 branches=8628 cycles=2895962 cuts=280356 faces=41345 lattice=0 conflicts=1065741
+max-depth=23 max-denominator=5856
+lattice certificates=24 rows=1106
+r=3 representatives=2616 cyclic=[885, 894, 912, 915, 2597, 2614]
+r=3 max-height=29 later=18 maxsteps=4
+checked=2610 branches=9108 cycles=6991346 cuts=401124 faces=75655 lattice=32 conflicts=2736383
+max-depth=31 max-denominator=4836
+PASS

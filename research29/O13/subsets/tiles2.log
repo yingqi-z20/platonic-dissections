@@ -1,0 +1,25 @@
+k 3 tiles 24 notcoset 0 trans 0 families 15
+maximal 4 hard 0
+k 4 tiles 225 notcoset 9 trans 0 families 50
+maximal 16 hard 9
+  rank=1 fixed=1 tr=0 diff=16 count=6
+  rank=2 fixed=1 tr=0 diff=17 count=3
+k 6 tiles 834 notcoset 464 trans 176 families 67
+maximal 11 hard 7
+  rank=0 fixed=2 tr=0 diff=5 count=96
+  rank=0 fixed=4 tr=0 diff=3 count=192
+  rank=1 fixed=1 tr=1 diff=6 count=12
+  rank=1 fixed=2 tr=1 diff=5 count=132
+  rank=1 fixed=2 tr=1 diff=13 count=12
+  rank=2 fixed=1 tr=1 diff=6 count=12
+  rank=2 fixed=1 tr=1 diff=14 count=8
+k 8 tiles 1089 notcoset 0 trans 0 families 22
+maximal 1 hard 0
+k 12 tiles 1200 notcoset 540 trans 0 families 39
+maximal 7 hard 6
+  rank=1 fixed=1 tr=0 diff=2 count=12
+  rank=1 fixed=2 tr=0 diff=1 count=472
+  rank=2 fixed=1 tr=0 diff=2 count=36
+  rank=2 fixed=1 tr=0 diff=4 count=4
+  rank=3 fixed=1 tr=0 diff=2 count=12
+  rank=3 fixed=1 tr=0 diff=4 count=4

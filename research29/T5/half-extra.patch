@@ -1,0 +1,107 @@
+--- half.cpp
++++ half-extra.cpp
+@@ -94,6 +94,16 @@
+         E={m,0,0,0};tip={aa+w,w,bb+c,c};B=E+A(1)*U;C=go(B,P);
+         n=0;
+         add(A(S(1).half())-e);add(m-A(S0));
++        Z prodlo=(a[1].v*a[2].v*a[3].v).l;
++        if(prodlo>0){
++            Z l=0,h=N+N/2+2;
++            while(h-l>1){
++                Z q=(l+h)/2;
++                if(W(q)*q*q*prodlo<=W(10)*N*N*N*N)l=q;
++                else h=q;
++            }
++            add(A(S(h,I(h,h),0))-m);
++        }
+         add(A(0,1)-A(S(alpha.l,I(alpha.l,alpha.l),0)));
+         add(A(S(alpha.h,I(alpha.h,alpha.h),0))-A(0,1));
+         for(int i:{1,2,3}){
+@@ -180,6 +190,19 @@
+         }
+         n=mark;return false;
+     }
++    void hitShort(int i){
++        // D may meet the segment of length eta from E_i toward E_{i^1}.
++        // It then meets the corresponding segment at the other end.
++        V tail{};tail[i]=m;
++        V z=f(tail); V direction{};direction[i]=-1;direction[i^1]=1;
++        A vv[4],sum=0;
++        for(int k=1;k<=3;k++){vv[k]=prod(direction,R[k]);sum=sum+vv[k];}
++        for(int k=1;k<=3;k++){
++            A coeff=vv[k]-S(1).half().half()*sum;
++            Z up=max(Z(0),coeff.x.v.h+(coeff.w*alpha).h);
++            add(z[k]+S(up,I(up,up),0)*e);
++        }
++    }
+     bool mirror(int i,int trg){
+         int mark=n;A delta=B[0]-B[i];
+         for(int sign:{1,-1}){
+@@ -189,7 +212,14 @@
+                 A length=(l==j||(l==1&&i!=1)?S(1).half()*e:e);
+                 add(S(sign)*(delta+(H[l][0]-H[l][i])*length));
+             }
+-            if(ok()&&(trg>=0?mirror(trg,-1):orbitB())){n=mark;return true;}
++            if(!ok()) continue;
++            if(i==1){
++                int prev=n;
++                add(S(sign)*(delta+(H[j][0]-H[j][1])*e));
++                if(ok()&&(trg>=0?mirror(trg,-1):orbitB())){n=mark;return true;}
++                n=prev;hitShort(2);hitShort(3);
++                if(ok()&&(trg>=0?mirror(trg,-1):orbitB())){n=mark;return true;}
++            }else if(orbitB()){n=mark;return true;}
+         }
+         n=mark;return false;
+     }
+@@ -226,11 +256,41 @@
+         }
+         n=mark;return false;
+     }
++    bool face(){
++        // Probe the center of the face opposite E3 using tripled coordinates.
++        int mark=n;
++        V y{m,m,m,0}; // 3 times the probe (1,1,1,0)*m/3
++        V z0;
++        for(int i:id)z0[i]=S(3)*B[i];
++        V t=tip;for(auto&k:t)k=S(3)*k;
++        for(int i=0;i<5;i++){
++            n=mark;
++            if(i<4){
++                V x=i<2?go(y,i?p:id):rev(go(y,i==2?ps:id),P);
++                V z=z0,u=t;
++                for(int l:{1,2,3}){
++                    z=z+x[l]*H[l];u=u+applyR(x[l],R[l]);
++                }
++                pos(z);pos(u);
++            }else{
++                for(Perm perm:{id,ps}){
++                    V x=go(y,perm)-t;
++                    A sum=0;V d;
++                    for(int k:{1,2,3}){d[k]=prod(x,R[k]);sum=sum+d[k];}
++                    A shift=-S(1).half().half()*sum;
++                    for(int k:{1,2,3})add(d[k]+shift);
++                    add(S(3)*m+shift);
++                }
++            }
++            if(ok()){n=mark;return true;}
++        }
++        n=mark;return false;
++    }
+     int test(){
+         if(!ok())return 2;
+         inM(go(tip,s),0);
+         if(!ok())return 3;
+-        if(!cross())return 5;
++        if(!cross()||!face())return 5;
+         int mark=n;
+         for(int i:{0,1}){
+             n=mark;
+@@ -242,7 +302,7 @@
+     }
+ };
+ Half job;
+-int depth_limit=10,deepest=0;
++int depth_limit=12,deepest=0;
+ long long cnt[16],visited,quota=8000000;
+ int num,chart;
+ int vf,kf,nmax,pi;

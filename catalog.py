@@ -49,25 +49,35 @@ def collect():
                         (11, "十一", "11"), (15, "十五", "15star"), (21, "二十一", "21")]:
         add(f"O{k}", int(k in [5, 7, 21]), k in [5, 11], f"octa5/正八面体{zh}等分.md",
             f"octa5/octa{data}.json", "奇数构造")
+    for key in ("T16", "T48", "O32", "O96"):
+        add(key, 0, False, "certificates/4454aa/README.md",
+            f"certificates/4454aa/{key}.json", "4454aa 的小型证书")
+    add("T8", 3, True, "research29/main/T8/README.md", "research29/main/T8/coordinates.json", "保向坐标")
+    add("T16", 3, True, "research29/main/T16/connected.md", "research29/main/T16/数据.md", "五套匹配表")
+    for k in (14, 28):
+        add(f"I{k}", 0, k == 14, "research29/D14/ico/README.md", f"research29/D14/ico/I{k}.json.z", "黄金比坐标")
+    for k in (8, 24, 28, 36, 48, 60, 72):
+        add(f"T{k}", 0, k in (8, 24, 36), "research29/main/vertices/even.md",
+            f"research29/main/vertices/examples/T{k}.json", "顶点平移")
     return {k: sorted(entries[k], key=lambda x: (x["topology"], x["proper"]), reverse=True)
-            for k in sorted(entries, key=lambda k: ("TO".index(k[0]), int(k[1:])))}
+            for k in sorted(entries, key=lambda k: ("TOI".index(k[0]), int(k[1:])))}
 
 
 def build():
     entries = collect()
-    assert len(entries) == 43 and sum(k.startswith("T") for k in entries) == 16
+    assert len(entries) == 48 and sum(k.startswith("T") for k in entries) == 19
     levels = [sum(v[0]["topology"] == n for v in entries.values()) for n in range(4)]
     total = sum(map(len, entries.values()))
-    assert total == 83 and levels == [8, 5, 8, 22]
-    assert sum(v[0]["topology"] == 3 and v[0]["proper"] for v in entries.values()) == 21
-    lines = ["# 可完整重建的 43 种等分", "",
+    assert total == 98 and levels == [12, 5, 8, 23]
+    assert sum(v[0]["topology"] == 3 and v[0]["proper"] for v in entries.values()) == 23
+    lines = ["# 可完整重建的 48 种等分", "",
              f"索引列出 {total} 条构造记录。按每行选用的有限构造分类，{levels[3]} 种内部路径连通，"
              f"{levels[2]} 种删去任意一维零测集仍路径连通，{levels[1]} 种保证闭集路径连通，"
              f"{levels[0]} 种未要求连通。这是对表中构造的分类，同一份数仍可能有更强的构造。", "",
-             "按母体与份数去重。22 种内部路径连通的有限构造中，21 种可保向，另 1 种是允许镜像的 T16。每行展示一套构造能同时保证的连通性与取向，末列也列出同一份数下的其他数据。"
+             "包括 [4454aa 的四张表](certificates/4454aa/README.md)，按母体与份数去重。23 种内部路径连通的有限构造均有保向方案，T16 同时保留前版的镜像实例。每行展示一套构造能同时保证的连通性与取向，末列也列出同一份数下的其他数据。"
              "这些保证适用于按证明完成分带等步骤后的原型。表中的“允许反向”仅描述所选构造。"
              "用到的零测度指一维豪斯多夫测度。", "",
-             "这张表只计有完整有限数据的两种母体。无穷族、其他母体及限制性证明见[研究目录](README.md)。"
+             "这张表只计有完整有限数据的三种母体。无穷族、其他母体及限制性证明见[研究目录](README.md)。"
              "复核方法见[复现指南](REPRODUCE.md)。", "",
              "| 母体 | 份数 | 连通性 | 取向 | 对应说明 | 该份数的全部索引数据 |",
              "|---|---:|---|---|---|---|"]
@@ -98,4 +108,4 @@ if __name__ == "__main__":
                 sys.exit("Run python3 -B catalog.py to rebuild " + rel)
         else:
             path.write_text(contents, encoding="utf-8")
-    print("PASS catalog: T=16 O=27 distinct (solid, count) pairs")
+    print("PASS catalog: T=19 O=27 I=2 distinct (solid, count) pairs")

@@ -1,0 +1,28 @@
+a 13 59904
+  d=1, cut=100, nodes=50 7 9036
+  d=2, cut=120, nodes=35 4 3879
+  subdivision 32 48067
+  d=1, cut=100, nodes=50 12 4336
+  d=2, cut=120, nodes=55 2 240
+  subdivision 18 2160
+  d=1, cut=100, nodes=50 0 0
+  d=2, cut=135, nodes=60 0 0
+o 149 686592
+  d=1, cut=100, nodes=50 45 30317
+  d=2, cut=120, nodes=35 11 215
+  subdivision 33 645
+  d=1, cut=100, nodes=50 18 393
+  d=2, cut=120, nodes=55 0 0
+e 4 277248
+  d=1, cut=100, nodes=50 2 32
+  d=2, cut=120, nodes=35 0 0
+edge 9 623808
+  d=1, cut=100, nodes=48 5 4224
+  d=2, cut=105, nodes=44 3 2432
+  d=3, cut=125, nodes=58 1 256
+  subdivision 3 768
+  d=3, cut=132, nodes=100 3 768
+  d=4, cut=150, nodes=200 3 480
+line2-2_0 160 [(0, 0, 0, 3, 3, 0, 2, 2, 0)]
+line2-2_1 256 [(0, 0, 0, 3, 3, 0, 2, 2, 0), (0, 0, 0, 2, 2, 0, 1, 1, 0)]
+line2-2_2 64 [(0, 0, 0, 3, 3, 0, 2, 2, 0), (0, 0, 0, 1, 1, 0, 1, 1, 0)]

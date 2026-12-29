@@ -1,0 +1,95 @@
+643_0#0#0.1 15 4032 179656 217594 0.72
+False {'restarts': 10, 'conflicts': 358, 'decisions': 1111, 'propagations': 1444173}
+643_0#0#0.1 0 False 1.51
+False {'restarts': 0, 'conflicts': 85, 'decisions': 197, 'propagations': 141742}
+643_0#0#0.1 1 False 2.09
+False {'restarts': 84, 'conflicts': 1190, 'decisions': 3272, 'propagations': 2732269}
+643_0#0#0.1 2 False 2.97
+False {'restarts': 59, 'conflicts': 1334, 'decisions': 4296, 'propagations': 6273624}
+643_0#0#0.1 3 False 4.13
+False {'restarts': 7, 'conflicts': 1161, 'decisions': 2311, 'propagations': 4458427}
+643_0#0#0.1 4 False 5.09
+False {'restarts': 164, 'conflicts': 1028, 'decisions': 6081, 'propagations': 9283861}
+643_0#0#0.1 5 False 6.54
+False {'restarts': 0, 'conflicts': 77, 'decisions': 419, 'propagations': 215084}
+643_0#0#0.1 6 False 7.17
+False {'restarts': 0, 'conflicts': 482, 'decisions': 951, 'propagations': 869383}
+643_0#0#0.1 7 False 7.94
+False {'restarts': 6, 'conflicts': 303, 'decisions': 1596, 'propagations': 1454998}
+643_0#0#0.1 8 False 8.83
+False {'restarts': 25, 'conflicts': 1235, 'decisions': 3118, 'propagations': 3542064}
+643_0#0#0.1 9 False 9.79
+False {'restarts': 1, 'conflicts': 112, 'decisions': 552, 'propagations': 569369}
+643_0#0#0.1 10 False 10.37
+False {'restarts': 17, 'conflicts': 592, 'decisions': 4531, 'propagations': 1636321}
+643_0#0#0.1 11 False 11.12
+False {'restarts': 24, 'conflicts': 214, 'decisions': 2725, 'propagations': 1768391}
+643_0#0#0.1 12 False 11.8
+False {'restarts': 20, 'conflicts': 144, 'decisions': 1608, 'propagations': 1380056}
+643_0#0#0.1 13 False 12.54
+None {'restarts': 274, 'conflicts': 10000, 'decisions': 25875, 'propagations': 44039630}
+643_0#0#0.1 14 None 19.29
+643_0#0#0.2 8 4270 184717 217043 19.9
+False {'restarts': 4, 'conflicts': 295, 'decisions': 753, 'propagations': 1097667}
+643_0#0#0.2 0 False 20.56
+False {'restarts': 0, 'conflicts': 57, 'decisions': 410, 'propagations': 140782}
+643_0#0#0.2 1 False 21.18
+False {'restarts': 7, 'conflicts': 300, 'decisions': 528, 'propagations': 802298}
+643_0#0#0.2 2 False 21.8
+False {'restarts': 9, 'conflicts': 137, 'decisions': 553, 'propagations': 554272}
+643_0#0#0.2 3 False 22.38
+False {'restarts': 22, 'conflicts': 1764, 'decisions': 4060, 'propagations': 10656909}
+643_0#0#0.2 4 False 24.11
+False {'restarts': 11, 'conflicts': 238, 'decisions': 675, 'propagations': 884257}
+643_0#0#0.2 5 False 24.72
+False {'restarts': 0, 'conflicts': 71, 'decisions': 179, 'propagations': 386772}
+643_0#0#0.2 6 False 25.29
+False {'restarts': 0, 'conflicts': 196, 'decisions': 579, 'propagations': 1070878}
+643_0#0#0.2 7 False 25.9
+643_0#2#0.1 8 4270 184717 217043 26.53
+False {'restarts': 0, 'conflicts': 220, 'decisions': 425, 'propagations': 539090}
+643_0#2#0.1 0 False 27.13
+False {'restarts': 0, 'conflicts': 14, 'decisions': 56, 'propagations': 62370}
+643_0#2#0.1 1 False 27.65
+False {'restarts': 0, 'conflicts': 262, 'decisions': 562, 'propagations': 644453}
+643_0#2#0.1 2 False 28.24
+False {'restarts': 3, 'conflicts': 316, 'decisions': 535, 'propagations': 1018124}
+643_0#2#0.1 3 False 28.91
+False {'restarts': 5, 'conflicts': 199, 'decisions': 517, 'propagations': 749183}
+643_0#2#0.1 4 False 29.51
+False {'restarts': 0, 'conflicts': 108, 'decisions': 237, 'propagations': 321965}
+643_0#2#0.1 5 False 30.09
+False {'restarts': 0, 'conflicts': 53, 'decisions': 136, 'propagations': 183614}
+643_0#2#0.1 6 False 30.62
+False {'restarts': 0, 'conflicts': 68, 'decisions': 218, 'propagations': 155040}
+643_0#2#0.1 7 False 31.2
+643_2#0#0.1 3 4032 179656 217594 31.82
+False {'restarts': 187, 'conflicts': 1163, 'decisions': 5171, 'propagations': 5532470}
+643_2#0#0.1 0 False 32.86
+False {'restarts': 171, 'conflicts': 1053, 'decisions': 6018, 'propagations': 2362154}
+643_2#0#0.1 1 False 33.63
+False {'restarts': 12, 'conflicts': 365, 'decisions': 1642, 'propagations': 679258}
+643_2#0#0.1 2 False 34.28
+643_2#0#0.2 1 4270 184717 217043 35.04
+False {'restarts': 106, 'conflicts': 1064, 'decisions': 3540, 'propagations': 1237561}
+643_2#0#0.2 0 False 35.75
+643_2#2#0.1 2 4270 184717 217043 36.43
+False {'restarts': 25, 'conflicts': 1486, 'decisions': 2550, 'propagations': 1368469}
+643_2#2#0.1 0 False 37.13
+False {'restarts': 46, 'conflicts': 962, 'decisions': 4329, 'propagations': 1839306}
+643_2#2#0.1 1 False 37.92
+643_2#2#0.2 7 4032 179656 217594 38.59
+False {'restarts': 13, 'conflicts': 473, 'decisions': 736, 'propagations': 1599522}
+643_2#2#0.2 0 False 39.32
+False {'restarts': 67, 'conflicts': 1233, 'decisions': 2778, 'propagations': 3269157}
+643_2#2#0.2 1 False 40.16
+False {'restarts': 12, 'conflicts': 461, 'decisions': 812, 'propagations': 2173264}
+643_2#2#0.2 2 False 40.94
+False {'restarts': 15, 'conflicts': 405, 'decisions': 1779, 'propagations': 1275691}
+643_2#2#0.2 3 False 41.69
+False {'restarts': 136, 'conflicts': 1018, 'decisions': 8119, 'propagations': 8473893}
+643_2#2#0.2 4 False 42.99
+False {'restarts': 14, 'conflicts': 587, 'decisions': 1847, 'propagations': 1182879}
+643_2#2#0.2 5 False 43.7
+False {'restarts': 24, 'conflicts': 314, 'decisions': 1774, 'propagations': 1411221}
+643_2#2#0.2 6 False 44.44

@@ -1,0 +1,33 @@
+<work> 1 100 30 3 14244 to 0 0 0.492449
+<work> 1 100 30 3 6714 to 0 0 0.235211
+<work> 1 100 30 3 5010 to 0 0 0.226809
+<work> 1 100 45 192 296064 to 104 2266 2.21284
+<work> 2 130 60 104 2266 to 17 275 0.753772
+<work> 2 201 160 17 275 to 8 58 0.510094
+<work> 3 149 245 8 58 to 4 41 0.606245
+<work> 3 190 580 4 41 to 0 0 0.270909
+<work> 1 100 45 7511 1569799 to 97 604 10.8613
+<work> 2 130 60 97 604 to 0 0 0.371908
+Traceback (most recent call last):
+  File "<work> line 59, in <module>
+    unit(tmp,f'cx{k}{mode}',branch,linechecks if branch[0]=='l' else mainchecks)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work> line 41, in unit
+    run(args,stdin=f,stdout=h,check=True)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work> line 557, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work> line 1213, in communicate
+    self.wait()
+    ~~~~~~~~~^^
+  File "<work> line 1279, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "<work> line 2084, in _wait
+    (pid, sts) = self._try_wait(0)
+                 ~~~~~~~~~~~~~~^^^
+  File "<work> line 2042, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

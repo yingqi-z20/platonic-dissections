@@ -22,7 +22,7 @@ PROPER = "保向"
 BOTH = "允许反向"
 
 
-def construction(p, k):
+def baseline_v2(p, k):
     """One option, not an optimality statement. The order and connectivity hold together."""
     if p == "C":
         return "平行分层", PROPER, IN, "README.md"
@@ -78,6 +78,11 @@ def construction(p, k):
             return "对称子群", BOTH if k == 8 else PROPER, IN, "README.md"
         return "全对称群", BOTH, FREE, "README.md"
     return "", "", "", SPECIAL.get(p+str(k), "问题清单.md")
+
+
+def construction(p, k):
+    from research29.index import construction as latest
+    return latest(p, k)
 
 
 def entry(p, k):

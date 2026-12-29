@@ -34,29 +34,35 @@ for(const [i, row] of table.entries()){
   assert(fs.statSync(path.join(root,row[7])).isFile());
 }
 const now = collect(read);
+const index = vm.runInNewContext(read("docs/examples.js")+"\nexamples");
+assert.equal(Object.values(index).flat().length,98);
+for(const key of ["T16","T48","O32","O96"]){
+  const row = index[key].find(r=>r.data==="certificates/4454aa/"+key+".json");
+  assert(row && !row.proper && row.topology===0 && row.kind.includes("4454aa"));
+}
 assert.deepEqual(now.keys,table.filter(r=>r[5]).map(r=>r[0]));
-assert.equal(now.keys.length,296);
-assert.equal(now.short.length,43);
-const catalog = Array.from(read('CATALOG.md').matchAll(/^\| (正四面体|正八面体) \| (\d+) \|/gm),
-                           m=>(m[1]==='正四面体'?'T':'O')+m[2]);
+assert.equal(now.keys.length,302);
+assert.equal(now.short.length,48);
+const catalog = Array.from(read('CATALOG.md').matchAll(/^\| (正四面体|正八面体|正二十面体) \| (\d+) \|/gm),
+                           m=>(m[1]==='正四面体'?'T':m[1]==='正八面体'?'O':'I')+m[2]);
 assert.deepEqual(now.short,catalog);
 assert.equal(table.filter(r=>r[3]==='基准已覆盖').length,170);
-assert.equal(table.filter(r=>r[3]==='有构造稿').length,126);
+assert.equal(table.filter(r=>r[3]==='有构造稿').length,132);
 const open = read('问题清单.md').split('\n');
 for(const s of 'TCODI'){
   const missing = table.filter(r=>r[0][0]===s && Number(r[2])<=30 && !r[5]).map(r=>r[2]);
   assert.ok(open.includes('| '+s+' | '+(missing.join('、')||'无')+' |'));
 }
-console.log("PASS catalog keys, baseline 170, additional 126, open lists through 30");
+console.log("PASS catalog keys, baseline 170, additional 132, open lists through 30");
 for(const file of now.files) assert(fs.statSync(path.join(root,file)).isFile());
-console.log("PASS 600 ordered rows, 296 entries, 43 explicit cases,",now.files.size,"linked files for 1..500");
+console.log("PASS 600 ordered rows, 302 entries, 48 explicit cases, 98 records including 4 by 4454aa,",now.files.size,"linked files for 1..500");
 if(process.argv.includes('--compare')){
-  const old = collect(f=>execFileSync('git',['show','v0.1.0:'+f],{cwd:root,encoding:'utf8'}));
-  assert.equal(old.keys.length,285);
-  assert.equal(old.short.length,41);
+  const old = collect(f=>execFileSync('git',['show','v0.2.0:'+f],{cwd:root,encoding:'utf8'}));
+  assert.equal(old.keys.length,296);
+  assert.equal(old.short.length,43);
   assert(old.keys.every(k=>now.keys.includes(k)) && old.short.every(k=>now.short.includes(k)));
   const extra = now.keys.filter(k=>!old.keys.includes(k));
-  assert.deepEqual(extra,'O27 O51 D32 D50 I14 I42 I54 I66 I78 I102 I114'.split(' '));
-  assert.deepEqual(now.short.filter(k=>!old.short.includes(k)),['O27','O51']);
-  console.log('PASS v0.1.0 to v0.2.0: 285 to 296, 41 to 43. Additions:',extra.join(' '));
+  assert.deepEqual(extra,'D14 D28 D100 I28 I50 I100'.split(' '));
+  assert.deepEqual(now.short.filter(k=>!old.short.includes(k)),['T8','T24','T28','I14','I28']);
+  console.log('PASS v0.2.0 to v0.3.0: 296 to 302, 43 to 48. Additions:',extra.join(' '));
 }

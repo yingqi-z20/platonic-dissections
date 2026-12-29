@@ -1,0 +1,4 @@
+ordinary triples 528 three-arm continuations 5280
+opposite fixed ports 192 [((1, 1), 48), ((1, 4), 48), ((2, 1), 48), ((2, 4), 48)]
+verified {'prism': 1536, 'rods': 193180, 'central+arms': 40, 'central': 472, 'bridge': 192}
+PASS: full rectangular boxes and one optional transfer per face

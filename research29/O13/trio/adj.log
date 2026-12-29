@@ -1,0 +1,69 @@
+1 100 20 False 0 0 []
+progress a4x0 146915 0 0 2.294
+1 100 20 False 0 0 []
+progress a4x1 146915 0 0 3.789
+1 100 20 False 0 0 []
+progress a4x2 146915 0 0 4.563
+1 100 20 False 0 0 []
+progress a4x3 146915 0 0 5.447
+1 100 20 False 0 0 []
+progress a4x4 146915 0 0 6.344
+1 100 20 False 0 0 []
+progress a4x5 146915 0 0 7.221
+1 100 20 False 0 0 []
+progress a4x6 146915 0 0 9.335
+1 100 20 False 1 12936 [('a4x7', 12936)]
+2 123 45 False 0 0 []
+progress a4x7 146915 0 0 11.795
+1 100 20 False 1 1032 [('a4x8', 1032)]
+2 123 45 False 0 0 []
+progress a4x8 146915 0 0 12.79
+1 100 20 False 0 0 []
+progress a4x9 146915 0 0 14.135
+1 100 20 False 1 13160 [('a4x10', 13160)]
+2 123 45 False 0 0 []
+progress a4x10 146915 0 0 19.192
+1 100 20 False 0 0 []
+progress a4x11 146915 0 0 21.235
+1 100 20 False 0 0 []
+progress a4x12 146915 0 0 23.293
+1 100 20 False 0 0 []
+progress a10x0 71 0 0 23.305
+1 100 20 False 1 14 [('a10x1', 14)]
+2 123 45 False 1 4 [('a10x1', 4)]
+progress a10x1 71 1 4 23.348
+1 100 20 False 0 0 []
+progress a10x2 71 0 0 23.355
+1 100 20 False 0 0 []
+progress a12x0 15213 0 0 23.467
+1 100 20 False 0 0 []
+progress a12x1 15213 0 0 23.562
+1 100 20 False 0 0 []
+progress a12x2 15213 0 0 23.66
+1 100 20 False 0 0 []
+progress a12x3 15213 0 0 23.801
+1 100 20 False 1 118 [('a12x4', 118)]
+2 123 45 False 0 0 []
+progress a12x4 15213 0 0 24.014
+1 100 20 False 1 118 [('a12x5', 118)]
+2 123 45 False 0 0 []
+progress a12x5 15213 0 0 24.241
+1 100 20 False 0 0 []
+progress a12x6 15213 0 0 24.471
+1 100 20 False 0 0 []
+progress a12x7 15213 0 0 24.598
+1 100 20 False 1 247 [('a12x8', 247)]
+2 123 45 False 1 4 [('a12x8', 4)]
+progress a12x8 15213 1 4 24.846
+1 100 20 False 0 0 []
+progress a12x9 15213 0 0 24.999
+1 100 20 False 1 1191 [('a12x10', 1191)]
+2 123 45 False 0 0 []
+progress a12x10 15213 0 0 26.433
+1 100 20 False 1 67 [('a12x11', 67)]
+2 123 45 False 0 0 []
+progress a12x11 15213 0 0 26.722
+1 100 20 False 1 67 [('a12x12', 67)]
+2 123 45 False 0 0 []
+progress a12x12 15213 0 0 27.005
+[('a10x1', 4), ('a12x8', 4)]

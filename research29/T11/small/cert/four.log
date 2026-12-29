@@ -1,0 +1,31 @@
+d 5 central 85 counts 133784560 0 0 0 0 0 0 0 0 0 0 0
+d 4 central 31 counts 18031336 5888784 248268 90542 55525 0 0 0 0 0 0 0
+step 2000 kept 0 budget 0
+step 4000 kept 0 budget 0
+step 6000 kept 0 budget 0
+step 8000 kept 0 budget 0
+step 10000 kept 0 budget 0
+step 12000 kept 0 budget 0
+step 14000 kept 0 budget 0
+step 16000 kept 0 budget 0
+step 18000 kept 0 budget 0
+step 20000 kept 0 budget 0
+step 22000 kept 0 budget 0
+step 24000 kept 0 budget 0
+step 26000 kept 0 budget 0
+step 28000 kept 0 budget 0
+step 30000 kept 0 budget 0
+step 32000 kept 0 budget 0
+step 34000 kept 0 budget 0
+step 36000 kept 0 budget 0
+step 38000 kept 0 budget 0
+step 40000 kept 0 budget 0
+step 42000 kept 0 budget 0
+step 44000 kept 0 budget 0
+step 46000 kept 0 budget 0
+step 48000 kept 0 budget 0
+step 50000 kept 0 budget 0
+step 52000 kept 0 budget 0
+step 54000 kept 0 budget 0
+shift 4 test 55525 kept 0 budget 0 nodes 55525 1332600 6376152 15688176 10995672 2929776 1634816 797688 1288220 900096 0 0
+d=4,5 verified

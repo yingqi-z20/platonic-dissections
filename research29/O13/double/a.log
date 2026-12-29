@@ -1,0 +1,55 @@
+nice: setpriority: Operation not permitted
+shapes 192 of which B-feasible 172
+initial 172 50560
+('reduce', ()) 172 30744
+('screen', (1, 120, 50)) 171 13370
+('screen', (2, 135, 100)) 131 3542
+('screen', (3, 112, 32)) 113 2846
+('screen', (3, 145, 100)) 56 1102
+('screen', (3, 200, 340)) 19 143
+('screen', (3, 265, 1500)) 16 127
+('screen', (4, 120, 50)) 13 96
+weak order 313 984
+('screen', (3, 178, 54)) 61 163
+('screen', (4, 138, 75)) 29 100
+one or two rays 13 68
+at least three rays 16 32
+('screen', (3, 200, 260)) 12 22
+('screen', (4, 162, 180)) 4 9
+weak order 52 117
+('screen', (3, 190, 145)) 15 18
+('screen', (4, 174, 200)) 1 1
+weak order 13 13
+('screen', (3, 210, 255)) 5 5
+('screen', (4, 184, 300)) 0 0
+a0_0 cadical195 grid 13 0
+a0_0 glucose4 grid 13 0
+a3_0 cadical195 grid 8 0
+a3_0 glucose4 grid 8 0
+a3_1 cadical195 4 167 308 8 0
+a3_1 glucose4 4 167 308 8 0
+a3_2 cadical195 4 167 408 8 0
+a3_2 glucose4 4 167 408 8 0
+a7_0 cadical195 grid 3 0
+a7_0 glucose4 grid 3 0
+a7_1 cadical195 4 167 934 10 5
+a7_1 cadical195 5 180 2181 5 0
+a7_1 glucose4 4 167 934 10 5
+a7_1 glucose4 5 180 2181 5 0
+a7_2 cadical195 4 167 982 1 0
+a7_2 glucose4 4 167 982 1 0
+a13_8 cadical195 4 167 6159 1 0
+a13_8 glucose4 4 167 6159 1 0
+a29_2 cadical195 4 167 4713 1 0
+a29_2 glucose4 4 167 4713 1 0
+a31_0 cadical195 grid 7 0
+a31_0 glucose4 grid 7 0
+a31_1 cadical195 4 167 251 4 0
+a31_1 glucose4 4 167 251 4 0
+a31_2 cadical195 4 167 320 2 0
+a31_2 glucose4 4 167 320 2 0
+a139_3 cadical195 4 167 1840 2 1
+a139_3 cadical195 5 180 5877 1 0
+a139_3 glucose4 4 167 1840 2 1
+a139_3 glucose4 5 180 5877 1 0
+O13 6+4+3 perpendicular sources OK

@@ -1,0 +1,58 @@
+tables 31744 representatives 13184
+regions 7504 testing Counter({2: 543, 1: 56})
+sweep 1 120 100 555 954663
+sweep 2 117 260 498 136158
+sweep 3 175 1500 8 288
+sweep 5 390 5000 3 24
+sweep 2 240 350 269 36363
+sweep 3 155 800 88 7863
+sweep 3 190 1350 37 2511
+sweep 4 252 2300 17 819
+sweep 4 288 3300 10 761
+sweep 7 528 3500 8 625
+to SAT 649 4
+7186 cadical195 grid 3 2 0
+7186 glucose4 grid 3 2 0
+7262 cadical195 grid 3 10 5
+7262 cadical195 grid 4 10 0
+7262 glucose4 grid 3 10 5
+7262 glucose4 grid 4 10 0
+7492 cadical195 grid 3 12 4
+7492 cadical195 grid 4 12 0
+7492 glucose4 grid 3 12 4
+7492 glucose4 grid 4 12 0
+3174 cadical195 grid 3 38 0
+3174 glucose4 grid 3 38 0
+3181 cadical195 grid 3 200 0
+3181 glucose4 grid 3 200 0
+4466 cadical195 grid 3 90 10
+4466 cadical195 grid 4 90 0
+4466 glucose4 grid 3 90 10
+4466 glucose4 grid 4 90 0
+7362 cadical195 grid 3 268 0
+7362 glucose4 grid 3 268 0
+7480 cadical195 grid 3 2 2
+7480 cadical195 grid 4 2 0
+7480 glucose4 grid 3 2 2
+7480 glucose4 grid 4 2 0
+7482 cadical195 grid 3 2 2
+7482 cadical195 grid 4 2 0
+7482 glucose4 grid 3 2 2
+7482 glucose4 grid 4 2 0
+7482 cadical195 grid 3 1 1
+7482 cadical195 grid 4 1 1
+7482 cadical195 grid 6 1 0
+7482 glucose4 grid 3 1 1
+7482 glucose4 grid 4 1 1
+7482 glucose4 grid 6 1 0
+7500 cadical195 grid 3 24 0
+7500 glucose4 grid 3 24 0
+3172 cadical195 general 3 155 2 2
+3172 cadical195 general 4 178 2 0
+3172 glucose4 general 3 155 2 2
+3172 glucose4 general 4 178 2 0
+7482 cadical195 general 3 155 2 1
+7482 cadical195 general 4 178 2 0
+7482 glucose4 general 3 155 2 1
+7482 glucose4 general 4 178 2 0
+O13 6+4+3 single-source cones, at most two rays OK

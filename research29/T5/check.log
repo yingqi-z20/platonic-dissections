@@ -1,0 +1,44 @@
+tri 1 nodes 3321 depth 10 reasons 180 0 73 112 2126
+tri 2 nodes 641 depth 9 reasons 110 126 6 0 239
+low 1 nodes 273 depth 12 reasons 25 24 26 130 0
+low 2 nodes 805 depth 14 reasons 35 0 207 362 0
+common 2 nodes 1233 depth 9 reasons 0 428 26 226 245
+PASS
+tri 2 nodes 1297 depth 11 reasons 239 144 6 0 584
+low 2 nodes 157 depth 12 reasons 23 0 1 94 0
+common 2 nodes 277 depth 6 reasons 0 117 19 72 0
+PASS
+denominator=131072 boxes=113194 depth=11
+angular exclusions=50500 attempts=64649
+PASS
+swap=0 boxes=32465 depth=14 by rule 18033 8 9839 527
+swap=1 boxes=14369 depth=11 by rule 8152 0 3980 441
+PASS
+mid chart 0 boxes=561 depth=6
+mid chart 1 boxes=23625 depth=8
+mid chart 2 boxes=105 depth=3
+rule 1 leaves=24
+rule 2 leaves=1396
+rule 3 leaves=7283
+rule 4 leaves=2689
+rule 5 leaves=0
+rule 6 leaves=9863
+mirror  0 boxes 2465 4993 633 depth 6 LP 9895 rules 1347 3647 888 1198
+mirror  1 boxes 2465 5273 633 depth 6 LP 10300 rules 1330 3908 877 1210
+mirror  2 boxes 3457 4993 633 depth 6 LP 10088 rules 1523 3987 1373 1065
+mirror  3 boxes 2593 5273 633 depth 6 LP 10077 rules 1340 4028 921 1148
+mirror  4 boxes 3497 4993 633 depth 6 LP 10431 rules 1515 3959 1415 1094
+mirror  5 boxes 2753 5273 633 depth 6 LP 10670 rules 1340 4028 953 1256
+mirror  6 boxes 2513 4993 633 depth 6 LP 9923 rules 1367 3674 818 1263
+mirror  7 boxes 2257 5273 633 depth 6 LP 9643 rules 1334 3904 832 1073
+mirror  8 boxes 1897 4977 625 depth 6 LP 8485 rules 1322 3536 771 933
+mirror  9 boxes 1937 5281 649 depth 6 LP 8429 rules 1337 3898 804 845
+mirror 10 boxes 1545 4985 625 depth 6 LP 7719 rules 1334 3499 626 802
+mirror 11 boxes 1521 5225 649 depth 6 LP 7552 rules 1351 3814 610 696
+mirror 12 boxes 1849 4985 625 depth 6 LP 8407 rules 1334 3512 742 939
+mirror 13 boxes 1889 5281 649 depth 6 LP 8377 rules 1343 3916 735 848
+mirror 14 boxes 2009 4985 625 depth 6 LP 8793 rules 1334 3560 784 989
+mirror 15 boxes 1969 5281 649 depth 6 LP 8611 rules 1347 3896 804 865
+mirror total boxes=128840 verified LP=147400 open=0
+fixed 0 boxes 79355 depth 33 open 0 rules 10491 3972 13221 6339 5655
+fixed 1 boxes 79917 depth 33 open 0 rules 10754 3884 12967 6290 6064

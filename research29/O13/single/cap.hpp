@@ -1,0 +1,97 @@
+#pragma once
+// Each vector is a linear form on the positive coefficients of the rays.
+Sgn minusv(Sgn r, const Sgn&c) {
+  for(int j=0;j<dim;j++) r[j]-=c[j];
+  return r;
+}
+int scorev(const Sgn&x){return accumulate(x.begin(),x.end(),0);}
+struct Cap {
+ Sgn r{},minbound{},major{},high{};
+ vector<vector<Sgn>> distinct;
+ Cap(const Signs&s,const Grammar&t) {
+   const Problem& b=s.b;
+   int k=s.k;
+   Sgn dist[144]{};
+   vector<Sgn> all{Sgn{}};
+   for(int i=0;i<3;i++)for(int h=0;h<48;h++){
+     Sgn &z=dist[i*48+h];
+     for(auto &v:s.shell[i][h])if(scorev(v)>scorev(z))z=v;
+     all.push_back(z);
+   }
+   for(int i:{1,2}){
+     auto d=fg(b.d[i][0][0]);
+     sort(d.begin(),d.end(),[](auto&a,auto&b){return scorev(a)<scorev(b);});
+     for(int j=0;j<3;j++)assert(mx(minusv(d[j],d[j+1]))<=0);
+     if(i==1||scorev(minbound)>scorev(d[1]))minbound=d[1];
+     if(scorev(major)<scorev(d[3]))major=d[3];
+     all.push_back(d[1]); all.push_back(d[3]);
+   }
+   sort(all.begin(),all.end(),[](auto&a,auto&b){
+      return scorev(a)!=scorev(b)?scorev(a)>scorev(b):a<b;
+   });
+   all.erase(unique(all.begin(),all.end()),all.end());
+   for(const auto &v:all){
+     if(mx(minusv(v,major))>0)continue;
+     U may=0,other=0;
+     for(int code=0;code<144;code++){
+       bool allowed=true;
+       for(auto &u:s.shell[code/48][code%48])if(mn(minusv(u,v))>=0)allowed=false;
+       if(!allowed)continue;
+       may|=t.bitno[code];
+       if(code>=48||G[code][0]!=1)other|=t.bitno[code];
+     }
+     bool force=true;
+     for(auto w:t.states)if(!(w&~may)&&(w&other)){force=false;break;}
+     if(force){r=v;break;}
+   }
+   // 200N strictly exceeds high.
+   high=s.high;for(int&x:high)x*=10;
+   Sgn a{},d{};
+   for(int j=0;j<k;j++){
+     a[j]=100*(r[j]+major[j]); d[j]=235*r[j];
+   }
+   if(scorev(d)>scorev(high)) high=d;
+   // equality is possible here, so use a weaker bound when needed
+   for(int &x:a)if(x>0)x--;
+   if(scorev(a)>scorev(high))high=a;
+   vector<pair<int,F>> placed;
+   set<vector<Sgn>> conditions;
+   for(int i=0;i<3;i++)for(U mask=t.table[i];mask;mask&=mask-1){
+      int g=top(mask); F f=mapF(g,b.t[i]);
+      for(auto&[axis,y]:placed)if(axis==G[g][0]){
+         F delta=add(f,y,-1);
+         vector<Sgn> clause;
+         bool forced=false;
+         for(int l=0;l<8;l++){
+            Sgn z=r;
+            for(int j=0;j<k;j++)for(int c=0;c<3;c++)
+              z[j]-=delta[j][c]*((l>>c&1)?1:-1);
+            if(mx(z)<=0){forced=true;break;}
+            if(mn(z)>=0)continue;
+            int g=gcdv(z);for(int &x:z)x/=g;
+            clause.push_back(z);
+         }
+         if(forced)continue;
+         sort(clause.begin(),clause.end());
+         clause.erase(unique(clause.begin(),clause.end()),clause.end());
+         vector<Sgn> need;
+         for(auto&z:clause){
+           bool sub=false;
+           for(auto &u:clause)if(z!=u&&mn(minusv(z,u))>=0)sub=true;
+           if(!sub)need.push_back(z);
+         }
+         conditions.insert(need);
+      }
+      placed.emplace_back(G[g][0],f);
+   }
+   distinct.assign(conditions.begin(),conditions.end());
+ }
+};
+bool compat(Cone c,const vector<vector<Sgn>>&disj,int at=0){
+ if(at==int(disj.size()))return true;
+ for(auto &z:disj[at]){
+   Cone q=c;
+   if(q.cut(z,true)&&compat(q,disj,at+1))return true;
+ }
+ return false;
+}

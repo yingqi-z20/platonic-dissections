@@ -1,0 +1,8 @@
+ordered pairs i,k [(5, 6), (2, 7), (3, 4), (4, 7), (1, 6), (0, 5), (3, 6), (0, 7), (1, 2), (2, 5), (1, 4), (0, 3)]
+possible edge masks 1459 [(0, 1), (1, 30), (2, 273), (3, 744), (4, 411)]
+number of possible endpoint sets per mask [(1, 1020), (2, 276), (3, 108), (4, 55)]
+0 active pairs, one endpoint set ((1, 1),) orientations 1
+1 active pairs, one endpoint set ((1, 9),) orientations 9
+2 active pairs, one endpoint set ((1, 64),) orientations 64
+3 active pairs, one endpoint set ((1, 320), (2, 1)) orientations 322
+4 active pairs, one endpoint set ((2, 408), (4, 3)) orientations 828

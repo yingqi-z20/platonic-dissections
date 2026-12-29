@@ -1,12 +1,43 @@
 # 在先工作与原创性核查
 
-核查日期为 2026 年 12 月 27 日。范围是[总览](README.md)所定义的实心正多面体、有限多面体并、整份全等。以下区分**同一结论是否已有公开证据、方法从何而来、文字或代码是否有直接重合**。三者分别核查。本文记录检索所见，不能证明全球首创、独立发现或无人已先行投稿。
+本次核查日期为 2026 年 12 月 30 日（UTC+8）。范围是[总览](README.md)所定义的实心正多面体、有限多面体并、整份全等。以下区分**同一结论是否已有公开证据、方法从何而来、文字或代码是否有直接重合**。三者分别核查。本文记录检索所见，不能证明全球首创、独立发现或无人已先行投稿。
 
-## 先读这一条
+## v0.3.0 的外部证据
 
-[超理论坛《正多边形能被四等分》第 6 楼](https://chaoli.club/index.php/12478)中，“爱吃鱼的小猪”在标为 12 月 24 日的帖子提到正四面体和正八面体已经得到一些非平凡等分。该楼标有编辑记录，不能从当前页面确定这句话首次出现的时刻。未见份数、连通性、运动表或三维证明。链接指向 [4454aa 的仓库](https://github.com/4454aa/even-sided-regular-polygons-in-eight/tree/58164fb0e1e9445e7ec496ec8349800b1ea84c4a)，查阅了 [12 月 24 日的提交](https://github.com/4454aa/even-sided-regular-polygons-in-eight/commit/589d1316b196fc613b82e5685529969c210163ba)及 [12 月 26 日的提交](https://github.com/4454aa/even-sided-regular-polygons-in-eight/commit/58164fb0e1e9445e7ec496ec8349800b1ea84c4a)。所见主分支公开内容涉及平面多边形。
+### 4454aa 提供的四个构造
 
-这条线索使优先权仍有疑问。既不能把它记成对 5、7 或某个特定份数的在先证明，也不能因未找到三维文件便推断两项工作无重合。特别欢迎提供带日期的构造或正文。[同帖第 15 楼](https://chaoli.club/index.php/12478)的正多面体链接指向本仓库，不算独立来源。
+[超理论坛第 6 楼](https://chaoli.club/index.php/12478)曾提到正四面体、正八面体的非平凡等分。上版未见对应表格。本次有了可直接检查的材料。4454aa 在 [PR #1](https://github.com/yingqi-z20/platonic-dissections/pull/1) 说明，所交四表是该帖所指成果的一部分。固定比较[提交 b3cd9d0f 中的四表](https://github.com/4454aa/platonic-dissections/tree/b3cd9d0f82c77022d995bd93df9373c09799f07e/certificates/4454aa)。已通过[合并提交 2eaabf5](https://github.com/yingqi-z20/platonic-dissections/commit/2eaabf52856e4c1e8ff2f3622242f2c80aaea0f7)保留作者的五个提交。[四张表](certificates/4454aa/README.md)以 4454aa 署名计入本版 98 条构造记录。它们对应的四个题号在前版已有收录。
+
+| 题目 | 网格参数 | 原型行数 | 细分后旗四面体 | 共享整面分量 | 保向 / 反向放置 | 逐行搬运次数 |
+|---|---:|---:|---:|---:|---:|---:|
+| T16 | 4 | 62 | 66 | 14 | 8 / 8 | 992 |
+| T48 | 4 | 17 | 22 | 8 | 24 / 24 | 816 |
+| O32 | 2 | 15 | 15 | 7 | 16 / 16 | 480 |
+| O96 | 2 | 5 | 5 | 4 | 48 / 48 | 480 |
+
+用[本项目的覆盖程序](verify.py)核对 2,768 次行搬运。再由[另写的计数程序](audit/external.py)在分母 12 上还原旗顶点、按公共三角面建图、计算连通分量并核对运动的行列式。第二层的整室一行含两个半室，故 T16、T48 的两种计数不同。表中分量按共享整面计算，不推断闭集的路径分量。合并前后分别核查，计数一致。在本项目根目录运行
+
+~~~sh
+python3 -B audit/external.py certificates/4454aa
+~~~
+
+**归属判断。** 这四个母体与份数在[前版索引](https://github.com/yingqi-z20/platonic-dissections/blob/v0.2.0/CATALOG.md)中已有实例，具体数据与构造应分别署明出处。四表都使用了反向放置，未给出本次保向且内部路径连通的 T16 结论。PR 说明只能将论坛陈述落实到部分结果，仍不能据此确定首次发现时间，也不能排除未公开材料与其他结论重合。[同帖第 15 楼](https://chaoli.club/index.php/12478)指向本项目，未作为独立证据。
+
+### 结论、方法和范围
+
+以 [v0.2.0](https://github.com/yingqi-z20/platonic-dissections/tree/v0.2.0) 为内部比较基准。此次查阅了中英文题名和正文、论坛、GitHub 提交与 PR、MathOverflow、arXiv，并用俄语补查。按母体名结合 congruent dissections、congruent parts、proper isometries、connected、14、28、50、100，以及“正十二面体 全等分割”“正四面体 保向 七等分”等条件查找。对照模型包括是否要求各份相似、凸、保向或连通，以及三维实心与表面铺砌的区别。
+
+| 主张 | 与已有材料的关系 | 本轮可以支持的表述 |
+|---|---|---|
+| [T8](research29/main/T8/README.md)、[T16](research29/main/T16/connected.md) | 对称群给出普通八等分。T16 上版已有允许镜像的内部连通解。另见上述 PR 和[四面体等分讨论](https://mathoverflow.net/questions/471611/on-cutting-tetrahedrons-into-mutually-congruent-pieces) | 这里只把同时保向、内部路径连通的具体构造及指定模型内的尺度论证列作项目进展 |
+| [I14 与 I28](research29/D14/ico/README.md) | I14 延续上版七点图，已有存在性稿。I28 用双旗 | 此次给出直接坐标，I28 同时新增项目覆盖。未在所查资料中找到相同的两套坐标 |
+| [D14、D28、D100、D140、I50、I100](research29/README.md) | 延续本项目的黄金坐标、五点图与七点杆。D14 前版停在局部模板。I50 有别于 D50 的边界几何 | 是相对前版增加的份数。未找到相同模型下的对应公开证明，手证仍需审查 |
+| [D、I 的无穷族](families29/README.md) | 六倍数已有一般解，此处加强保向性。二进位点列包含若干此前已知项，D100 单项另证 | 仅对增加的取向、参数范围与接合方法作比较。有限群、傅里叶分解、单位根和群环工具本身已有文献基础 |
+| [保向 T7](research29/main/T7/README.md)、[T5](research29/T5/README.md)、[T11](research29/T11/README.md)、[O13](research29/O13/README.md) | 前版已有 T5 稠密性、T7 有限朝向归约、T11 半空间铺法与 O13 双原像限制。下列 Babanskyy 材料另有模型条件 | 新增必要条件、边界装填或限定排除。均未主张解决相应的一般存在性问题 |
+
+另查 [4454aa 的蜂窝铺砌](https://github.com/4454aa/regular-honeycomb-tilings/tree/1777518f53c4c2c74c85bded12463a296ae99e2b)、[翻面分割项目](https://github.com/4454aa/inside-out-dissections/tree/45c212dc568b9168e98ac99e407c7a351b4fedd9)及 [Akpanya 等的翻面分割论文](https://arxiv.org/abs/2411.06584)。蜂窝与表面问题、分割后把边界翻到内部的重组问题，目标条件各异，不能直接充当本问题的证明。检索尚未穷尽各语种和未索引材料，**不据此主张首创、独立发现或优先发表**。
+
+以下 v0.2.0 与首版两节保留当时的核查范围，其中关于论坛资料可得性的判断以本节为准。
 
 ## v0.2.0 增量核查
 
@@ -69,17 +100,17 @@
 | 本地参考目录名 | 固定快照 | 样本 |
 |---|---|---|
 | `4454aa` | [58164fb0](https://github.com/4454aa/even-sided-regular-polygons-in-eight/tree/58164fb0e1e9445e7ec496ec8349800b1ea84c4a) | `proof/proof.tex`、`proof/sector3.md`、`proof/check8.py`、`decagon/verify.py`、`octagon/verify.py` |
-| `dtq1997` | [cca097a7](https://github.com/dtq1997/polygon-dissection/tree/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca) | `README.zh-CN.md` |
+| `dtq1997` | [8e810eca](https://github.com/dtq1997/polygon-dissection/tree/8e810ecad860ca72449ed6d233bb2cb40adda761) | `README.zh-CN.md` |
 | `brh` | [9d29adff](https://github.com/aconsciousfractal/Congruent-Dissections-of-the-Regular-Tetrahedron/tree/9d29adff0ea51ecf90636515c504f55ef2811d32) | `scripts/independent_verifier.py`、`scripts/n5_brh_conditional_certificate.py` |
 | `coxeter` | [378d57f1](https://github.com/aconsciousfractal/Congruent-Coxeter-pure-partitions-of-the-regular-tetrahedron/tree/378d57f14091a624bc192629c7ed021346ad6dc8) | `src/tile_cover.py` |
 
-将以上目录放在同一参考目录下，运行 `python3 -B audit/compare.py /path/to/references`。脚本只读取本地文件。v0.2.0 的[命中清单](audit/overlap.txt)包括所有层级的研究目录与根目录两篇专题、三个入口脚本。未计网页、演示、编辑导读或审查工具。
+将以上目录放在同一参考目录下，运行 `python3 -B audit/compare.py /path/to/references`。脚本只读取本地文件。v0.3.0 的[命中清单](audit/overlap.txt)包括所有层级的研究目录与根目录两篇专题、三个入口脚本。未计网页、演示、编辑导读或审查工具。
 
 | 本版样本 | 外部样本 | 连续非空白字符 | 至少命中一次的文件对 |
 |---|---:|---:|---:|
-| 289 篇研究正文 | 3 篇 | 30 | 0 |
-| 290 份计算源码 | 6 份 Python | 64 | 13 |
+| 500 篇研究正文 | 3 篇 | 30 | 0 |
+| 1227 份计算源码 | 6 份 Python | 64 | 23 |
 
-[命中清单](audit/overlap.txt)按最大匹配段给出两边文件的行号，行号从 1 开始。13 对命中（最长 77 个非空白字符）均集中在常规导入语句、主程序入口和禁止关闭断言的提示一带。检查中未见完整算法段落的直接重合。这里的阈值是便于复算的抽查参数。该测试发现不了改写、翻译、相同数学思想或未纳入的来源，也没有验证原始发现过程。**未检出相同段落不能证明原创性。**
+[命中清单](audit/overlap.txt)按最大匹配段给出两边文件的行号，行号从 1 开始。23 对命中（最长 77 个非空白字符）均集中在常规导入语句、主程序入口和禁止关闭断言的提示一带。检查中未见完整算法段落的直接重合。这里的阈值是便于复算的抽查参数。该测试发现不了改写、翻译、相同数学思想或未纳入的来源，也没有验证原始发现过程。**未检出相同段落不能证明原创性。**
 
 [回到研究目录](README.md) · [提交更早来源或更正](https://github.com/yingqi-z20/platonic-dissections/issues)

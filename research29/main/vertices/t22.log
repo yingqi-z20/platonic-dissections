@@ -1,0 +1,4 @@
+PASS periodic table, 11 residues, 36 slots
+PASS isolated 44-site table in D6, 12 A, 32 B, 48 triangles
+PASS UNSAT 8 full layer 165 positions
+PASS UNSAT 24 apex fragment with at most 12 A 2925 positions

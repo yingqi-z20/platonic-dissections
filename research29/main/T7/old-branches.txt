@@ -1,0 +1,13 @@
+unresolved 24 18 0 8 17 5 option 0 interval 6561 16
+unresolved 60 48 0 30 56 15 option 0 interval -164 16
+unresolved 60 48 6 15 51 15 option 0 interval -164 16
+unresolved 60 48 4 19 51 15 option 0 interval -164 16
+unresolved 60 48 19 24 59 15 option 0 interval -164 16
+unresolved 60 48 0 13 30 10 option 0 interval -164 16
+unresolved 60 48 13 30 59 15 option 0 interval -164 16
+unresolved 60 48 6 28 56 15 option 0 interval -164 16
+unresolved 60 48 6 15 28 10 option 0 interval -105 16
+unresolved 60 48 4 24 56 15 option 0 interval -144 16
+unresolved 60 48 0 13 51 15 option 0 interval -164 16
+unresolved 60 48 15 28 59 15 option 0 interval -164 16
+unresolved 60 5 4 24 26 15 option 0 interval -257 16
